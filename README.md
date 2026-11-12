@@ -1,8 +1,8 @@
 # Dr. Nikolay Stanev — personal website
 
-A multipage Next.js website: 20 pages × 4 languages (`bg`, `ru`, `en`, `fr`), independent URLs, server-rendered HTML, responsive layouts, themes, SEO and consent management. Bulgarian is the primary language. A URL without a language prefix returns a temporary 307 redirect to the remembered language when preferences permission is valid; otherwise it redirects to Bulgarian. The response uses `Cache-Control: private, no-store` and `Vary: Cookie`. Unknown routes return HTTP 404.
+A multipage Next.js website: 21 pages × 4 languages (`bg`, `ru`, `en`, `fr`), independent URLs, server-rendered HTML, responsive layouts, themes, SEO and consent management. Bulgarian is the primary language. A URL without a language prefix returns a temporary 307 redirect to the remembered language when preferences permission is valid; otherwise it redirects to Bulgarian. The response uses `Cache-Control: private, no-store` and `Vary: Cookie`. Unknown routes return HTTP 404.
 
-The project is prepared for local review. Deployment, DNS, Search Console, live GA4 and automatic server-side delivery of enquiries are not configured. A visitor can prepare and copy a message or open it in their email application, review the recipient and send it themselves. Development completion does not constitute approval of medical content, translations, photo rights or readiness for an official launch.
+The Next.js project is prepared for local review. The previously published Sites preview is maintained separately; further changes are published after user approval. DNS, Search Console, live GA4 and automatic server-side delivery of enquiries are not configured. A visitor can prepare and copy a message or open it in their email application, review the recipient and send it themselves. Development completion does not constitute approval of medical content, translations, photo rights or readiness for an official launch.
 
 ## Local development
 
@@ -39,21 +39,21 @@ Core pinned versions: Next.js **16.4.6**, React / React DOM **19.3.1**, TypeScri
 
 Checks use ESLint **9.39.5**, Vitest **4.1.12**, Playwright **1.65.0**, axe-core/Playwright **4.14.0**, Lighthouse **13.6.0** and Prettier **3.10.1**. `pnpm format` formats the code. ESLint remains on version 9 for compatibility with the Next.js configuration.
 
-Content is rendered on the server through the App Router. Next.js uses SSR and static generation where the route permits. All 80 URLs have their own headings and content; a shared template does not turn sections into anchors on a single page. Client components handle menus, FAQ, forms, themes, address copying and cookie settings.
+Content is rendered on the server through the App Router. Next.js uses SSR and static generation where the route permits. All 84 URLs have their own headings and content; a shared template does not turn sections into anchors on a single page. Client components handle menus, FAQ, forms, themes, address copying and cookie settings.
 
 | File / directory | Purpose |
 | --- | --- |
-| `src/content/routes.ts` | Central registry of 20 routes, their IDs and indexing rules. |
+| `src/content/routes.ts` | Central registry of 21 routes, their IDs and indexing rules. |
 | `src/content/pages/{bg,ru,en,fr}.json` | Structured pages, FAQ, related IDs and review status. |
 | `src/messages/{bg,ru,en,fr}.json` | Main interface dictionaries. |
-| `src/content/doctor.ts`, `clinic.ts`, `sources.ts` | Shared facts, contacts and supporting sources. |
+| `src/content/doctor.ts`, `clinic.ts`, `sources.ts`, `credentials.ts` | Shared facts, contacts and supporting sources. |
 | `src/content/placeholders.ts` | Unknown values, blocking fields and image manifest. |
 | `src/components/sections.tsx` | Editorial sections and page templates. |
 | `src/components/appointment`, `src/lib/appointment` | Browser-local message composer, modal, field validation, mailto and copying. |
 | `src/components/forms`, `src/lib/inquiries` | Separate legacy disabled/mock API contract; the current composer does not call it. |
 | `src/components/consent`, `src/lib/consent`, `src/lib/analytics` | CMP, themes, storage registry, consent-decision log and analytics gate. |
 | `src/lib/metadata.ts`, `jsonld.ts`, `content-check.ts` | Metadata, structured data and content preflight. |
-| `src/styles/tokens.css`, `src/app/globals.css` | Semantic tokens and layouts. |
+| `src/styles/tokens.css`, `src/app/globals.css`, `src/styles/motion.css` | Semantic tokens and layouts. |
 | `src/proxy.ts`, `src/i18n` | URL normalization, next-intl without browser language detection, and the site's consent-controlled language cookie. |
 | `tests`, `scripts` | Unit, SEO, browser and Lighthouse checks. |
 
@@ -76,7 +76,7 @@ pnpm exec playwright install
 | `pnpm typecheck` | Next.js route types and strict TypeScript. |
 | `pnpm test` | Vitest contracts, validation, consent and SEO logic. |
 | `pnpm test:seo` | Preview/public fixtures, metadata, alternates, sitemap and JSON-LD. |
-| `pnpm check:content` | All 80 pages, translation consistency, metadata, related IDs and publication mode. |
+| `pnpm check:content` | All 84 pages, translation consistency, metadata, related IDs and publication mode. |
 | `pnpm test:e2e` | Production site on port 3001 in Chromium, Firefox and WebKit. Run `pnpm build` first. |
 | `pnpm test:e2e:consent` | Separate production mock build in `.next-mock-prod` and server on port 3002, followed by cookie/storage/network scenarios. |
 | `pnpm test:visual` | Template screenshots, themes, four languages and the Chromium viewport matrix. |

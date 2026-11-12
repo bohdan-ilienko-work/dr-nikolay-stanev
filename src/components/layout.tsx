@@ -103,6 +103,46 @@ function ServicesMenu({ locale }: { locale: Locale }) {
     </details>
   );
 }
+function AboutMenu({ locale, pathname }: { locale: Locale; pathname: string }) {
+  const t = getMessages(locale);
+  return (
+    <details
+      className="about-dropdown nav-dropdown"
+      data-current={
+        pathname.startsWith(`/${locale}/about`) ? "true" : undefined
+      }
+      onKeyDown={(event) => {
+        if (event.key === "Escape") {
+          event.currentTarget.open = false;
+          event.currentTarget.querySelector("summary")?.focus();
+        }
+      }}
+    >
+      <summary>
+        {t.about}
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <path d="m3 4 3 3 3-3" fill="none" stroke="currentColor" />
+        </svg>
+      </summary>
+      <div className="nav-dropdown-menu">
+        <a
+          href={`/${locale}/about`}
+          aria-current={pathname === `/${locale}/about` ? "page" : undefined}
+        >
+          {t.about}
+        </a>
+        <a
+          href={`/${locale}/about/qualifications`}
+          aria-current={
+            pathname === `/${locale}/about/qualifications` ? "page" : undefined
+          }
+        >
+          {t.qualifications}
+        </a>
+      </div>
+    </details>
+  );
+}
 export function SiteHeader({ locale }: { locale: Locale }) {
   const t = getMessages(locale);
   const pathname = usePathname();
@@ -126,7 +166,9 @@ export function SiteHeader({ locale }: { locale: Locale }) {
         <Wordmark locale={locale} />
         <nav className="desktop-nav" aria-label={t.navLabel}>
           {ids.map((id) =>
-            id === "services" ? (
+            id === "about" ? (
+              <AboutMenu locale={locale} pathname={pathname} key={id} />
+            ) : id === "services" ? (
               <ServicesMenu locale={locale} key={id} />
             ) : (
               <a
@@ -193,6 +235,10 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           className="mobile-dialog"
           ref={modal}
           aria-label={t.menu}
+          onCancel={(event) => {
+            event.preventDefault();
+            close();
+          }}
           onClose={() => {
             document.body.style.overflow = "";
             trigger.current?.focus();
@@ -221,10 +267,21 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             </button>
           </div>
           <nav className="mobile-nav" aria-label={t.navLabel}>
-            {[...ids, "first-visit", "faq"].map((id) => {
+            {[
+              "about",
+              "qualifications",
+              ...ids.filter((id) => id !== "about"),
+              "first-visit",
+              "faq",
+            ].map((id) => {
               const route = routeById(id)!;
               return (
-                <a key={id} onClick={close} href={`/${locale}${route.path}`}>
+                <a
+                  key={id}
+                  onClick={close}
+                  href={`/${locale}${route.path}`}
+                  data-subnav={id === "qualifications" ? "true" : undefined}
+                >
                   {t[route.titleKey as keyof typeof t] as string}
                   <Arrow diagonal size={19} />
                 </a>

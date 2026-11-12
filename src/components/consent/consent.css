@@ -31,7 +31,7 @@
   --cc-overlay-bg: rgb(48 46 43 / 55%);
   --cc-modal-border-radius: 8px;
   --cc-btn-border-radius: 6px;
-  --cc-modal-transition-duration: 180ms;
+  --cc-modal-transition-duration: 0ms;
   --cc-z-index: 1000;
 }
 
@@ -137,6 +137,26 @@
   background: var(--surface);
   color: var(--text);
   box-shadow: 0 8px 24px rgb(48 46 43 / 9%);
+  animation: theme-popover-enter var(--motion-feedback, 160ms)
+    var(--motion-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+@keyframes theme-popover-enter {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes theme-popover-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 .theme-popover-title {
   margin: 4px 8px 8px;
@@ -186,6 +206,7 @@
 .mobile-dialog .theme-popover {
   left: 0;
   right: auto;
+  animation-name: theme-popover-fade;
 }
 .theme-note {
   max-width: 32rem;
@@ -317,6 +338,12 @@
   }
 }
 
+@media (max-width: 767px), (hover: none) {
+  .theme-popover {
+    animation-name: theme-popover-fade;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   #cc-main {
     --cc-modal-transition-duration: 0ms;
@@ -326,5 +353,8 @@
   #cc-main *::after {
     animation: none !important;
     transition: none !important;
+  }
+  .theme-popover {
+    animation: none !important;
   }
 }

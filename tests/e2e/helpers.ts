@@ -46,3 +46,16 @@ export async function chooseTheme(page: Page, locale: Locale, theme: 'light' | '
   if (theme !== 'system') await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
   await expectThemePersisted(page, theme);
 }
+
+/** Audit final visual contrast after real, finite entry/palette effects finish. */
+export async function waitForStableVisuals(page: Page) {
+  await page.waitForFunction(() => {
+    if (document.documentElement.hasAttribute('data-theme-changing') || document.querySelector('[data-motion-state="playing"]')) return false;
+    return Array.from(document.querySelectorAll('.locale-options, .appointment-dialog[open], .composer-preview')).every(element => {
+      const style = getComputedStyle(element);
+      if (style.display === 'none' || element.closest('[hidden]')) return true;
+      const transform = new DOMMatrix(style.transform);
+      return Number(style.opacity) === 1 && Math.abs(transform.m41) < 0.001 && Math.abs(transform.m42) < 0.001;
+    });
+  }, undefined, { timeout: 2000 });
+}

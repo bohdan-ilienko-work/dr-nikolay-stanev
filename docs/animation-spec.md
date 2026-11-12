@@ -4,117 +4,152 @@
 
 Use short, predictable transitions to orient visitors, clarify interface state and help them contact the doctor. The warm editorial design uses cream backgrounds, terracotta accents, warm graphite in dark mode, a genuine portrait and the supplied S mark.
 
-This specification describes the next phase. Existing routes, content, consent settings and contact methods remain in place. The theme defaults to System. The existing preference mechanism remembers an explicit choice after explaining it to the visitor.
+The local build implements the P0 interface transitions and editorial entrances across the page templates. The entrance distances and timing below reflect the request for more noticeable motion from either side. The secondary smiles and Hello illustration have been removed. Browser verification is in progress. The final results and known limitations are recorded in `docs/qa-report.md`. Publishing these changes requires the owner's approval.
 
-The hero, heading, portrait and appointment action are visible on first render. Keep the portrait and S mark stationary, without filters. Use native scrolling and avoid parallax, animated typing, bouncing teeth, glowing outlines, decorative gradients, autoplay and repeating effects.
+Routes, data, consent settings and contact methods stay independent of motion. System is the default theme. The existing preference mechanism remembers the explicit choice after explaining it to the visitor.
+
+The hero, heading, portrait and appointment action are visible on first render without waiting for scripts or animation. The portrait and S mark keep their original size, shape and colours. Scrolling remains native and effects are short, without parallax, animated typing, bouncing teeth, glowing outlines, decorative gradients, autoplay or loops.
 
 ## Priorities
 
-- **P0, interface feedback.** Give the menus, language and theme controls, FAQ, contact actions, address copy and appointment dialog short feedback. Apply state, focus, errors and telephone links immediately.
-- **P1, selective editorial entrances.** After P0 verification, reveal the introduction copy and a short group of first-visit steps on the homepage. Keep service detail pages static.
-- **P2, optional brand accent.** Consider one subtle effect for a secondary smile mark on the children's page or in the footer after core flows pass. Keep it away from the hero, clinical notices and errors.
+- **P0, interface feedback.** Menus, language and theme controls, FAQ, contact actions, address copy and the appointment dialog use short feedback. State, focus, errors and telephone links respond immediately.
+- **Editorial entrances.** Headings, independent text blocks, service rows, FAQs, education, contacts, related links, asides and footer groups enter from alternating directions. One controller handles marked targets and avoids duplicate nested effects.
+- **Photography and identity.** The family section shows a genuine photograph of the clinic. The figure enters as a unit without zoom, filters or distortion. The hero, portraits, S mark and map stay static.
 
 ## Component behaviour
 
 ### SiteHeader and MobileMenu
 
-Open on click or keyboard activation. The desktop panel fades in over 180 ms with `ease-out` and moves vertically up to 4 px. The mobile entrance may move vertically up to 6 px over the same duration. Play the entrance only when opening. Activate the dialog, background lock and initial focus immediately. Escape, the close button and navigation close the panel and return focus as appropriate. An optional exit fade is capped at 120 ms and may only play if it does not delay closing. Reduced motion removes the effects.
+Opening by click or keyboard triggers a 180 ms fade with `ease-out` and up to 4 px of vertical movement on desktop. The mobile panel can move vertically up to 6 px over the same duration. The entrance plays on open. Dialog activation, backdrop lock and initial focus are immediate. Escape, the close button and navigation close the menu right away and return focus as appropriate. Reduced motion skips movement and the fade.
 
 ### LocaleSwitcher
 
-Fade the menu in over 160 ms each time it opens, with up to 3 px vertical movement on desktop. Mobile uses only the fade. The label and selected state update right away, and links immediately go to the equivalent URL. SVG flags stay static. Escape and focus return work independently of the effect. Reduced motion opens the list immediately.
+The language list fades in over 160 ms, moving vertically by 3 px on desktop. Mobile and devices without hover use only the fade. The selected label and check update immediately, and the links go to their corresponding URLs. SVG flags stay static. Escape and focus return are independent of the entrance. Reduced motion opens the list immediately.
 
 ### ThemeSwitcher
 
-An explicit Light, Dark or System selection or a change in the OS palette while in System may trigger a 180 ms `ease-state` transition for background, text and borders. Apply the initial colours before first paint. Photos, logo and layout stay static. Consent, server acknowledgement, local storage and error handling are independent of motion. Choosing a theme does not enable analytics. Reduced motion changes colours immediately.
+The popover fades in over 160 ms and moves by 3 px on desktop, with fade alone on mobile and devices without hover. An explicit Light, Dark or System choice or a change to the OS palette while in System can trigger an actual palette change. Background, text and borders transition over 180 ms using `ease-state` after applying the theme. Photos, logo and layout remain static.
+
+`ThemeMotion` uses one MutationObserver on the applied `data-theme` attribute and enables transitions temporarily through `data-theme-changing`. It observes the applied palette independently of theme selection and storage. The attribute is removed immediately under reduced motion. Unmount cleans up the observer, listener and timer.
+
+Resolve the initial colours before first paint. Consent, server acknowledgement, local storage and error handling are independent of motion. Choosing a theme does not enable analytics. Reduced motion changes palette instantly.
 
 ### Buttons and AppointmentActions
 
-Desktop hover changes colours over 160 ms with `ease-state`. The arrow may move up to 2 px with `ease-out` over 160 ms. Touch uses the pressed state. Focus rings, `tel:` and appointment navigation respond immediately. Reduced motion skips transition frames.
+Desktop hover transitions background and text colours over 160 ms with `ease-state`. The arrow moves 2 px over 160 ms with `ease-out` when the viewport is at least 768 px wide and the device has hover and a fine pointer. Touch uses a pressed state. Focus rings, `tel:` and navigation respond immediately. Reduced motion skips transition frames.
 
 ### FaqAccordion
 
-Update the answer and `aria-expanded` immediately and rotate the indicator by 45° over 160 ms. Prefer instant height changes. A single measured transition of up to 180 ms can be considered if required, provided it does not measure per frame or clip long translations. Permit multiple open answers. Use the same behaviour at all widths, avoid auto-scrolling and expose answers in server HTML without JavaScript. Reduced motion updates the answer and indicator immediately.
+Activation updates `aria-expanded` and starts a 280 ms `ease-state` CSS Grid height transition in either direction, using `grid-template-rows: 0fr` to `1fr`. An inner wrapper uses `min-height: 0` and clips overflow. Padding is on the nested content. The indicator rotates by 45° over 160 ms. Rapid clicks reverse the current CSS transition. Timers, `transitionend` and manual measurements are unnecessary.
+
+Several items can be open. On closing, apply `aria-hidden` and `inert` immediately. Return focus to the question control first if focus is in the answer. The same behaviour applies at all widths and with no automatic scrolling. Reduced motion removes the transition, including when the setting changes mid-animation.
+
+After hydration, the grid wrapper leaves the `hidden` state and uses `data-faq-enhanced` and `data-faq-open`. Server-rendered closed answers have `hidden` without `inert` or `aria-hidden`, so the existing noscript rule exposes text and links. Long translations open to their natural height.
 
 ### ServiceList
 
-Use a 160 ms colour transition on hover or focus. The desktop arrow may move by up to 2 px. Keep the row and its content static and immediately visible at all widths. Reduced motion applies the state immediately with visible focus.
+Service headings transition colours over 160 ms. The arrow moves 2 px on hover or visible focus on desktop, and stays static on mobile and devices without hover. Keep the row itself static during feedback. Headings and descriptions are immediately available. Reduced motion changes state immediately and preserves visible focus.
+
+### Shared editorial entrance
+
+Mark independent blocks with `data-motion="reveal"`. On desktop, `data-motion-from="left"` starts at −56 px horizontally, `right` starts at +56 px, and `up` or an unspecified direction starts 24 px lower. The effect lasts 560 ms, interpolating opacity from .15 to 1 with `cubic-bezier(.22, 1, .36, 1)`. At widths up to 767 px, duration is 480 ms and displacement is 24 px horizontally or 16 px vertically. `data-motion-delay` is bounded to 0–120 ms.
+
+A block plays once at its first viewport intersection with `threshold: 0`. Initially visible and already passed targets remain static, including near the restored scroll position after hydration. The server HTML stays fully visible while the observer waits.
+
+Service rows and FAQs alternate directions. ContentSections brings headings and body copy from opposite sides. Education and contact columns enter from either side, asides from the right and related links from below. Footer navigation groups enter from the left, below and right. The address copy beside the map moves while the map and marker stay stationary. Hero content and portraits are excluded.
 
 ### DoctorIntro
 
-Play one 240 ms `ease-out` entrance for the homepage introduction copy as it first enters the viewport. Use up to 8 px on desktop or 6 px on mobile, with an optional fade from .85 to 1. The portrait and compact introductions on service pages are static. Use the final position and visibility without JavaScript or with reduced motion.
+`.intro-copy` enters from the left under the shared rules, both on the homepage and in compact introductions elsewhere. The portrait stays still. The whole section and its paragraphs avoid additional nested effects. Without JavaScript or with reduced motion, the copy uses its final position and full visibility.
 
 ### VisitSteps
 
-Reveal the three steps as a group once on viewport entry. Desktop timing is 180 ms per item with delays of 0, 30 and 60 ms, completing in 240 ms. Move up to 6 px and fade from .85 to 1. Mobile shows all steps together with up to 4 px of movement. Keep step numbers stationary. Reduced motion skips the group effect.
+Introductory copy enters from the left. The `data-motion="visit-steps"` group enters from the right. Only the direct text `div` children of the first three `li` elements animate. List items and numbers stay static. Each entrance normally takes 560 ms on desktop or 480 ms on mobile with opacity .15 to 1. Direction comes from the group unless the text element specifies it.
+
+Desktop delays are 0, 80 and 160 ms, completing in 720 ms with no additional delay. Mobile delays are 0, 40 and 80 ms, completing in 560 ms. An additional delay is capped at 120 ms. The controller can shorten effects to keep the group within 800 ms from its start. `fill: backwards` holds the initial frame during the delay. Finished effects leave no forward fill or inline styles.
 
 ### ContactPanel
 
-Contacts are always accessible. Links use the 160 ms feedback, with the telephone number stationary. After copying the address, show confirmation immediately in a reserved area, with an optional 150 ms fade at all widths. Announce the status once through `aria-live`. The local SVG map and address marker remain static. Reduced motion skips the fade.
+Contact headings and copy enter from either side under the shared rules. Content is fully visible before JavaScript loads and while waiting to enter. Focus settles an effect immediately, subject to the pointer handling below. Links use 160 ms feedback without shifting the telephone number. Actual address copy shows a confirmation immediately in a reserved area and fades it in over 150 ms in either layout. Reduced motion skips the fade. The `aria-live` message is announced once. The local map and its address marker remain static without fade, zoom or pan.
 
 ### InquiryForm and appointment dialog
 
-Open the dialog with a fade and up to 6 px vertical movement over 180 ms using `ease-out`. Close and return focus immediately. Keep contact fields, the optional description and actions accessible. A form step or actual status can use up to a 150 ms fade without moving or delaying field access. Mobile and reduced motion update content immediately.
+The desktop dialog opens with a 180 ms `ease-out` fade and 6 px of vertical movement. Mobile and devices without hover open the dialog and change form content immediately. Closing calls `dialog.close()` and restores focus right away.
 
-Link errors to their fields and focus them without a shake. Show real pending states without artificial delays. The `mailto:` action opens a draft in the visitor's email app. The call action opens the telephone app. Avoid simulated delivery, appointment confirmation, response timers, patient counts and confetti.
+The form includes contact fields, an optional reason and explicit actions. Desktop draft preview and verified copy status fade in over up to 150 ms. Reserved status space avoids layout movement. The standalone InquiryForm links errors to its fields. Errors receive immediate focus without shaking. Show genuine pending states and skip artificial wait times. `mailto:` opens a draft and the call action opens the telephone app. Avoid simulated delivery, booking confirmation, timers, patient counts and confetti. Reduced motion changes all form states immediately.
 
-### Secondary smile and cookies
+### Family photograph and cookies
 
-P2 allows one 240 ms `CheshireMark` entrance for an appropriate children's or footer block, with opacity .85 to 1 and up to 2 px of movement. Keep it static on mobile and under reduced motion. Leave the S mark static.
+The family section uses the real Dentiko interior from the official gallery. The figure enters from the left and the text from the right under the shared rules. The photograph and caption move as one unit. The 8:5 crop measures up to 480×300 px on desktop. The children's hero uses the same image to the right of the copy from 1000 px and in the shared column below that width. It loads eagerly, stays static and appears once. Source P03 in `docs/sources.md` records the source and reuse approval status.
 
-Cookie consent and settings use immediate actions for accept, reject and withdraw. Opening settings does not grant consent. Show the actual saved state without a decorative entrance or delay.
+Cookie consent and settings use immediate accept, reject and withdrawal actions. Opening settings does not grant consent. Display the actual saved state without a decorative entrance or delay.
 
 ## Parameters and tokens
 
 | Token | Value | Use |
 | --- | --- | --- |
 | `--motion-feedback` | 160 ms | Hover and FAQ indicator |
-| `--motion-panel` | 180 ms | Menu and dialog entrance |
+| `--motion-panel` | 180 ms | Menu and dialog entrance, theme colours |
 | `--motion-status` | 150 ms | Status feedback |
-| `--motion-reveal` | 240 ms | Single text entrance |
-| `--motion-stagger` | 30 ms | Group of three visit steps |
-| `--motion-distance` | 8 px | Maximum desktop P1 displacement |
-| `--motion-distance-mobile` | 6 px | General mobile maximum |
+| `--motion-reveal` | 560 ms | Desktop editorial entrance |
+| `--motion-reveal-mobile` | 480 ms | Mobile editorial entrance |
+| `--motion-stagger` | 80 ms | Desktop group step, 40 ms on mobile |
+| `--motion-distance` | 56 px | Desktop horizontal displacement |
+| `--motion-distance-mobile` | 24 px | Mobile horizontal displacement |
 | `--motion-ease-out` | `cubic-bezier(.22, 1, .36, 1)` | Entrance and settling |
 | `--motion-ease-state` | `cubic-bezier(.2, 0, 0, 1)` | Colour and short feedback |
 
-Cap decorative effects at 300 ms including group delays. Avoid springs, overshoot and `transition: all`. Example of the proposed rules:
+Vertical displacement is capped at 24 px on desktop and 16 px on mobile. Individual delay is 0–120 ms and the group budget is 800 ms including delays. Avoid springs, overshoot and `transition: all`.
+
+This shortened example illustrates the CSS in `src/styles/motion.css`. The popover and appointment dialog have component styles.
 
 ```css
 :root {
   --motion-feedback: 160ms;
-  --motion-ease-state: cubic-bezier(.2, 0, 0, 1);
+  --motion-ease-state: cubic-bezier(0.2, 0, 0, 1);
 }
 .text-link {
-  transition: color var(--motion-feedback) var(--motion-ease-state);
+  transition:
+    background-color var(--motion-feedback) var(--motion-ease-state),
+    color var(--motion-feedback) var(--motion-ease-state),
+    border-color var(--motion-feedback) var(--motion-ease-state);
 }
 @media (prefers-reduced-motion: reduce) {
-  .text-link {
-    transition: none;
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
   }
 }
 ```
 
 ## Accessibility and performance
 
-Use CSS for feedback and a small IntersectionObserver, with Web Animations API if needed, for one-time entrances. Initial content is always visible. Prefer transforms and opacity. Keep image size, margins and layout static. Check FAQ height-change cost and use instant disclosure if it stutters. Avoid permanent scroll listeners or broad `will-change`.
+CSS handles interface feedback. `EditorialMotion` mounts once in the locale layout and uses one IntersectionObserver and Web Animations API for individual targets and visit-step text groups. It cleans up and registers new targets when the pathname changes. Content is visible by default. The debugging `data-motion-state` attribute reports `pending`, `playing`, `played` or `static` without affecting visibility. A WeakSet tracks elements in memory and prevents replay.
 
-Cancel active effects when reduced motion is enabled. Keyboard interaction, Escape, focus return and status announcements work independently of `animationend`. Closed dialogs are excluded from tab order. Make visible text carry error and state information, with one announcement per change.
+Web Animations API entrances use only transforms and opacity, with backwards fill for delayed targets. Entrances leave layout, image sizes and margins intact. FAQ is the only height transition and uses CSS Grid. There are no permanent scroll handlers, per-frame measurements or broad `will-change` selectors.
 
-## Implementation plan
+Enabling reduced motion cancels active Web Animations API effects and settles pending targets. CSS effects stop through the media query. Disabling reduced motion does not replay consumed effects. Resize cancels running effects and leaves targets that become visible static. Focus settles a pending or active target, and already focused targets are skipped when registering. During a pointer press the running effect pauses in place so the target stays under the pointer until native click targeting. Outside a pointer press, keyboard and programmatic focus settle the effect immediately.
 
-1. Put P0 tokens in `src/styles/tokens.css` and common transitions in `src/app/globals.css`. Keep the server content and semantics in `layout.tsx`, `interactive.tsx` and `sections.tsx`.
-2. Check theme behaviour in `ConsentController.tsx` and `consent.css`. Review `InquiryForm.tsx` and `forms.css`, and the appointment controller, composer and styles in `src/components/appointment`. Keep draft preparation independent of server delivery.
-3. Add one shared P1 mechanism for DoctorIntro and VisitSteps on the homepage. Check no JavaScript, repeated viewport entry and reduced motion before broadening scope.
-4. Evaluate the P2 smile in `src/components/ui.tsx` independently. Keep the supplied mark in `src/components/brand.tsx` static.
-5. Add targeted browser and visual checks and record results in `docs/qa-report.md`. Each priority can be validated separately.
+Unmount disconnects the observer, removes listeners and cancels active effects. Keyboard access, Escape, focus return, links and `aria-live` work independently of `animationend`. Closed dialogs are excluded from tab order, and text communicates errors and state.
+
+## Implementation
+
+1. Tokens live in `src/styles/tokens.css` and shared rules in `src/styles/motion.css`, imported after `globals.css` in the locale layout. `layout.tsx`, `interactive.tsx` and `sections.tsx` retain semantic server content and existing actions. `src/components/faq.css` contains the bidirectional 280 ms FAQ transition and reduced-motion override.
+2. `src/components/motion/ThemeMotion.tsx` observes the palette. `src/components/consent/consent.css` handles the popover and immediate cookie consent settings. ConsentController retains consent and persistence. Form and appointment feedback is defined in `src/components/forms` and `src/components/appointment`. Draft preparation is independent of the server transport.
+3. `EditorialMotion.tsx` and `editorial-motion.ts` implement the shared entrance. Targets are in `sections.tsx`, `interactive.tsx`, `footer.tsx` and the page template. Visit-step effects apply to text only.
+4. The secondary smiles and Hello illustration were removed. The family photograph uses the shared figure entrance, and the hero, portraits, supplied S mark and map stay static.
+5. `tests/unit/editorial-motion.test.ts` checks the initial viewport skip, group budget, no replay, static numbers, mobile parameters, reduced motion, focus, resize and cleanup. Six targeted tests, scoped lint and TypeScript passed during controller implementation. Browser checks are in progress.
+
+Publication, Git push and the artefact update require approval for this local implementation.
 
 ## Acceptance criteria
 
-- Check all four locales at 320, 375, 390, 768, 1024 and 1440 px. Long French labels fit, and dialogs and forms remain accessible with a screen keyboard.
-- Check both palettes, System under both OS settings and the remembered explicit choice. Verify the first paint and original portrait colours.
-- Read the main pages, contacts and FAQ with JavaScript disabled. Verify reduced motion skips decorative movement, staggering and delays.
-- Verify Tab, Shift+Tab, Enter, Escape, visible focus, focus return, closed panel exclusion and single status announcements.
-- Keep the hero and primary action immediately visible, images free of additional layout shifts and scrolling native. Avoid replaying intrusive cascades when a page is reopened.
-- Verify that `mailto:` prepares a draft and the demo form does not imply delivery, confirmed booking or a response time.
-- Run lint, type checking, the build and targeted browser checks. Compare three equally configured mobile Lighthouse runs for the homepage, a service page and contacts before and after. Record measured results and manual observations.
+- Check BG, RU, EN and FR at 320, 375, 390, 768, 1024 and 1440 px. Long French labels fit and dialogs and forms remain accessible with a screen keyboard.
+- Check both palettes, System under both OS settings and the remembered explicit choice. Verify first paint and original portrait colours.
+- Read the main pages, contacts and FAQ without JavaScript. Verify reduced motion skips decorative movement, staggering and delays.
+- Verify Tab, Shift+Tab, Enter, Escape, visible focus, focus return, closed panel exclusion and single status announcements during transitions.
+- Keep the hero and primary action immediately visible, images free of additional layout shifts and scrolling native. Repeat viewport entry does not replay a target, and the group stays within 800 ms.
+- Verify `mailto:` prepares a draft and the demo form does not imply delivery, confirmed booking or a response time.
+- Run lint, type checking, the build and targeted browser checks. Compare three equally configured mobile Lighthouse runs for the homepage, a service page and contacts before and after. Record measurements and observations in the QA report.

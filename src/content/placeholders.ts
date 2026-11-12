@@ -1,4 +1,8 @@
-import { portraitAlt, pendingMediaAlt } from "@/messages/media";
+import {
+  portraitAlt,
+  pendingMediaAlt,
+  clinicFamilyAlt,
+} from "@/messages/media";
 import type { Locale } from "./routes";
 export type Placeholder = {
   key: string;
@@ -35,7 +39,12 @@ export const placeholders: Placeholder[] = [
     "media",
     "Real portrait found and used locally by explicit user instruction; publication rights remain unconfirmed",
   ],
-  ["CLINIC_PHOTOS", false, "media", "Approved clinic and entrance photographs"],
+  [
+    "CLINIC_PHOTOS",
+    false,
+    "media",
+    "Official clinic gallery photograph found for explicit local use; publication rights remain unconfirmed",
+  ],
   ["WORK_PROCESS_PHOTO", false, "media", "Approved working-process photograph"],
   [
     "MICROSCOPE_PHOTO",
@@ -127,8 +136,15 @@ export const placeholders: Placeholder[] = [
 ].map(([key, requiredForPublic, scope, description]) => ({
   key: key as string,
   value:
-    key === "DOCTOR_PORTRAIT" ? "/images/dr-nikolay-stanev-portrait.jpg" : null,
-  status: key === "DOCTOR_PORTRAIT" ? "found-awaiting-rights" : "missing",
+    key === "DOCTOR_PORTRAIT"
+      ? "/images/dr-nikolay-stanev-portrait.jpg"
+      : key === "CLINIC_PHOTOS"
+        ? "/images/dentiko-family-waiting-area.jpg"
+        : null,
+  status:
+    key === "DOCTOR_PORTRAIT" || key === "CLINIC_PHOTOS"
+      ? "found-awaiting-rights"
+      : "missing",
   requiredForPublic: requiredForPublic as boolean,
   scope: scope as Placeholder["scope"],
   description: description as string,
@@ -208,9 +224,36 @@ export const doctorSecondaryPortrait: MediaAsset = {
   focalPoint: { x: 50, y: 35 },
   alt: portraitAlt,
 };
+export const clinicFamilyPhoto: MediaAsset = {
+  key: "CLINIC_PHOTOS",
+  src: "/images/dentiko-family-waiting-area.jpg",
+  status: "verified-public",
+  sourceIds: ["P03"],
+  sourceUrl: "https://dentiko.bg/wp-content/uploads/2023/07/DSC9301.jpg",
+  sourcePageUrl:
+    "https://dentiko.bg/%D0%B3%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%8F/",
+  checkedAt: "2026-11-13",
+  width: 2000,
+  height: 1335,
+  bytes: 165322,
+  author: null,
+  copyrightNotice: null,
+  creditSource:
+    "Official Dentiko gallery and WordPress attachment 1116. Caption, photographer credit and copyright metadata are empty; no author is inferred.",
+  usageRights: "pending-confirmation",
+  subjectConsent: null,
+  localUseAuthorized: true,
+  localUseAuthorization:
+    "The user explicitly requested replacing the home family illustration with a genuine doctor-at-work or clinic photograph in the local preview on 2026-11-13. This does not establish copyright-holder permission for publication.",
+  approvedForPublic: false,
+  aspectRatio: "8/5",
+  focalPoint: { x: 35, y: 55 },
+  alt: clinicFamilyAlt,
+};
 export const mediaManifest: MediaAsset[] = [
   doctorPortrait,
   doctorSecondaryPortrait,
+  clinicFamilyPhoto,
   {
     ...doctorPortrait,
     key: "DOCTOR_PORTRAIT_SOURCE_CROP",
@@ -224,7 +267,6 @@ export const mediaManifest: MediaAsset[] = [
     focalPoint: { x: 50, y: 40 },
   },
   ...[
-    "CLINIC_PHOTOS",
     "WORK_PROCESS_PHOTO",
     "MICROSCOPE_PHOTO",
     "EDUCATION_PHOTOS",

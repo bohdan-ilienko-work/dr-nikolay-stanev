@@ -1,0 +1,28 @@
+/* The answer's accessibility state is immediate; only its visual track eases. */
+.faq-list .faq-answer {
+  padding: 0;
+}
+.faq-answer[data-faq-enhanced="true"] {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 280ms
+    var(--motion-ease-state, cubic-bezier(0.2, 0, 0, 1));
+}
+.faq-answer[data-faq-enhanced="true"][data-faq-open="true"] {
+  grid-template-rows: 1fr;
+}
+.faq-answer-clip {
+  min-height: 0;
+  overflow: hidden;
+  /* Preserve the visible focus outline of the answer's left-aligned link. */
+  padding-inline: var(--space-2);
+  margin-inline: calc(-1 * var(--space-2));
+}
+.faq-answer-content {
+  padding: 0 var(--space-6) var(--space-5) 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-answer[data-faq-enhanced="true"] {
+    transition: none;
+  }
+}

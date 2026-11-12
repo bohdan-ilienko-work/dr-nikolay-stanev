@@ -2,7 +2,7 @@ import { test, expect, type Locator } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { languageNames } from '../../src/messages/language';
 import { locales, type Locale } from '../../src/content/routes';
-import { getMessages, getPage, chooseTheme, expectThemePersisted } from './helpers';
+import { getMessages, getPage, chooseTheme, expectThemePersisted, waitForStableVisuals } from './helpers';
 
 const colors: Record<Locale, string> = { bg: '#fff', ru: '#fff', en: '#012169', fr: '#002395' };
 
@@ -27,8 +27,9 @@ async function expectLanguageLinks(container: Locator, suffix: string) {
     await expect(link).toHaveAttribute('href', `/${locale}${suffix}`);
     await expectFlag(link.locator('svg.locale-flag'), locale);
     const box = await link.boundingBox();
-    expect(box?.height).toBeGreaterThanOrEqual(44);
-    expect(box?.width).toBeGreaterThanOrEqual(44);
+    // Transform matrices can introduce sub-millionth CSS-pixel rounding.
+    expect(box?.height).toBeGreaterThanOrEqual(43.99);
+    expect(box?.width).toBeGreaterThanOrEqual(43.99);
     expect(/\p{Regional_Indicator}/u.test(await link.innerText())).toBe(false);
   }
 }
@@ -99,6 +100,7 @@ for (const theme of ['light', 'dark'] as const) {
     await page.goto('/en');
     await chooseTheme(page, 'en', theme);
     await page.locator('header .locale-switcher summary').click();
+    await waitForStableVisuals(page);
     const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     expect(result.violations.map(item => ({ id: item.id, impact: item.impact, nodes: item.nodes.map(node => node.target) }))).toEqual([]);
   });

@@ -1,5 +1,4 @@
 import { getMessages } from "@/messages";
-import { CheshireMark } from "@/components/ui";
 import "./globals.css";
 export default function GlobalNotFound() {
   const t = getMessages("bg");
@@ -12,7 +11,6 @@ export default function GlobalNotFound() {
       <body>
         <main className="container">
           <div className="status-page">
-            <CheshireMark />
             <p className="eyebrow">404</p>
             <h1>{t.notFoundTitle}</h1>
             <p>{t.notFoundBody}</p>

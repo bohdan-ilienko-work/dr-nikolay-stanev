@@ -62,8 +62,8 @@
       },
       {
         "question": "Does the doctor work with the NHIF?",
-        "answer": "The published biography states that Dr. Stanev works with the Bulgarian National Health Insurance Fund (НЗОК). Ask which arrangements apply to your situation; the website does not promise coverage of every service.",
-        "linkId": "first-visit"
+        "answer": "Yes, Dr. Stanev works with the NHIF. Before booking, ask the doctor or Dentiko reception which services are covered and what conditions apply.",
+        "linkId": "contact"
       }
     ],
     "relatedIds": [
@@ -149,6 +149,48 @@
     "relatedIds": [
       "education",
       "first-visit",
+      "contact"
+    ]
+  },
+  {
+    "id": "qualifications",
+    "locale": "en",
+    "path": "/about/qualifications",
+    "status": "review",
+    "title": "Education & Qualifications | Dr. Nikolay Stanev",
+    "description": "Dr. Nikolay Stanev’s dental education, research, continuing training and teaching, with original university documents and published sources.",
+    "h1": "Education & qualifications",
+    "eyebrow": "A professional path",
+    "intro": "Dental education in Sofia, research in Varna and continuing professional development. Explore the original documents and the work behind the practice.",
+    "updatedAt": "2026-11-13",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "2012 · Dental Medicine",
+        "body": [
+          "Dr. Stanev graduated in Dental Medicine from Medical University — Sofia in 2012."
+        ]
+      },
+      {
+        "title": "Research in children’s oral health",
+        "body": [
+          "His research examines the influence of parents on children’s oral health. Medical University — Varna publishes the dissertation abstract and doctoral procedure documents from 2022."
+        ]
+      },
+      {
+        "title": "Continuing professional development",
+        "body": [
+          "Published professional biographies describe further training in endodontics, children’s dentistry and other areas. The records below link to the relevant sources."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "about",
+      "education",
+      "children",
       "contact"
     ]
   },
@@ -1037,8 +1079,8 @@
       },
       {
         "question": "Does the doctor work with the NHIF?",
-        "answer": "The published biography states that Dr. Stanev works with the Bulgarian National Health Insurance Fund (НЗОК). Ask which arrangements apply to your situation; the website does not promise coverage of every service.",
-        "linkId": "first-visit"
+        "answer": "Yes, Dr. Stanev works with the NHIF. Before booking, ask the doctor or Dentiko reception which services are covered and what conditions apply.",
+        "linkId": "contact"
       },
       {
         "question": "What should I prepare for a first visit?",

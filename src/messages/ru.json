@@ -122,5 +122,8 @@
   "secondaryPortraitAlt": "Портрет доктора Николая Станева из профиля Dentiko",
   "chapter": "В этом разделе",
   "familyGreeting": "Привет.",
-  "educationField": "Дентальная медицина"
+  "educationField": "Дентальная медицина",
+  "qualifications": "Образование и квалификация",
+  "qualificationsLink": "Образование и научная работа",
+  "researchRecord": "Автореферат · Медицинский университет Варны"
 }

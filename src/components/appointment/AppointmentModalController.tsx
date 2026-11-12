@@ -42,6 +42,7 @@ export function AppointmentModalController({
   const originTrigger = useRef<HTMLElement | null>(null);
   const originalOverflow = useRef("");
   const isOpen = useRef(false);
+  const pointerStartedOutside = useRef(false);
   const [opening, setOpening] = useState<{
     intent: AppointmentIntent;
     key: number;
@@ -109,6 +110,7 @@ export function AppointmentModalController({
   function close() {
     if (!isOpen.current) return;
     isOpen.current = false;
+    pointerStartedOutside.current = false;
     dialog.current?.close();
     setOpening(null);
     document.documentElement.removeAttribute("data-appointment-open");
@@ -235,6 +237,35 @@ export function AppointmentModalController({
       className="appointment-dialog"
       aria-labelledby={titleId}
       onKeyDown={trapTab}
+      onPointerDown={(event) => {
+        const bounds = event.currentTarget.getBoundingClientRect();
+        pointerStartedOutside.current =
+          event.button === 0 &&
+          event.target === event.currentTarget &&
+          (event.clientX < bounds.left ||
+            event.clientX > bounds.right ||
+            event.clientY < bounds.top ||
+            event.clientY > bounds.bottom);
+      }}
+      onPointerCancel={() => {
+        pointerStartedOutside.current = false;
+      }}
+      onClick={(event) => {
+        const startedOutside = pointerStartedOutside.current;
+        pointerStartedOutside.current = false;
+        if (!startedOutside || event.target !== event.currentTarget) return;
+        const bounds = event.currentTarget.getBoundingClientRect();
+        if (
+          event.clientX < bounds.left ||
+          event.clientX > bounds.right ||
+          event.clientY < bounds.top ||
+          event.clientY > bounds.bottom
+        ) {
+          event.preventDefault();
+          event.stopPropagation();
+          close();
+        }
+      }}
       onCancel={(event) => {
         event.preventDefault();
         close();

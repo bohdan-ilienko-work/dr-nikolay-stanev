@@ -1,8 +1,9 @@
 "use client";
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { getMessages } from "@/messages";
 import { routeById, type Locale } from "@/content/routes";
 import type { FaqItem } from "@/content/types";
+import "./faq.css";
 export function FaqAccordion({
   items,
   locale,
@@ -13,57 +14,89 @@ export function FaqAccordion({
   const t = getMessages(locale);
   const prefix = useId();
   const [expanded, setExpanded] = useState<number[]>([]);
+  const [enhanced, setEnhanced] = useState(false);
+  useEffect(() => {
+    // Closed SSR content stays compatible with the no-JavaScript override.
+    const frame = requestAnimationFrame(() => setEnhanced(true));
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  const toggle = (index: number, button: HTMLButtonElement) => {
+    const answer = document.getElementById(`${prefix}-a${index}`);
+    if (expanded.includes(index) && answer?.contains(document.activeElement)) {
+      button.focus();
+    }
+    // Accessibility state changes now; the optional CSS transition never gates it.
+    setExpanded((current) =>
+      current.includes(index)
+        ? current.filter((value) => value !== index)
+        : [...current, index],
+    );
+  };
+
   return (
     <div className="faq-list">
-      {items.map((item, i) => (
-        <div className="faq-item" key={item.question}>
-          <h3>
-            <button
-              className="faq-question"
-              id={`${prefix}-q${i}`}
-              aria-expanded={expanded.includes(i)}
-              aria-controls={`${prefix}-a${i}`}
-              onClick={() =>
-                setExpanded((v) =>
-                  v.includes(i) ? v.filter((n) => n !== i) : [...v, i],
-                )
-              }
-            >
-              {item.question}
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                aria-hidden="true"
-              >
-                <path
-                  d="M3 10h14M10 3v14"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.2"
-                />
-              </svg>
-            </button>
-          </h3>
+      {items.map((item, i) => {
+        const open = expanded.includes(i);
+        return (
           <div
-            className="faq-answer"
-            id={`${prefix}-a${i}`}
-            role="region"
-            aria-labelledby={`${prefix}-q${i}`}
-            hidden={!expanded.includes(i)}
+            className="faq-item"
+            key={item.question}
+            data-motion="reveal"
+            data-motion-from={i % 2 ? "left" : "right"}
           >
-            <p>{item.answer}</p>
-            {item.linkId && (
-              <a
-                className="text-link"
-                href={`/${locale}${routeById(item.linkId)!.path}`}
+            <h3>
+              <button
+                className="faq-question"
+                id={`${prefix}-q${i}`}
+                aria-expanded={open}
+                aria-controls={`${prefix}-a${i}`}
+                onClick={(event) => toggle(i, event.currentTarget)}
               >
-                {t.faqMore} →
-              </a>
-            )}
+                {item.question}
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3 10h14M10 3v14"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.2"
+                  />
+                </svg>
+              </button>
+            </h3>
+            <div
+              className="faq-answer"
+              id={`${prefix}-a${i}`}
+              role="region"
+              aria-labelledby={`${prefix}-q${i}`}
+              hidden={!enhanced && !open}
+              aria-hidden={enhanced ? !open : undefined}
+              inert={enhanced && !open ? true : undefined}
+              data-faq-enhanced={enhanced ? "true" : undefined}
+              data-faq-open={open ? "true" : "false"}
+            >
+              <div className="faq-answer-clip">
+                <div className="faq-answer-content">
+                  <p>{item.answer}</p>
+                  {item.linkId && (
+                    <a
+                      className="text-link"
+                      href={`/${locale}${routeById(item.linkId)!.path}`}
+                    >
+                      {t.faqMore} →
+                    </a>
+                  )}
+                </div>
+              </div>
+            </div>
           </div>
-        </div>
-      ))}
+        );
+      })}
     </div>
   );
 }
@@ -91,7 +124,7 @@ export function CopyAddress({
       >
         {t.copyAddress}
       </button>
-      <p aria-live="polite" className="small muted">
+      <p aria-live="polite" className="small muted copy-status">
         {message}
       </p>
     </div>

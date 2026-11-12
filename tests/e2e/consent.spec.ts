@@ -607,6 +607,7 @@ test("a failed informed theme acknowledgement does not write optional storage or
   );
   await page.emulateMedia({ colorScheme: "light" });
   await page.goto("/en");
+  await waitForCmpReady(page);
   await page
     .getByRole("button", { name: consentCopy.en.theme, exact: true })
     .first()

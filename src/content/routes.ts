@@ -3,6 +3,7 @@ export type Locale = (typeof locales)[number];
 export type RouteKind =
   | "home"
   | "about"
+  | "credentials"
   | "catalog"
   | "service"
   | "children"
@@ -28,6 +29,14 @@ export const routes = [
     path: "/about",
     kind: "about",
     titleKey: "about",
+    indexable: true,
+    medical: false,
+  },
+  {
+    id: "qualifications",
+    path: "/about/qualifications",
+    kind: "credentials",
+    titleKey: "qualifications",
     indexable: true,
     medical: false,
   },

@@ -6,7 +6,7 @@ The later user feedback replaces the original green palette with the warm palett
 
 ## Sources of truth
 
-`src/styles/tokens.css` owns semantic colours, type sizes, spacing, radii and container values. `src/app/globals.css` owns page composition. Component-specific CSS consumes those roles. This document describes the intended relationship between the tokens; it does not authorise introducing disconnected values into each component.
+`src/styles/tokens.css` owns semantic colours, type sizes, spacing, radii, container values and motion tokens. `src/app/globals.css` owns page composition; `src/styles/motion.css`, loaded afterwards, owns shared functional motion. Component-specific CSS consumes those roles. This document describes the intended relationship between the tokens; it does not authorise introducing disconnected values into each component.
 
 The design-md warm editorial reference informed hierarchy, rhythm and restraint. The specified Playfair Display / Manrope pairing and the user's final palette govern this site's identity. Do not copy another brand's wordmark, proprietary font, illustration or component styling.
 
@@ -54,7 +54,7 @@ Current buttons and fields use restrained 5 px corners. The hero portrait uses a
 
 ## Photography and identity
 
-The primary mark is a carefully set text wordmark. A simple original smile mark is secondary: appropriate for children, a small footer detail or 404, not for the header, clinical warnings or form errors. Do not reproduce a recognisable film character or use realistic teeth or glowing eyes.
+The supplied S artwork and carefully set localized wordmark carry the identity. Following the latest user request, all secondary smile marks and the empty Hello composition are removed, including the footer, children page and 404. The family section uses a genuine Dentiko interior photograph with recorded provenance; do not replace it with invented people or stock patients. Keep its frame compact at 8:5 and at most 480 px wide / 300 px high. The children page places this same static, eager-loaded image beside the hero text from 1000 px and stacks below; do not add a second photograph beneath the hero.
 
 Use the genuine doctor portrait in the hero and an appropriate smaller biography portrait. Images have known dimensions/aspect ratio, localised alt and a recorded focal point; preserve the face at all breakpoints. The hero image should load promptly; secondary images may be lazy. No generated or stock person is presented as Dr. Stanev, a patient or an event attendee.
 
@@ -62,17 +62,31 @@ Other unprovided photographs are omitted or replaced by a composed editorial are
 
 ## Interaction and access
 
-Desktop navigation uses readable links and collapses before collisions. Mobile navigation has labelled controls, Escape dismissal and focus return. Locale choices pair readable native language names with decorative local SVG flags; the names remain the accessible labels. The primary appointment action leads to the independent appointment/contact page and never implies a confirmed slot.
+Desktop navigation uses readable links and collapses before collisions. Mobile navigation has labelled controls, Escape dismissal and focus return. Locale choices pair readable native language names with decorative local SVG flags; the names remain the accessible labels. The primary appointment action opens the local contact-draft modal with JavaScript and retains the independent appointment/contact page as its link fallback. Neither path implies a confirmed slot or a sent message.
 
 The compact theme control is a 44×44 px icon trigger. Its small popover exposes three clearly labelled modes with checked state, arrow navigation, Escape and focus return. System is the initial selected mode without a valid saved preference, and remains a distinct selected mode even when its resolved colour matches Light or Dark. Before selection, the popover explains that choosing a mode will remember it. An explicit choice permits only the preferences category through the CMP; it never grants analytics permission. Memory is written only after the decision is stored and server-acknowledged, with a maximum 180-day TTL. There is no separate Remember action or extra dialog. Merely visiting writes no optional preference. Withdrawing preferences removes the saved mode and returns System. This documents the implementation; final operator/legal approval of the consent wording remains required.
 
 Cookie controls follow the same typography and palette. Acceptance and rejection are equally prominent. At 320 px the initial mock banner takes space in document flow rather than covering contact or appointment actions; the settings dialog remains scrollable and operable by keyboard.
 
-Use visible `focus-visible`, meaningful landmarks, a skip link, properly associated field labels/errors and an `aria-live` result. Aim for 44 px touch targets. FAQ answers remain in server HTML and become usable without JavaScript. Do not communicate a state through colour alone.
+Use visible `focus-visible`, meaningful landmarks, a skip link, properly associated field labels/errors and an `aria-live` result. Aim for 44 px touch targets. FAQ answers remain in server HTML and become usable without JavaScript. Hydrated answers use a 0fr/1fr grid wrapper with inner content padding; closed answers are immediately inert and aria-hidden, and closing returns focus from an answer link to its question. SSR answers have no inert/aria-hidden so the noscript display override keeps links accessible. Do not communicate a state through colour alone.
 
-Use approximately 150–220 ms for small state/colour transitions; disable decorative movement for reduced-motion preferences. Content is never hidden pending an entrance animation. No scroll-jacking, autoplay video, glow, glass effects, decorative gradients, endless carousels or cursor-following decoration.
+Use the implemented motion tokens: feedback 160 ms, panel/theme 180 ms, status 150 ms and editorial reveal 560 ms desktop / 480 ms mobile. Functional actions, focus, errors and Escape never wait for effects. FAQ opens and closes through a 280 ms CSS grid-track transition with a 160 ms icon turn; aria-expanded and closed-region inert/aria-hidden change immediately. Rapid toggles reverse the current transition without timers, and reduced motion makes the final state immediate. Desktop arrows move at most 2 px with hover and a fine pointer. Appointment panels and preview/copy status changes are immediate on mobile or devices without hover. Cookie controls have no decorative entrance or artificial waiting.
+
+`ThemeMotion` observes applied `data-theme` changes and enables only background, text and border colour transitions. It neither chooses a theme nor changes consent/storage. The initial System/saved palette is applied before paint without an entrance transition. Portraits, the supplied logo and map never receive filters, zoom or motion.
+
+`EditorialMotion` uses one shared IntersectionObserver and WAAPI across page templates. The latest user request supersedes the previous home-only scope and 300 ms decorative limit. Explicit `data-motion="reveal"` blocks enter from alternating left/right directions; the default up direction is available for related/footer groups. Desktop uses 560 ms, 56 px horizontal or 24 px vertical; mobile up to 767 px uses 480 ms, 24 px horizontal or 16 px vertical. Opacity runs from 0.15 to 1 with `cubic-bezier(.22, 1, .36, 1)`. Optional per-target delay is capped at 120 ms.
+
+The three visit-step text divs use 80 ms desktop / 40 ms mobile stagger. List items and numbers remain still, and the complete group is capped at 800 ms including every delay. Backwards-fill holds the initial frame only during a delay; there is no forward fill or post-completion inline styling. Never nest reveal targets so one piece of content receives compounded motion.
+
+Apply the explicit markers to editorial headings/body blocks, service rows, FAQ items, course columns, contact text, related/aside and footer navigation groups. DoctorIntro text can reveal in both full and compact forms. The genuine clinic family-photo figure may enter as one unit opposite the family copy, without zoom, filters or an extra image animation. Hero, doctor portraits, supplied logo and map stay static. All smile animations and their artwork have been removed.
+
+Already visible or passed content is skipped during hydration or scroll restoration. Below-fold content remains fully readable before JavaScript and while awaiting entry; observer threshold is zero. Each DOM element plays once. Keyboard/programmatic focus entering a pending or running group immediately leaves it static. A pointer press holds the current pose until the native click target is acquired, then settles the group, keeping the link under the pointer without delaying its action. Reduced-motion changes, resize and unmount cancel active animations; cleanup removes observers/listeners. There are no scroll listeners or persistent will-change declarations.
+
+The detailed implemented contract is in `docs/animation-spec.md`. Local browser verification is in progress; this guidance does not claim completed visual/performance QA. Motion changes remain local until the user approves publication. No scroll-jacking, autoplay video, glow, glass effects, decorative gradients, endless carousels or cursor-following decoration.
 
 ## Review
+
+The About menu groups biography and Education & Qualifications on desktop; mobile presents the second route as a subordinate entry. The qualifications page uses a genuine university dissertation-abstract cover beside a ruled chronology of ten sourced records. Dates describe their actual evidence, and 2022 is the abstract/procedure year. No diploma scans, course certificates, awards or clinical specialty titles are invented. Compact doctor introductions use two columns: biography and a concise education/research summary, stacking on mobile.
 
 Check the home, service, children, course and contact templates in all four languages, light/dark themes, at 320, 375, 390, 768, 1024 and 1440 px, plus the CSS viewport corresponding to 200% browser zoom. Inspect the genuine portrait crop, long French labels, menu collisions, button hierarchy, contrast and footer access. Capture and inspect actual browser results; automated overflow tests alone do not approve the design.
 

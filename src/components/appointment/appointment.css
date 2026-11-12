@@ -19,6 +19,28 @@ html[data-appointment-open="true"] body {
 .appointment-dialog::backdrop {
   background: rgb(48 46 43 / 48%);
 }
+.appointment-dialog[open] {
+  animation: appointment-panel-enter var(--motion-panel, 180ms)
+    var(--motion-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+@keyframes appointment-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes composer-state-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 .appointment-dialog-header {
   position: sticky;
   top: 0;
@@ -180,6 +202,19 @@ html[data-appointment-open="true"] body {
 .composer-status:empty {
   display: none;
 }
+.composer-preview {
+  animation: composer-state-enter var(--motion-status, 150ms)
+    var(--motion-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+.composer-copy-status,
+.composer-copy-status:empty {
+  display: block;
+  min-block-size: 1.55em;
+}
+.composer-copy-status:not(:empty) {
+  animation: composer-state-enter var(--motion-status, 150ms)
+    var(--motion-ease-state, cubic-bezier(0.2, 0, 0, 1));
+}
 .composer-recipient {
   padding-block: 16px;
   border-block: 1px solid var(--border);
@@ -278,9 +313,20 @@ html[data-appointment-open="true"] body {
     padding: 16px;
   }
 }
+@media (max-width: 767px), (hover: none) {
+  .appointment-dialog[open],
+  .composer-preview,
+  .composer-copy-status:not(:empty) {
+    animation: none;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
-  .appointment-dialog * {
+  .appointment-dialog,
+  .appointment-dialog::backdrop,
+  .appointment-dialog *,
+  .appointment-composer * {
     scroll-behavior: auto;
+    animation: none !important;
     transition: none;
   }
 }

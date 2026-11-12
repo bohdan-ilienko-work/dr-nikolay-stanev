@@ -81,3 +81,14 @@ A later map request is implemented with locally served SVG derived from bounded 
 ## Remembered language override — 13 November 2026
 
 The user explicitly requested that selecting English also make a later visit to `/` open English. All header, mobile-menu and footer language controls now disclose memory before selection. Their explicit action uses only the preferences category; after the decision acknowledgement, `stanev_locale` remembers one of the four supported locales for up to 180 days. It neither grants analytics nor resets an existing theme. The proxy uses this choice only for unprefixed URLs and validates consent before reading it; an explicit locale URL still wins. No browser-language detection is added. Unprefixed redirects are now private, non-cacheable 307 responses with `Vary: Cookie`; the former unconditional `/` → `/bg` 308 is superseded. Withdrawal or invalid/expired permission clears optional language storage. This change does not save the private composer’s communication-language field.
+
+
+## Motion and evidence follow-up — 13 November 2026
+
+Later user instructions replace the initial home-only, restrained reveal plan with clear left/right entrances throughout all page templates. Functional state, focus, consent and links stay independent of motion. Reveals use shared IO/WAAPI (560/480 ms); FAQ height opens and closes over 280 ms. Reduced motion is immediate. Pointer-origin focus preserves a pressed block’s current position until the native click target is acquired; keyboard focus completes it immediately. This prevents animated controls from moving away between press and release.
+
+All decorative smile artwork was removed. A real, sourced Dentiko waiting-area photograph replaces the family illustration. Its rendered frame is capped at 480×300 px; the children’s hero pairs text and image in two columns from 1000 px and stacks them below. Clicking the appointment backdrop closes the modal only if the press also began outside; an inside drag does not discard the draft.
+
+The user requested a dedicated education/qualifications page. `/[locale]/about/qualifications` adds four localized routes, bringing the total to 84. Ten evidence-backed records, an authentic university abstract cover and original source links replace invented certificate imagery. The 2022 label identifies the abstract and announced doctoral procedure, not an inferred diploma date. Desktop About navigation groups biography and qualifications; mobile exposes the second item beneath About.
+
+The new source and motion changes remain local. Updating the existing public Sites preview requires the user’s explicit approval, as requested in this conversation.

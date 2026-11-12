@@ -199,7 +199,7 @@ test("all visible home appointment links open the same modal and return focus wi
   page,
 }) => {
   await page.goto("/en");
-  const links = page.locator('a[href="/en/appointment"]:visible');
+  const links = page.locator('a[href="/en/appointment"]:visible:not([inert] *)');
   const count = await links.count();
   expect(count).toBeGreaterThanOrEqual(3);
   for (let index = 0; index < count; index += 1) {

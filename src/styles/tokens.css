@@ -72,6 +72,16 @@
   --tracking-heading: -0.7px;
   --tracking-label: 1.5px;
   --transition: 180ms;
+  --motion-feedback: 160ms;
+  --motion-panel: 180ms;
+  --motion-status: 150ms;
+  --motion-reveal: 560ms;
+  --motion-reveal-mobile: 480ms;
+  --motion-stagger: 80ms;
+  --motion-distance: 56px;
+  --motion-distance-mobile: 24px;
+  --motion-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-ease-state: cubic-bezier(0.2, 0, 0, 1);
 }
 .dark,
 [data-theme="dark"] {

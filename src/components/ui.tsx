@@ -8,6 +8,7 @@ export function Arrow({
 }) {
   return (
     <svg
+      className="motion-arrow"
       width={size}
       height={size}
       viewBox="0 0 24 24"
@@ -55,24 +56,6 @@ export function Phone() {
         d="m7 3 3 5-3 3c2 3 3 4 6 6l3-3 5 3c-1 4-3 5-6 4C9 19 5 15 3 9 2 6 3 4 7 3Z"
         stroke="currentColor"
         strokeWidth="1.5"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-export function CheshireMark() {
-  return (
-    <svg
-      className="cheshire"
-      viewBox="0 0 160 100"
-      fill="none"
-      aria-hidden="true"
-    >
-      <path
-        d="M27 44c24 35 82 35 106 0M43 25l7-8 8 8m44 0 8-8 7 8M43 58c23 12 52 12 75 0"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
         strokeLinejoin="round"
       />
     </svg>

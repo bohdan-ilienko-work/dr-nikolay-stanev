@@ -3,7 +3,6 @@ import { routeById, type Locale, type RouteId } from "@/content/routes";
 import { doctor } from "@/content/doctor";
 import { addresses } from "@/content/clinic";
 import { CookieSettingsButton } from "./consent";
-import { CheshireMark } from "./ui";
 import { FooterLocaleLinks } from "./layout";
 import { Wordmark } from "./brand";
 export function SiteFooter({ locale }: { locale: Locale }) {
@@ -27,16 +26,14 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             <a href={doctor.phoneHref} className="footer-phone">
               {doctor.phone.value}
             </a>
-            <div style={{ marginTop: 20 }}>
-              <CheshireMark />
-            </div>
           </div>
-          <div>
+          <div data-motion="reveal" data-motion-from="left">
             <div className="footer-title">{t.patientNavigation}</div>
             <nav className="footer-links" aria-label={t.patientNavigation}>
               {(
                 [
                   "about",
+                  "qualifications",
                   "services",
                   "children",
                   "first-visit",
@@ -47,7 +44,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               ).map(link)}
             </nav>
           </div>
-          <div>
+          <div
+            data-motion="reveal"
+            data-motion-from="up"
+            data-motion-delay="60"
+          >
             <div className="footer-title">{t.professionalNavigation}</div>
             <nav className="footer-links" aria-label={t.professionalNavigation}>
               {(["education", "broken-instrument-removal"] as RouteId[]).map(
@@ -55,7 +56,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               )}
             </nav>
           </div>
-          <div>
+          <div
+            data-motion="reveal"
+            data-motion-from="right"
+            data-motion-delay="120"
+          >
             <div className="footer-title">{t.policyNavigation}</div>
             <nav className="footer-links" aria-label={t.policyNavigation}>
               {(["privacy", "cookies", "legal"] as RouteId[]).map(link)}

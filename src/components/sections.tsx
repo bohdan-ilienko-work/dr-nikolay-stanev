@@ -9,10 +9,11 @@ import { clinic, addresses } from "@/content/clinic";
 import {
   doctorPortrait,
   doctorSecondaryPortrait,
+  clinicFamilyPhoto,
 } from "@/content/placeholders";
 import type { ContentSection, PageContent } from "@/content/types";
 import { readConfig } from "@/lib/env";
-import { Arrow, CheshireMark, InfoIcon, Phone, Pin, TextLink } from "./ui";
+import { Arrow, InfoIcon, Phone, Pin, TextLink } from "./ui";
 import { FaqAccordion, CopyAddress } from "./interactive";
 import { ClinicMap } from "./clinic-map";
 
@@ -98,6 +99,37 @@ export function AppointmentActions({
   );
 }
 
+export function ClinicFamilyPhoto({
+  locale,
+  motion = true,
+  priority = false,
+}: {
+  locale: Locale;
+  motion?: boolean;
+  priority?: boolean;
+}) {
+  return (
+    <figure
+      className="family-photo"
+      data-motion={motion ? "reveal" : undefined}
+      data-motion-from="left"
+    >
+      <div className="family-photo-frame">
+        <Image
+          src={clinicFamilyPhoto.src!}
+          alt={clinicFamilyPhoto.alt[locale]}
+          width={clinicFamilyPhoto.width!}
+          height={clinicFamilyPhoto.height!}
+          sizes="(max-width: 767px) 90vw, (max-width: 1199px) 42vw, 480px"
+          loading={priority ? "eager" : "lazy"}
+          style={{ objectPosition: "35% 55%" }}
+        />
+      </div>
+      <figcaption>Dentiko · Varna</figcaption>
+    </figure>
+  );
+}
+
 export function EditorialHero({
   locale,
   page,
@@ -138,9 +170,11 @@ export function EditorialHero({
 export function DoctorIntro({
   locale,
   compact = false,
+  motion = true,
 }: {
   locale: Locale;
   compact?: boolean;
+  motion?: boolean;
 }) {
   const t = getMessages(locale);
   return (
@@ -151,7 +185,11 @@ export function DoctorIntro({
           <span className="intro-label">{t.biographyLabel}</span>
         </div>
       )}
-      <div className="intro-copy">
+      <div
+        className="intro-copy"
+        data-motion={motion ? "reveal" : undefined}
+        data-motion-from="left"
+      >
         <p className="eyebrow">{t.about}</p>
         <h2>{t.doctorIntroTitle}</h2>
         <p className="editorial-text">{t.doctorIntroBody}</p>
@@ -165,7 +203,36 @@ export function DoctorIntro({
           </div>
         )}
         <TextLink href={`/${locale}/about`}>{t.moreAbout}</TextLink>
+        {!compact && (
+          <TextLink href={`/${locale}/about/qualifications`}>
+            {t.qualificationsLink}
+          </TextLink>
+        )}
       </div>
+      {compact && (
+        <aside
+          className="intro-credentials"
+          data-motion="reveal"
+          data-motion-from="right"
+        >
+          <p className="eyebrow">{t.qualifications}</p>
+          <div className="credential-milestone">
+            <span className="serif">2012</span>
+            <p>
+              {t.educationPlace}
+              <br />
+              <span className="muted">{t.educationField}</span>
+            </p>
+          </div>
+          <div className="credential-milestone">
+            <span className="serif">2022</span>
+            <p>{t.researchRecord}</p>
+          </div>
+          <TextLink href={`/${locale}/about/qualifications`}>
+            {t.qualificationsLink}
+          </TextLink>
+        </aside>
+      )}
     </section>
   );
 }
@@ -179,7 +246,13 @@ export function ServiceList({ locale }: { locale: Locale }) {
         .map((r, i) => {
           const p = getPage(locale, r.id);
           return (
-            <a className="service-row" href={`/${locale}${r.path}`} key={r.id}>
+            <a
+              className="service-row"
+              href={`/${locale}${r.path}`}
+              key={r.id}
+              data-motion="reveal"
+              data-motion-from={i % 2 ? "left" : "right"}
+            >
               <span className="number">{String(i + 1).padStart(2, "0")}</span>
               <h3>{t[r.titleKey as keyof typeof t] as string}</h3>
               <p>{p.intro}</p>
@@ -193,17 +266,27 @@ export function ServiceList({ locale }: { locale: Locale }) {
   );
 }
 
-export function VisitSteps({ locale }: { locale: Locale }) {
+export function VisitSteps({
+  locale,
+  motion = true,
+}: {
+  locale: Locale;
+  motion?: boolean;
+}) {
   const t = getMessages(locale);
   return (
     <div className="visit-layout">
-      <div className="visit-intro">
+      <div className="visit-intro" data-motion="reveal" data-motion-from="left">
         <p className="eyebrow">{t.firstVisit}</p>
         <h2>{t.visitTitle}</h2>
         <p>{t.visitIntro}</p>
         <TextLink href={`/${locale}/first-visit`}>{t.firstVisit}</TextLink>
       </div>
-      <ol className="visit-steps">
+      <ol
+        className="visit-steps"
+        data-motion={motion ? "visit-steps" : undefined}
+        data-motion-from="right"
+      >
         {t.visitSteps.map((step, i) => (
           <li key={step.title}>
             <span className="visit-number">0{i + 1}</span>
@@ -222,7 +305,11 @@ export function ContactPanel({ locale }: { locale: Locale }) {
   const t = getMessages(locale);
   return (
     <section className="contact-panel">
-      <div className="contact-heading">
+      <div
+        className="contact-heading"
+        data-motion="reveal"
+        data-motion-from="left"
+      >
         <p className="eyebrow">{t.contact}</p>
         <h2>{t.contactTitle}</h2>
         <p className="small muted">{t.byAppointment}</p>
@@ -236,7 +323,12 @@ export function ContactPanel({ locale }: { locale: Locale }) {
           <Arrow size={18} />
         </a>
       </div>
-      <div className="contact-main">
+      <div
+        className="contact-main"
+        data-motion="reveal"
+        data-motion-from="right"
+        data-motion-delay="80"
+      >
         <p className="small muted">{t.doctorPhone}</p>
         <a
           className="contact-phone"
@@ -289,11 +381,15 @@ export function HomePage({
         </div>
       </div>
       <div className="container section">
-        <DoctorIntro locale={locale} />
+        <DoctorIntro locale={locale} motion />
       </div>
       <section className="services-section section">
         <div className="container services-layout">
-          <div className="services-heading">
+          <div
+            className="services-heading"
+            data-motion="reveal"
+            data-motion-from="left"
+          >
             <p className="eyebrow">{t.services}</p>
             <h2>{t.servicesTitle}</h2>
             <p>{t.servicesIntro}</p>
@@ -307,18 +403,17 @@ export function HomePage({
         </div>
       </section>
       <section className="container section visit-section">
-        <VisitSteps locale={locale} />
+        <VisitSteps locale={locale} motion />
       </section>
       <section className="family-band">
         <div className="container family-section">
-          <div className="family-visual">
-            <CheshireMark />
-            <p className="family-art-label">{t.heroLead}</p>
-            <span className="family-word serif" aria-hidden="true">
-              {t.familyGreeting}
-            </span>
-          </div>
-          <div className="family-content">
+          <ClinicFamilyPhoto locale={locale} />
+          <div
+            className="family-content"
+            data-motion="reveal"
+            data-motion-from="right"
+            data-motion-delay="80"
+          >
             <p className="eyebrow">{t.children}</p>
             <h2>{t.forParents}</h2>
             <p>{t.childrenBody}</p>
@@ -333,11 +428,20 @@ export function HomePage({
       </section>
       <section className="education-band">
         <div className="container education-layout">
-          <div className="education-meta">
+          <div
+            className="education-meta"
+            data-motion="reveal"
+            data-motion-from="left"
+          >
             <p className="eyebrow">{t.educationAudience}</p>
             <span>Dr. Nikolay Stanev</span>
           </div>
-          <div className="education-copy">
+          <div
+            className="education-copy"
+            data-motion="reveal"
+            data-motion-from="right"
+            data-motion-delay="80"
+          >
             <h2>{t.forColleagues}</h2>
             <p>{t.educationBody}</p>
             <TextLink href={`/${locale}/education`}>{t.education}</TextLink>
@@ -345,7 +449,7 @@ export function HomePage({
         </div>
       </section>
       <section className="container section faq-layout">
-        <div>
+        <div data-motion="reveal" data-motion-from="left">
           <p className="eyebrow">FAQ</p>
           <h2>{t.faqTitle}</h2>
           <TextLink href={`/${locale}/faq`}>{t.allFaq}</TextLink>
@@ -376,7 +480,9 @@ export function Breadcrumbs({
       ? "education"
       : page.path.startsWith("/children/")
         ? "children"
-        : null;
+        : page.path.startsWith("/about/")
+          ? "about"
+          : null;
   return (
     <nav className="breadcrumbs" aria-label={breadcrumbLabels[locale]}>
       <ol>
@@ -400,15 +506,19 @@ export function PageHero({
   locale,
   page,
   actions = false,
+  media,
 }: {
   locale: Locale;
   page: PageContent;
   actions?: boolean;
+  media?: ReactNode;
 }) {
   const t = getMessages(locale);
   const preview = readConfig().contentMode === "preview";
   return (
-    <header className={`page-hero page-hero-${page.id}`}>
+    <header
+      className={`page-hero page-hero-${page.id}${media ? " page-hero-with-media" : ""}`}
+    >
       <div className="page-hero-content">
         <p className="eyebrow">{page.eyebrow}</p>
         <h1>{page.h1}</h1>
@@ -425,6 +535,11 @@ export function PageHero({
             }
           />
         )}
+        {page.id === "about" && (
+          <TextLink href={`/${locale}/about/qualifications`}>
+            {t.qualificationsLink}
+          </TextLink>
+        )}
       </div>
       {preview && page.medicalReviewStatus === "pending" && (
         <p className="review-note">
@@ -432,6 +547,7 @@ export function PageHero({
           {t.reviewPending}
         </p>
       )}
+      {media && <div className="page-hero-media">{media}</div>}
     </header>
   );
 }
@@ -447,8 +563,15 @@ export function ContentSections({
     <div className="content-sections" lang={locale}>
       {sections.map((s, i) => (
         <section className="content-section" key={`${s.title}-${i}`}>
-          <h2>{s.title}</h2>
-          <div className="section-body">
+          <h2 data-motion="reveal" data-motion-from={i % 2 ? "right" : "left"}>
+            {s.title}
+          </h2>
+          <div
+            className="section-body"
+            data-motion="reveal"
+            data-motion-from={i % 2 ? "left" : "right"}
+            data-motion-delay="80"
+          >
             {s.body.map((p, n) => (
               <p key={n}>{p}</p>
             ))}
@@ -484,7 +607,11 @@ export function ContentAside({
 }) {
   const t = getMessages(locale);
   return (
-    <aside className="content-aside">
+    <aside
+      className="content-aside"
+      data-motion="reveal"
+      data-motion-from="right"
+    >
       <p className="eyebrow">Dentiko · Varna</p>
       <h2>{t.contactTitle}</h2>
       <p>{t.byAppointment}</p>
@@ -510,7 +637,11 @@ export function RelatedPages({
   const t = getMessages(locale);
   return (
     ids.length > 0 && (
-      <section className="section related-section">
+      <section
+        className="section related-section"
+        data-motion="reveal"
+        data-motion-from="up"
+      >
         <p className="eyebrow">{t.related}</p>
         <div className="related-links">
           {ids.map((id) => (
@@ -530,11 +661,11 @@ export function CourseSummary({ locale }: { locale: Locale }) {
   const course = getPage(locale, "broken-instrument-removal");
   return (
     <section className="course-summary">
-      <div>
+      <div data-motion="reveal" data-motion-from="left">
         <p className="eyebrow">{t.educationAudience}</p>
         <h2>{course.h1}</h2>
       </div>
-      <div>
+      <div data-motion="reveal" data-motion-from="right" data-motion-delay="80">
         <p className="muted">{t.courseDates}</p>
         <a
           className="text-link"
@@ -553,7 +684,11 @@ export function ContactDetails({ locale }: { locale: Locale }) {
   return (
     <div className="contact-page">
       <div className="contact-details">
-        <section className="contact-block">
+        <section
+          className="contact-block"
+          data-motion="reveal"
+          data-motion-from="left"
+        >
           <h2>{t.doctorPhone}</h2>
           <a
             className="contact-phone"
@@ -566,7 +701,11 @@ export function ContactDetails({ locale }: { locale: Locale }) {
           </a>
           <p className="muted">{t.byAppointment}</p>
         </section>
-        <section className="contact-block">
+        <section
+          className="contact-block"
+          data-motion="reveal"
+          data-motion-from="right"
+        >
           <h2>{t.reception}</h2>
           {clinic.receptionPhones.value!.map((p, i) => (
             <a
@@ -578,14 +717,18 @@ export function ContactDetails({ locale }: { locale: Locale }) {
             </a>
           ))}
         </section>
-        <section className="contact-block">
+        <section
+          className="contact-block"
+          data-motion="reveal"
+          data-motion-from="left"
+        >
           <h2>{t.availableLanguages}</h2>
           <p className="muted">{t.languages}</p>
         </section>
       </div>
       <div className="contact-location">
         <ClinicMap locale={locale} />
-        <div>
+        <div data-motion="reveal" data-motion-from="right">
           <p className="eyebrow">Dentiko · Varna</p>
           <h2>{t.addressLabel}</h2>
           <address>{addresses[locale]}</address>

@@ -62,7 +62,9 @@ export function structuredData(page: PageContent) {
         ? "education"
         : page.path.startsWith("/children/")
           ? "children"
-          : null;
+          : page.path.startsWith("/about/")
+            ? "about"
+            : null;
     if (parent)
       crumbs.push({
         name: t[parent],

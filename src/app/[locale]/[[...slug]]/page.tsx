@@ -20,12 +20,13 @@ import {
   VisitSteps,
   PlaceholderMedia,
   CourseSummary,
+  ClinicFamilyPhoto,
 } from "@/components/sections";
 import { FaqAccordion } from "@/components/interactive";
-import { CheshireMark } from "@/components/ui";
 import { InquiryForm } from "@/components/forms/InquiryForm";
 import { AppointmentComposer } from "@/components/appointment/AppointmentComposer";
 import { doctor } from "@/content/doctor";
+import { CredentialsEvidence } from "@/components/credentials-evidence";
 import {
   CookieRegistryTable,
   CookieSettingsButton,
@@ -81,6 +82,11 @@ export default async function Page({ params }: Props) {
             route.kind === "event" ||
             route.kind === "course"
           }
+          media={
+            route.kind === "children" ? (
+              <ClinicFamilyPhoto locale={locale} motion={false} priority />
+            ) : undefined
+          }
         />
         {policy && config.contentMode === "preview" && (
           <p className="gap-note policy-draft">{t.policyDraft}</p>
@@ -100,10 +106,8 @@ export default async function Page({ params }: Props) {
           </section>
         )}
         {route.kind === "education" && <CourseSummary locale={locale} />}
-        {route.kind === "children" && (
-          <div style={{ color: "var(--accent)", marginBottom: 32 }}>
-            <CheshireMark />
-          </div>
+        {route.kind === "credentials" && (
+          <CredentialsEvidence locale={locale} />
         )}
         {route.kind === "appointment" && (
           <div className="content-with-aside">
@@ -128,6 +132,7 @@ export default async function Page({ params }: Props) {
             </div>
           </div>
         ) : (
+          route.kind !== "credentials" &&
           page.sections.length > 0 && (
             <div
               className={
@@ -149,7 +154,11 @@ export default async function Page({ params }: Props) {
           )
         )}
         {route.id === "cookies" && (
-          <section className="section">
+          <section
+            className="section"
+            data-motion="reveal"
+            data-motion-from="up"
+          >
             <CookieRegistryTable locale={locale} />
             <div style={{ marginTop: 24 }}>
               <CookieSettingsButton
@@ -161,7 +170,7 @@ export default async function Page({ params }: Props) {
         )}
         {page.faq.length > 0 && (
           <section className="section faq-layout">
-            <div>
+            <div data-motion="reveal" data-motion-from="left">
               <p className="eyebrow">FAQ</p>
               <h2>{t.faqTitle}</h2>
             </div>

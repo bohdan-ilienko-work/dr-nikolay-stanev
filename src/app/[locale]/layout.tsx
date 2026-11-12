@@ -10,7 +10,10 @@ import { SiteHeader } from "@/components/layout";
 import { SiteFooter } from "@/components/footer";
 import { AppointmentModalController } from "@/components/appointment/AppointmentModalController";
 import { doctor } from "@/content/doctor";
+import { EditorialMotion } from "@/components/motion/EditorialMotion";
+import { ThemeMotion } from "@/components/motion/ThemeMotion";
 import "../globals.css";
+import "../../styles/motion.css";
 const sans = localFont({
   src: "../../../public/fonts/Manrope-Variable.woff2",
   display: "swap",
@@ -50,6 +53,8 @@ export default async function LocaleLayout({
       <body>
         <NextIntlClientProvider>
           <ConsentController locale={locale}>
+            <ThemeMotion />
+            <EditorialMotion />
             <a className="skip-link" href="#main-content">
               {t.skip}
             </a>
@@ -65,7 +70,7 @@ export default async function LocaleLayout({
             <noscript>
               <style>
                 {
-                  ".faq-answer[hidden]{display:block}.faq-question{pointer-events:none}"
+                  "@layer base{.faq-answer[hidden]{display:block!important}}.faq-question{pointer-events:none}"
                 }
               </style>
             </noscript>

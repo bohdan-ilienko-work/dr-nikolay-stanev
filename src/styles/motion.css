@@ -1,0 +1,157 @@
+/* Functional state and focus never wait for these optional visual effects. */
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--panel-offset, 4px));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes status-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.nav-dropdown[open] > .nav-dropdown-menu {
+  --panel-offset: 4px;
+  animation: menu-enter var(--motion-panel) var(--motion-ease-out);
+}
+.locale-switcher[open] > .locale-options {
+  --panel-offset: 3px;
+  animation: menu-enter var(--motion-feedback) var(--motion-ease-out);
+}
+.mobile-dialog[open] {
+  --panel-offset: 6px;
+  animation: menu-enter var(--motion-panel) var(--motion-ease-out);
+}
+.button,
+.text-link,
+.copy-button,
+.faq-question,
+.service-row h3,
+.theme-trigger,
+.locale-options a,
+.nav-dropdown-menu a {
+  transition:
+    background-color var(--motion-feedback) var(--motion-ease-state),
+    color var(--motion-feedback) var(--motion-ease-state),
+    border-color var(--motion-feedback) var(--motion-ease-state);
+}
+.faq-question > svg {
+  flex-shrink: 0;
+  transition: transform var(--motion-feedback) var(--motion-ease-out);
+}
+.copy-status {
+  min-block-size: 3.1em;
+  max-width: 100%;
+}
+.copy-status:not(:empty) {
+  animation: status-enter var(--motion-status) var(--motion-ease-state);
+}
+/* Restrict palette interpolation to actual changes after the first paint. */
+html[data-theme-changing]
+  :is(
+    body,
+    .site-header,
+    .site-footer,
+    section,
+    .home-language-strip,
+    .family-band,
+    .education-band,
+    .contact-band,
+    .mobile-dialog,
+    .nav-dropdown-menu,
+    .locale-options,
+    .theme-popover,
+    .appointment-dialog,
+    .appointment-dialog-header,
+    .content-aside,
+    button,
+    input,
+    select,
+    textarea,
+    a,
+    summary,
+    h1,
+    h2,
+    h3,
+    p,
+    address,
+    .eyebrow,
+    .muted,
+    .footer-title,
+    .footer-links,
+    .footer-bottom
+  ) {
+  transition:
+    background-color var(--motion-panel) var(--motion-ease-state),
+    color var(--motion-panel) var(--motion-ease-state),
+    border-color var(--motion-panel) var(--motion-ease-state);
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  :is(.button, .text-link, .service-row) .motion-arrow {
+    transition: transform var(--motion-feedback) var(--motion-ease-out);
+  }
+  :is(.button, .text-link, .service-row):is(:hover, :focus-visible)
+    .motion-arrow {
+    transform: translateX(2px);
+  }
+  .service-row:focus-visible h3 {
+    color: var(--accent);
+  }
+}
+@media (max-width: 767px), (hover: none) {
+  .locale-switcher[open] > .locale-options {
+    --panel-offset: 0px;
+  }
+}
+@media (hover: none) {
+  /* Touch gets a real pressed state, without a sticky synthetic hover. */
+  .button:hover {
+    background: var(--action-bg);
+  }
+  .button.secondary:hover {
+    background: transparent;
+  }
+  .button:active {
+    background: var(--action-hover);
+  }
+  .button.secondary:active {
+    background: var(--surface-soft);
+  }
+  .text-link:hover {
+    text-decoration-thickness: 1px;
+  }
+  .service-row:hover h3 {
+    color: var(--text);
+  }
+  .service-row:active h3 {
+    color: var(--accent);
+  }
+  .locale-options a:hover,
+  .nav-dropdown-menu a:hover {
+    color: inherit;
+    background: transparent;
+  }
+  .locale-options a:active,
+  .nav-dropdown-menu a:active {
+    color: var(--accent);
+    background: var(--surface-soft);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

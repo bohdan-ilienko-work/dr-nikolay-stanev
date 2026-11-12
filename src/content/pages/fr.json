@@ -62,8 +62,8 @@
       },
       {
         "question": "Le docteur travaille-t-il avec la caisse bulgare НЗОК ?",
-        "answer": "La biographie publiée indique que le Dr Stanev travaille avec la Caisse nationale bulgare d'assurance maladie (НЗОК). Demandez quelles dispositions s'appliquent à votre situation ; le site Web ne promet pas une couverture de tous les services.",
-        "linkId": "first-visit"
+        "answer": "Oui, le Dr Stanev travaille avec la NHIF (НЗОК). Avant de prendre rendez-vous, demandez au docteur ou à l’accueil de Dentiko quels soins sont pris en charge et à quelles conditions.",
+        "linkId": "contact"
       }
     ],
     "relatedIds": [
@@ -149,6 +149,48 @@
     "relatedIds": [
       "education",
       "first-visit",
+      "contact"
+    ]
+  },
+  {
+    "id": "qualifications",
+    "locale": "fr",
+    "path": "/about/qualifications",
+    "status": "review",
+    "title": "Formation et qualifications | Dr Nikolay Stanev",
+    "description": "Formation dentaire, recherche, formation continue et enseignement du Dr Nikolay Stanev, avec les documents universitaires originaux et leurs sources.",
+    "h1": "Formation et qualifications",
+    "eyebrow": "Un parcours professionnel",
+    "intro": "Une formation dentaire à Sofia, des recherches à Varna et une formation professionnelle continue. Découvrez les documents et les travaux qui accompagnent sa pratique.",
+    "updatedAt": "2026-11-13",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "2012 · Médecine dentaire",
+        "body": [
+          "Le Dr Stanev est diplômé en médecine dentaire de l’Université de médecine de Sofia depuis 2012."
+        ]
+      },
+      {
+        "title": "Recherche sur la santé bucco-dentaire des enfants",
+        "body": [
+          "Ses recherches portent sur l’influence des parents sur la santé bucco-dentaire des enfants. L’Université de médecine de Varna publie le résumé de thèse et les documents de la procédure doctorale de 2022."
+        ]
+      },
+      {
+        "title": "Formation professionnelle continue",
+        "body": [
+          "Les biographies professionnelles publiées mentionnent des formations en endodontie, en dentisterie pédiatrique et dans d’autres domaines. Les éléments ci-dessous renvoient à leurs sources."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "about",
+      "education",
+      "children",
       "contact"
     ]
   },
@@ -1037,8 +1079,8 @@
       },
       {
         "question": "Le docteur travaille-t-il avec la caisse bulgare НЗОК ?",
-        "answer": "La biographie publiée indique que le Dr Stanev travaille avec la Caisse nationale bulgare d'assurance maladie (НЗОК). Demandez quelles dispositions s'appliquent à votre situation ; le site Web ne promet pas une couverture de tous les services.",
-        "linkId": "first-visit"
+        "answer": "Oui, le Dr Stanev travaille avec la NHIF (НЗОК). Avant de prendre rendez-vous, demandez au docteur ou à l’accueil de Dentiko quels soins sont pris en charge et à quelles conditions.",
+        "linkId": "contact"
       },
       {
         "question": "Que dois-je préparer pour une première visite ?",

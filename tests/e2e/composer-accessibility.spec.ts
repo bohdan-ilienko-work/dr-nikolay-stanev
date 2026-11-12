@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { chooseTheme } from './helpers';
+import { chooseTheme, waitForStableVisuals } from './helpers';
 
 for (const theme of ['light', 'dark'] as const) {
   test(`appointment composer blank and draft preview pass axe in ${theme}`, async ({ page }) => {
@@ -10,6 +10,7 @@ for (const theme of ['light', 'dark'] as const) {
     await page.locator('header.site-header a.header-appointment:visible').click();
     const dialog = page.locator('.appointment-dialog');
     await expect(dialog.locator('input[name="name"]')).toBeFocused();
+    await waitForStableVisuals(page);
     const blank = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     expect(blank.violations.map(issue => ({ id: issue.id, impact: issue.impact, nodes: issue.nodes.map(node => node.target) }))).toEqual([]);
     await dialog.locator('input[name="name"]').fill('Browser fixture');
@@ -19,6 +20,7 @@ for (const theme of ['light', 'dark'] as const) {
     await dialog.locator('input[name="privacyAcknowledged"]').check();
     await dialog.getByRole('button', { name: 'Prepare message', exact: true }).click();
     await expect(dialog.locator('.composer-preview')).toBeVisible();
+    await waitForStableVisuals(page);
     const preview = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     expect(preview.violations.map(issue => ({ id: issue.id, impact: issue.impact, nodes: issue.nodes.map(node => node.target) }))).toEqual([]);
     await page.keyboard.press('Escape');

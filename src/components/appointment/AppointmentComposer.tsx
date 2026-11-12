@@ -410,7 +410,11 @@ export function AppointmentComposer({
               </button>
             )}
           </div>
-          <p className="composer-status" role="status" aria-live="polite">
+          <p
+            className="composer-status composer-copy-status"
+            role="status"
+            aria-live="polite"
+          >
             {copyState === "copied"
               ? copy.copyDone
               : copyState === "failed"

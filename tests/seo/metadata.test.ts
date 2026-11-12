@@ -9,9 +9,9 @@ import sitemap from "@/app/sitemap";
 import robots from "@/app/robots";
 afterEach(() => vi.unstubAllEnvs());
 describe("SEO and publication guard", () => {
-  it("has 20 distinct pages in each locale and complete content", () => {
-    expect(routes).toHaveLength(20);
-    expect(allPages).toHaveLength(80);
+  it("has 21 distinct pages in each locale and complete content", () => {
+    expect(routes).toHaveLength(21);
+    expect(allPages).toHaveLength(84);
     expect(
       checkContent({
         ...process.env,
@@ -93,7 +93,9 @@ describe("SEO and publication guard", () => {
             : p.medicalReviewStatus;
       });
       const map = sitemap();
-      expect(map).toHaveLength(64);
+      expect(map).toHaveLength(
+        routes.filter((route) => route.indexable).length * locales.length,
+      );
       expect(
         map.some((p) => /\/(appointment|cookies|privacy|legal)$/.test(p.url)),
       ).toBe(false);
