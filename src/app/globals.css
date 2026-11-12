@@ -278,6 +278,27 @@ address {
 }
 .header-tools .button {
   padding-inline: var(--space-4);
+  white-space: nowrap;
+}
+@media (min-width: 1361px) {
+  .site-header .wordmark-name {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 1361px) and (max-width: 1599px) {
+  .header-inner {
+    gap: var(--space-4);
+  }
+  .desktop-nav {
+    gap: var(--space-4);
+    font-size: 14px;
+  }
+  .site-header .wordmark-name {
+    font-size: 23px;
+  }
+  .header-appointment {
+    font-size: 15px;
+  }
 }
 .header-theme {
   display: flex;
