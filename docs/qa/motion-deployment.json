@@ -1,0 +1,18 @@
+{
+  "projectId": "appgprj_6af6368ee0b081918a319e24b2fd0999",
+  "version": 3,
+  "savedVersionId": "appgprj_6af6368ee0b081918a319e24b2fd0999~appgver_c027ffb9eccc81919722e58af38217ce",
+  "deploymentId": "appgdep_6af6520cc1ac8191a50a497ed7ca340e",
+  "status": "succeeded",
+  "url": "https://dr-nikolay-stanev-preview.emilevi4.chatgpt.site",
+  "sourceCommit": "f2be6847f003b28498cede268e7d98d766de5e27",
+  "mainCodeCommit": "7de43a5bc5c99a962aff580ef650c465e3fb3eb0",
+  "mainBuildId": "JAnKzbdaVknMShnDWNNiy",
+  "sitesBuildId": "Y18II4WeD9p555U3fnQgp",
+  "audience": "public (preserved)",
+  "publicVerification": "motion-public-summary.json",
+  "pages": 84,
+  "workerBytes": 10325459,
+  "workerGzipBytes": 8301447,
+  "realGoogleConnected": false
+}

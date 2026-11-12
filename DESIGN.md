@@ -82,7 +82,7 @@ Apply the explicit markers to editorial headings/body blocks, service rows, FAQ 
 
 Already visible or passed content is skipped during hydration or scroll restoration. Below-fold content remains fully readable before JavaScript and while awaiting entry; observer threshold is zero. Each DOM element plays once. Keyboard/programmatic focus entering a pending or running group immediately leaves it static. A pointer press holds the current pose until the native click target is acquired, then settles the group, keeping the link under the pointer without delaying its action. Reduced-motion changes, resize and unmount cancel active animations; cleanup removes observers/listeners. There are no scroll listeners or persistent will-change declarations.
 
-The detailed implemented contract is in `docs/animation-spec.md`. Local browser verification is in progress; this guidance does not claim completed visual/performance QA. Motion changes remain local until the user approves publication. No scroll-jacking, autoplay video, glow, glass effects, decorative gradients, endless carousels or cursor-following decoration.
+The detailed implemented contract is in `docs/animation-spec.md`. Completed local and published browser verification is recorded in `docs/qa-report.md`, including measurement limits. The user subsequently authorized publishing the completed update to the existing Sites preview. No scroll-jacking, autoplay video, glow, glass effects, decorative gradients, endless carousels or cursor-following decoration.
 
 ## Review
 

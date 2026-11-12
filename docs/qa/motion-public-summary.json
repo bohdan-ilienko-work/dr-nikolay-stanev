@@ -1,0 +1,326 @@
+{
+  "url": "https://dr-nikolay-stanev-preview.emilevi4.chatgpt.site/",
+  "checkedAt": "2026-11-12T23:51:15.229Z",
+  "checks": [
+    {
+      "name": "qualifications bg sources, preview and both themes",
+      "status": "passed",
+      "sourceLinks": 13,
+      "documentDecoded": true
+    },
+    {
+      "name": "qualifications ru sources, preview and both themes",
+      "status": "passed",
+      "sourceLinks": 13,
+      "documentDecoded": true
+    },
+    {
+      "name": "qualifications en sources, preview and both themes",
+      "status": "passed",
+      "sourceLinks": 13,
+      "documentDecoded": true
+    },
+    {
+      "name": "qualifications fr sources, preview and both themes",
+      "status": "passed",
+      "sourceLinks": 13,
+      "documentDecoded": true
+    },
+    {
+      "name": "real pictures and live FAQ/backdrop at 390px",
+      "status": "passed",
+      "photos": [
+        {
+          "path": "/en",
+          "width": 350.00000381469727,
+          "height": 218.75
+        },
+        {
+          "path": "/en/children",
+          "width": 350,
+          "height": 218.75
+        }
+      ],
+      "smoothFaq": true,
+      "nativeBackdrop": true
+    },
+    {
+      "name": "real pictures and live FAQ/backdrop at 1440px",
+      "status": "passed",
+      "photos": [
+        {
+          "path": "/en",
+          "width": 480,
+          "height": 300
+        },
+        {
+          "path": "/en/children",
+          "width": 480,
+          "height": 300
+        }
+      ],
+      "smoothFaq": true,
+      "nativeBackdrop": true
+    },
+    {
+      "name": "public qualification proof and root-language memory",
+      "status": "passed",
+      "rememberedRootLanguage": "en"
+    }
+  ],
+  "axeScans": [
+    {
+      "locale": "bg",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "locale": "bg",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "locale": "ru",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "locale": "ru",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "locale": "en",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "locale": "en",
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "locale": "fr",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "locale": "fr",
+      "theme": "dark",
+      "violations": []
+    }
+  ],
+  "runtimeErrors": [],
+  "googleRequests": [],
+  "foreignOrigins": [],
+  "personalFormRequests": [],
+  "proofs": [
+    "docs/qa/screenshots/motion-public-qualifications.png"
+  ],
+  "status": "passed",
+  "browsersClosed": true,
+  "deploymentVersion": 2,
+  "deploymentId": "appgdep_6af6506016488191b42c6530e45c9e75",
+  "scope": "Version 2 functional public smoke and 8 qualifications axe scans are retained as history. The latest version 3 CSS-only header patch passed 12 targeted locale/width states and qualifications navigation, children hero and backdrop smoke. No full-suite or 8-scan repeat is implied for that CSS-only patch.",
+  "limitations": [
+    "The public smoke samples key templates and behavior. The complete 84-route functional suite was executed on the separate local production build.",
+    "No personal form submission, real mailto/tel handoff, Google integration or field Core Web Vitals measurement was performed."
+  ],
+  "functionalSmokeStatus": "passed",
+  "headerCssFollowup": {
+    "deploymentVersion": 3,
+    "checkedAt": "2026-11-12T23:56:48.952Z",
+    "cases": [
+      {
+        "locale": "bg",
+        "width": 1361,
+        "nameLines": 1,
+        "nameRight": 336.78125,
+        "navLeft": 450.359375,
+        "brandNavGap": 113.578125,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 164.5625,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "bg",
+        "width": 1440,
+        "nameLines": 1,
+        "nameRight": 376.265625,
+        "navLeft": 489.859375,
+        "brandNavGap": 113.59375,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 164.5625,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "bg",
+        "width": 1600,
+        "nameLines": 1,
+        "nameRight": 475.6875,
+        "navLeft": 548.15625,
+        "brandNavGap": 72.46875,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 171.328125,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "25px"
+      },
+      {
+        "locale": "ru",
+        "width": 1361,
+        "nameLines": 1,
+        "nameRight": 336.78125,
+        "navLeft": 442.515625,
+        "brandNavGap": 105.734375,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 219.1875,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "ru",
+        "width": 1440,
+        "nameLines": 1,
+        "nameRight": 376.265625,
+        "navLeft": 482.015625,
+        "brandNavGap": 105.75,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 219.1875,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "ru",
+        "width": 1600,
+        "nameLines": 1,
+        "nameRight": 475.6875,
+        "navLeft": 539.890625,
+        "brandNavGap": 64.203125,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 229.59375,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "25px"
+      },
+      {
+        "locale": "en",
+        "width": 1361,
+        "nameLines": 1,
+        "nameRight": 301.453125,
+        "navLeft": 366.828125,
+        "brandNavGap": 65.375,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 240.015625,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "en",
+        "width": 1440,
+        "nameLines": 1,
+        "nameRight": 340.9375,
+        "navLeft": 406.328125,
+        "brandNavGap": 65.390625,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 240.015625,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "en",
+        "width": 1600,
+        "nameLines": 1,
+        "nameRight": 437.28125,
+        "navLeft": 455.734375,
+        "brandNavGap": 18.453125,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 251.8125,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "25px"
+      },
+      {
+        "locale": "fr",
+        "width": 1361,
+        "nameLines": 1,
+        "nameRight": 296.625,
+        "navLeft": 367.375,
+        "brandNavGap": 70.75,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 251.328125,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "fr",
+        "width": 1440,
+        "nameLines": 1,
+        "nameRight": 336.109375,
+        "navLeft": 406.859375,
+        "brandNavGap": 70.75,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 251.328125,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "23px"
+      },
+      {
+        "locale": "fr",
+        "width": 1600,
+        "nameLines": 1,
+        "nameRight": 431.984375,
+        "navLeft": 453.25,
+        "brandNavGap": 21.265625,
+        "ctaLines": 1,
+        "ctaHeight": 50,
+        "ctaWidth": 263.875,
+        "overflow": 0,
+        "controlsOutside": 0,
+        "nameFont": "25px"
+      }
+    ],
+    "runtimeErrors": [],
+    "smoke": {
+      "qualificationsNavigation": true,
+      "childrenHero": {
+        "width": 480,
+        "height": 300
+      },
+      "backdropClose": true
+    },
+    "proofs": [
+      "docs/qa/screenshots/motion-public-header.png",
+      "docs/qa/screenshots/motion-public-qualifications.png"
+    ],
+    "status": "passed",
+    "browsersClosed": true,
+    "deploymentId": "appgdep_6af6520cc1ac8191a50a497ed7ca340e",
+    "sitesBuildId": "Y18II4WeD9p555U3fnQgp",
+    "mainCodeCommit": "7de43a5",
+    "proofsVisuallyInspected": true
+  },
+  "latestDeploymentVersion": 3,
+  "proofsVisuallyInspected": true,
+  "publicProofCurrentVersion": 3
+}

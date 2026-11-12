@@ -1,0 +1,93 @@
+{
+  "suite": "motion mock consent and legacy inquiries regression",
+  "dateUtc": "2026-11-12T23:30:31.485Z",
+  "command": "pnpm test:e2e:mock",
+  "runtime": {
+    "node": "24.22.2",
+    "pnpm": "11.9.0"
+  },
+  "environment": {
+    "analytics": "mock",
+    "inquiries": "mock",
+    "origin": "http://127.0.0.1:3002",
+    "distDir": ".next-mock-prod",
+    "browser": "Chromium",
+    "workers": 1
+  },
+  "buildId": "A_clCVLKHshvOQq6S5j2t",
+  "result": {
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "durationMs": 38683.771,
+    "startTime": "2026-11-12T23:29:39.822Z"
+  },
+  "groups": {
+    "consent": 13,
+    "legacyMockForm": 13
+  },
+  "history": [
+    {
+      "startTime": "2026-11-12T23:01:21.126Z",
+      "durationMs": 79999.019,
+      "expected": 25,
+      "unexpected": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "buildId": "OBBU4uPxjTW5a6jyYkcbZ",
+      "failure": {
+        "test": "a failed informed theme acknowledgement does not write optional storage or start analytics",
+        "classification": "test harness readiness race",
+        "reason": "The test opened the theme popover before the mock CMP initial focus settled; the initial CMP focus dismissed the popover while Playwright waited for motion stability.",
+        "fix": "Await existing waitForCmpReady(page) before opening the theme popover; application behavior and assertions unchanged."
+      }
+    },
+    {
+      "buildId": "yrYCl__Cf_pPDqmNQlqGR",
+      "passed": 26,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 39716.465,
+      "startTime": "2026-11-12T23:03:09.454Z",
+      "note": "Motion regression before broader footer reveals and backdrop change: passed after harness readiness correction."
+    },
+    {
+      "buildId": "R5kbQE2mfRma85gtQjNYT",
+      "passed": 24,
+      "failed": 2,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 79732.906,
+      "startTime": "2026-11-12T23:16:34.671Z",
+      "failures": [
+        {
+          "tests": [
+            "explicit light and dark themes persist across routes, languages and reload until preferences are withdrawn",
+            "real mock endpoint receives normalized Unicode and telephone and retains no personal data"
+          ],
+          "classification": "interaction regression under investigation",
+          "evidence": "Cookie settings pointer target shifts 56px when its revealed footer ancestor is cancelled on focus; trace reports footer-grid intercepting pointer events and the preferences panel never opens.",
+          "applicationEditedDuringRun": false
+        }
+      ],
+      "resolution": "Pointer-safe reveal handling now pauses the current pose from primary pointerdown through native focus, then settles on captured click after target acquisition. Drag/no-click cleanup uses the next animation frame; cancellation and keyboard focus remain immediate."
+    }
+  ],
+  "appSourceChanges": false,
+  "checks": {
+    "testFileEslint": "passed",
+    "googleServices": "not connected; mocked consent assertions verify no Google requests",
+    "mockServerStopped": true
+  },
+  "artifacts": {
+    "report": "test-results/consent-results.json",
+    "log": "/tmp/stanev-motion-mock-pointer-final.log"
+  },
+  "revalidationReason": "Frozen final source: pointer-safe broader reveals, FAQ, qualifications/navigation, family image layout, overflow clipping and outside-modal close branch.",
+  "resolvedRegressions": [
+    "CMP initial-focus harness synchronization",
+    "Pointer target movement during interactive footer reveal"
+  ]
+}

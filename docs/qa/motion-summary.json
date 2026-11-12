@@ -1,0 +1,127 @@
+{
+  "status": "passed-after-targeted-harness-corrections",
+  "date": "2026-11-13",
+  "scope": "Motion and user-requested follow-up changes. Earlier runs are build-specific diagnostics, not acceptance of the in-flight final source.",
+  "currentContract": {
+    "p0": "Immediate state/focus; menus and modal180ms, icon/button160ms, palette180ms, status150ms.",
+    "reveal": "User override:560ms desktop/480ms mobile, horizontal56/24px or up24/16px, opacity.15→1, once per element; default group budget720ms.",
+    "faq": "User override:280ms grid height both ways; immediate aria/inert, rapid reversal, reduced-motion cancellation.",
+    "smile": "Removed by later user request.",
+    "contentRoutes": "21routes x4locales; all84server URLs verified."
+  },
+  "diagnosticRuns": [
+    {
+      "buildId": "MFCylIt4kM_UOGSSSBoeG",
+      "passed": 58,
+      "failed": 17,
+      "durationSeconds": 88.6,
+      "finding": "12no-JS FAQ cascade failures,4mobile native close-event scheduling checks,1late modal-animation sample."
+    },
+    {
+      "buildId": "iOwtMOTtbrJFt41hZqzaG",
+      "passed": 52,
+      "failed": 23,
+      "durationSeconds": 48.4,
+      "finding": "No-JS and close fixes passed;20transient reveal overflow checks and3descendant-arrow sampling failures."
+    },
+    {
+      "buildId": "gOa1-5ui7NE20Dux-iIod",
+      "passed": 80,
+      "failed": 1,
+      "durationSeconds": 67.2,
+      "finding": "Strict overflow/no-JS/focus/photo/backdrop scenarios passed; sole Firefox palette check sampled after cosmetic guard expiry. Replaced with native start/cancel auditing."
+    }
+  ],
+  "resolvedOrPendingFindings": [
+    {
+      "finding": "No-JS FAQ hidden by Tailwind important layer precedence.",
+      "resolution": "No-script fallback moved into base layer; all12no-JS cases passed on later diagnostic builds."
+    },
+    {
+      "finding": "Native mobile close event left body lock until a subsequent task.",
+      "resolution": "Synchronous onCancel close/unlock/focus; later diagnostic mobile scenarios passed."
+    },
+    {
+      "finding": "Horizontal reveal exceeded mobile gutter during entry.",
+      "resolution": "Clip html/main/footer painting overflow without a new scroll container; strict checks passed on gOa1."
+    },
+    {
+      "finding": "Pointer focus snapped a moving footer control between press and release.",
+      "resolution": "Pointer-pose hold through the native click verified by the real service/footer press regression inall3engines, plus separate successfulmock verification."
+    }
+  ],
+  "methodology": "Native getAnimations, animationstart/transitionrun/transitioncancel, actual scrolling and keyboard/mouse actions. No forced animation finishes or CSS injections. Reduced-motion preferences change only in explicit preference scenarios. Clipboard writes are stubbed to avoid system side effects. CLS is asserted only in browsers supporting the relevant PerformanceObserver entry type.",
+  "limitations": [
+    "The original short vertical motion was superseded by explicit later user instructions; the final 560/480 ms horizontal behavior is what was tested.",
+    "No field Core Web Vitals, FPS measurement or manual screen-reader certification is implied.",
+    "Full-run and harness-rerun counts are intentionally separate; see motion-main-summary.json."
+  ],
+  "finalBuildId": "ya-mYS4T5de15V_Ga2ch5",
+  "finalLocalVerification": {
+    "report": "docs/qa/motion-main-summary.json",
+    "validatedUniqueCases": 691,
+    "intentionalSkips": 194,
+    "unresolvedFailures": 0,
+    "motionCases": 78,
+    "credentialsCases": 12,
+    "backdropCases": 6,
+    "axeScans": 48,
+    "axeViolations": 0
+  },
+  "finalProofs": [
+    {
+      "route": "/en",
+      "width": 1440,
+      "height": 1000,
+      "name": "motion-family-desktop.png",
+      "family": true,
+      "path": "docs/qa/screenshots/motion-family-desktop.png",
+      "overflow": 0,
+      "familyPhotos": [
+        {
+          "width": 480,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "route": "/ru",
+      "width": 390,
+      "height": 844,
+      "name": "motion-family-mobile.png",
+      "family": true,
+      "path": "docs/qa/screenshots/motion-family-mobile.png",
+      "overflow": 0,
+      "familyPhotos": [
+        {
+          "width": 350,
+          "height": 218.75
+        }
+      ]
+    },
+    {
+      "route": "/ru/children",
+      "width": 1440,
+      "height": 1000,
+      "name": "motion-children-desktop.png",
+      "path": "docs/qa/screenshots/motion-children-desktop.png",
+      "overflow": 0,
+      "familyPhotos": [
+        {
+          "width": 480,
+          "height": 300
+        }
+      ]
+    },
+    {
+      "route": "/ru/about/qualifications",
+      "width": 1440,
+      "height": 1000,
+      "name": "motion-qualifications-desktop.png",
+      "path": "docs/qa/screenshots/motion-qualifications-desktop.png",
+      "overflow": 0,
+      "familyPhotos": []
+    }
+  ],
+  "timezone": "Europe/Sofia"
+}

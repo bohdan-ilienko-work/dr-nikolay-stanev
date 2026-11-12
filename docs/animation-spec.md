@@ -4,7 +4,7 @@
 
 Use short, predictable transitions to orient visitors, clarify interface state and help them contact the doctor. The warm editorial design uses cream backgrounds, terracotta accents, warm graphite in dark mode, a genuine portrait and the supplied S mark.
 
-The local build implements the P0 interface transitions and editorial entrances across the page templates. The entrance distances and timing below reflect the request for more noticeable motion from either side. The secondary smiles and Hello illustration have been removed. Browser verification is in progress. The final results and known limitations are recorded in `docs/qa-report.md`. Publishing these changes requires the owner's approval.
+The local build implements the P0 interface transitions and editorial entrances across the page templates. The entrance distances and timing below reflect the request for more noticeable motion from either side. The secondary smiles and Hello illustration have been removed. Browser verification is complete. See `docs/qa-report.md` for results and known limitations.
 
 Routes, data, consent settings and contact methods stay independent of motion. System is the default theme. The existing preference mechanism remembers the explicit choice after explaining it to the visitor.
 
@@ -140,9 +140,9 @@ Unmount disconnects the observer, removes listeners and cancels active effects. 
 2. `src/components/motion/ThemeMotion.tsx` observes the palette. `src/components/consent/consent.css` handles the popover and immediate cookie consent settings. ConsentController retains consent and persistence. Form and appointment feedback is defined in `src/components/forms` and `src/components/appointment`. Draft preparation is independent of the server transport.
 3. `EditorialMotion.tsx` and `editorial-motion.ts` implement the shared entrance. Targets are in `sections.tsx`, `interactive.tsx`, `footer.tsx` and the page template. Visit-step effects apply to text only.
 4. The secondary smiles and Hello illustration were removed. The family photograph uses the shared figure entrance, and the hero, portraits, supplied S mark and map stay static.
-5. `tests/unit/editorial-motion.test.ts` checks the initial viewport skip, group budget, no replay, static numbers, mobile parameters, reduced motion, focus, resize and cleanup. Six targeted tests, scoped lint and TypeScript passed during controller implementation. Browser checks are in progress.
+5. `tests/unit/editorial-motion.test.ts` checks the initial viewport skip, group budget, no replay, static numbers, mobile parameters, reduced motion, focus, resize and cleanup. Six targeted tests, scoped lint and TypeScript passed during controller implementation. Browser verification is complete and recorded in `docs/qa-report.md`.
 
-Publication, Git push and the artefact update require approval for this local implementation.
+The owner approved publication after local verification. The updated Sites preview and deployment evidence are recorded in `docs/qa-report.md`.
 
 ## Acceptance criteria
 

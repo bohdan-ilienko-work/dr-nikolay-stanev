@@ -10,8 +10,9 @@
     "throttling": "Lighthouse simulated mobile default",
     "runsPerPage": 3,
     "previewNoindexExpected": true,
-    "buildId": "bmTdnSJXW3BLTSQ-iRCB0",
-    "date": "2026-11-13"
+    "buildId": "ya-mYS4T5de15V_Ga2ch5",
+    "date": "2026-11-13",
+    "sourceCommit": "ec8a218"
   },
   "pages": [
     {
@@ -20,48 +21,48 @@
       "runs": [
         {
           "scores": {
-            "performance": 89,
+            "performance": 88,
             "accessibility": 100,
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 3682.9848,
+          "lcp": 3833.43345,
           "cls": 0,
-          "tbt": 39
+          "tbt": 46
         },
         {
           "scores": {
-            "performance": 89,
+            "performance": 88,
             "accessibility": 100,
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 3684.3332,
+          "lcp": 3838.2870000000003,
           "cls": 0,
-          "tbt": 44
+          "tbt": 40
         },
         {
           "scores": {
-            "performance": 89,
+            "performance": 88,
             "accessibility": 100,
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 3682.2109,
+          "lcp": 3832.2661500000013,
           "cls": 0,
-          "tbt": 26.5
+          "tbt": 49
         }
       ],
       "median": {
         "scores": {
-          "performance": 89,
+          "performance": 88,
           "accessibility": 100,
           "best-practices": 100,
           "seo": 69
         },
-        "lcp": 3682.9848,
+        "lcp": 3833.43345,
         "cls": 0,
-        "tbt": 39
+        "tbt": 46
       }
     },
     {
@@ -75,9 +76,9 @@
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 1208.5995,
+          "lcp": 1355.1827,
           "cls": 0,
-          "tbt": 46.99999999999977
+          "tbt": 40
         },
         {
           "scores": {
@@ -86,9 +87,9 @@
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 1218.3821,
+          "lcp": 1355.5791,
           "cls": 0,
-          "tbt": 84
+          "tbt": 44.99999999999977
         },
         {
           "scores": {
@@ -97,9 +98,9 @@
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 1206.513,
+          "lcp": 1355.553,
           "cls": 0,
-          "tbt": 69
+          "tbt": 38
         }
       ],
       "median": {
@@ -109,9 +110,9 @@
           "best-practices": 100,
           "seo": 69
         },
-        "lcp": 1208.5995,
+        "lcp": 1355.553,
         "cls": 0,
-        "tbt": 69
+        "tbt": 40
       }
     },
     {
@@ -125,9 +126,9 @@
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 1065.9032,
+          "lcp": 1355.9965,
           "cls": 0,
-          "tbt": 24.5
+          "tbt": 18
         },
         {
           "scores": {
@@ -136,9 +137,9 @@
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 1059.1306,
+          "lcp": 1355.4207,
           "cls": 0,
-          "tbt": 26.5
+          "tbt": 30.5
         },
         {
           "scores": {
@@ -147,9 +148,9 @@
             "best-practices": 100,
             "seo": 69
           },
-          "lcp": 1056.8762,
+          "lcp": 1356.3084,
           "cls": 0,
-          "tbt": 25.5
+          "tbt": 15.5
         }
       ],
       "median": {
@@ -159,16 +160,29 @@
           "best-practices": 100,
           "seo": 69
         },
-        "lcp": 1059.1306,
+        "lcp": 1355.9965,
         "cls": 0,
-        "tbt": 25.5
+        "tbt": 18
       }
     }
   ],
+  "comparison": {
+    "baseline": "baseline-before-motion.json",
+    "performanceBefore": [
+      89,
+      100,
+      100
+    ],
+    "performanceAfter": [
+      88,
+      100,
+      100
+    ]
+  },
   "notes": [
-    "SEO 69 is expected in preview: the only failed weighted SEO audit is is-crawlable because noindex is intentional. It was not removed for scoring.",
-    "The home median Performance 89 is below the specification’s orientation of 90. Its image is eager/high, locally optimized (~7 KB mobile); CLS is zero. Lighthouse image-LCP simulation also includes early framework script dependencies.",
-    "Zod/telephone validation was removed from initial navigation (~63 KB compressed) and loads on interaction. A single earlier preflight scored 97; final three-run medians supersede it.",
-    "Field LCP/INP/CLS at the 75th percentile cannot be claimed before real launch/traffic."
+    "Local production lab measurements; not field Core Web Vitals or FPS.",
+    "Home median Performance88 is below the specification orientation90 and one point below baseline89. LCP3.83s versus3.68s before motion; no claim of a performance improvement is made.",
+    "SEO69 is expected in preview: noindex is intentional. The only failed weighted SEO audit is is-crawlable.",
+    "All three pages have median Accessibility100, Best Practices100 and CLS0."
   ]
 }

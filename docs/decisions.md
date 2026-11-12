@@ -92,3 +92,6 @@ All decorative smile artwork was removed. A real, sourced Dentiko waiting-area p
 The user requested a dedicated education/qualifications page. `/[locale]/about/qualifications` adds four localized routes, bringing the total to 84. Ten evidence-backed records, an authentic university abstract cover and original source links replace invented certificate imagery. The 2022 label identifies the abstract and announced doctoral procedure, not an inferred diploma date. Desktop About navigation groups biography and qualifications; mobile exposes the second item beneath About.
 
 The new source and motion changes remain local. Updating the existing public Sites preview requires the user’s explicit approval, as requested in this conversation.
+
+
+After reviewing the local changes, the user explicitly requested publishing the completed update to the existing Sites preview. This later instruction authorizes that deployment after checks; it supersedes the earlier wait-for-approval step for this update. The audience and generated domain stay unchanged.

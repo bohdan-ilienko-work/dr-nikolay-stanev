@@ -86,7 +86,7 @@
     ],
     "description": "All four 1200x630 PNG previews rechecked per engine after OG-only palette update; browser UI and previous 430 passing cases unchanged."
   },
-  "countsDescribe": "Historical430-case baseline and intervening checks are retained for chronology. Latest full583-case main run on bmTdnSJXW3BLTSQ-iRCB0 includes remembered language; see composer-map-summary.json.rememberedLanguageFullMain.",
+  "countsDescribe": "Historical baselines are retained; latest local verification is motion-main-summary.json (691unique cases validated across the fullrun and targetedharness corrections,194intentional skips).",
   "currentFollowup": {
     "report": "docs/qa/post-flags-summary.json",
     "buildId": "lICdGyjan-F7L6O9XPkuS",
@@ -95,14 +95,11 @@
     "description": "Changed UI and theme consent behaviour verified on the latest build; baseline counts are retained as history."
   },
   "latestVerification": {
-    "report": "docs/qa/composer-map-summary.json",
-    "section": "rememberedLanguageFullMain",
-    "fullMainPassed": 583,
-    "fullMainSkipped": 194,
-    "failed": 0,
-    "flaky": 0,
-    "axeScans": 48,
-    "currentVerifiedBuildId": "bmTdnSJXW3BLTSQ-iRCB0",
-    "scope": "All main browser features through remembered site language, optional email and lazy validation."
+    "report": "docs/qa/motion-main-summary.json",
+    "currentVerifiedBuildId": "ya-mYS4T5de15V_Ga2ch5",
+    "validatedUniqueCases": 691,
+    "skipped": 194,
+    "unresolvedFailures": 0,
+    "scope": "Final84-page local build with broadmotion, smoothFAQ, pointer-safe controls, backdropclose and sourcedqualifications. Full+targetedexecution counts remain separate."
   }
 }

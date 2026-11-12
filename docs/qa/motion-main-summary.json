@@ -1,0 +1,194 @@
+{
+  "status": "passed-after-targeted-harness-corrections",
+  "date": "2026-11-13",
+  "buildId": "ya-mYS4T5de15V_Ga2ch5",
+  "environment": "Immutable local production at http://localhost:3001; this is not a deployed-site verification.",
+  "validatedUniqueCases": 691,
+  "intentionalSkips": 194,
+  "unresolvedFailures": 0,
+  "engines": {
+    "chromium": 295,
+    "firefox": 198,
+    "webkit": 198
+  },
+  "groups": {
+    "appointment-backdrop.spec.ts": {
+      "expected": 6
+    },
+    "appointment-composer.spec.ts": {
+      "expected": 36
+    },
+    "composer-accessibility.spec.ts": {
+      "expected": 6
+    },
+    "credentials.spec.ts": {
+      "expected": 12
+    },
+    "flags.spec.ts": {
+      "expected": 57
+    },
+    "language-persistence.spec.ts": {
+      "expected": 39
+    },
+    "map-favicon.spec.ts": {
+      "expected": 15
+    },
+    "motion.spec.ts": {
+      "expected": 78
+    },
+    "site.spec.ts": {
+      "expected": 345
+    },
+    "visual.spec.ts": {
+      "expected": 97,
+      "skipped": 194
+    }
+  },
+  "execution": {
+    "fullRun": {
+      "passed": 682,
+      "failed": 9,
+      "skipped": 194,
+      "flaky": 0,
+      "durationSeconds": 206.5
+    },
+    "targetedCorrections": {
+      "passed": 26,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "durationSeconds": 70.4
+    },
+    "finalComposerAccessibility": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationSeconds": 9.4
+    },
+    "countsAreAdditive": false,
+    "explanation": "The complete run had 9 changed-UI harness failures. Only the affected title groups were rerun across 3 engines; the remaining native-animation promise timeout was then corrected and all 6 composer accessibility cases passed. Application source stayed unchanged between these runs. Repeated cases are counted once in validatedUniqueCases."
+  },
+  "coverage": {
+    "contentRoutes": 84,
+    "motionCases": 78,
+    "credentialsCases": 12,
+    "backdropCases": 6,
+    "fullPageTemplateScreenshots": 80,
+    "finalStateAxeScans": 48,
+    "finalStateAxeViolations": 0,
+    "supportedLayoutShiftObservations": [
+      {
+        "engine": "chromium",
+        "width": 390,
+        "supported": true,
+        "value": 0
+      },
+      {
+        "engine": "firefox",
+        "width": 390,
+        "supported": false,
+        "value": 0
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "supported": false,
+        "value": 0
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "supported": true,
+        "value": 0
+      },
+      {
+        "engine": "firefox",
+        "width": 1440,
+        "supported": false,
+        "value": 0
+      },
+      {
+        "engine": "webkit",
+        "width": 1440,
+        "supported": false,
+        "value": 0
+      }
+    ]
+  },
+  "harnessCorrections": [
+    "Exclude descendants of inert, closed FAQ regions from the visible, operable appointment CTA list.",
+    "Allow 0.01 CSS px of coordinate rounding for 44 px language links; a transformed rectangle differed by 0.000015 px.",
+    "Measure final-state contrast after real entry and palette effects converge. Default-motion semantics and timing are tested separately.",
+    "Observe final opacity and translation with a bounded predicate instead of waiting on a Firefox CSSAnimation.finished promise that did not settle.",
+    "Use normal instant scrolling before raw mouse presses. Inherited smooth scrolling previously moved the document while coordinates were being captured."
+  ],
+  "proofs": {
+    "buildId": "ya-mYS4T5de15V_Ga2ch5",
+    "proofs": [
+      {
+        "route": "/en",
+        "width": 1440,
+        "height": 1000,
+        "name": "motion-family-desktop.png",
+        "family": true,
+        "path": "docs/qa/screenshots/motion-family-desktop.png",
+        "overflow": 0,
+        "familyPhotos": [
+          {
+            "width": 480,
+            "height": 300
+          }
+        ]
+      },
+      {
+        "route": "/ru",
+        "width": 390,
+        "height": 844,
+        "name": "motion-family-mobile.png",
+        "family": true,
+        "path": "docs/qa/screenshots/motion-family-mobile.png",
+        "overflow": 0,
+        "familyPhotos": [
+          {
+            "width": 350,
+            "height": 218.75
+          }
+        ]
+      },
+      {
+        "route": "/ru/children",
+        "width": 1440,
+        "height": 1000,
+        "name": "motion-children-desktop.png",
+        "path": "docs/qa/screenshots/motion-children-desktop.png",
+        "overflow": 0,
+        "familyPhotos": [
+          {
+            "width": 480,
+            "height": 300
+          }
+        ]
+      },
+      {
+        "route": "/ru/about/qualifications",
+        "width": 1440,
+        "height": 1000,
+        "name": "motion-qualifications-desktop.png",
+        "path": "docs/qa/screenshots/motion-qualifications-desktop.png",
+        "overflow": 0,
+        "familyPhotos": []
+      }
+    ],
+    "browsersClosed": true
+  },
+  "proofsVisuallyInspected": true,
+  "limitations": [
+    "194 skips intentionally avoid duplicate screenshot and reflow captures in Firefox/WebKit.",
+    "The full execution was not a single all-green run; the complete result and corrective reruns are shown separately.",
+    "No real mailto, telephone or external-document handoff was performed.",
+    "No field Core Web Vitals, FPS measurement or manual screen-reader certification is implied. Layout-shift observations require browser API support; Lighthouse is a separate report.",
+    "The separate publication preview and its origin-specific build are outside this local QA result."
+  ],
+  "timezone": "Europe/Sofia"
+}

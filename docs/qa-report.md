@@ -1,52 +1,61 @@
 # Final verification
 
-12–13 November 2026, Europe/Sofia. Main Next.js production build: `bmTdnSJXW3BLTSQ-iRCB0`. Portable instructions for starting the local development server and opening <http://localhost:3000> are in [README.md](../README.md); language routes are `/bg`, `/en`, `/ru` and `/fr`.
+13 November 2026, Europe/Sofia. Final local production build: `JAnKzbdaVknMShnDWNNiy`, source `7de43a5`. The main functional run and Lighthouse used `ya-mYS4T5de15V_Ga2ch5`; the later change was limited to desktop-header spacing/typography and checked separately. Portable local-server instructions are in [README.md](../README.md); start the development server before opening <http://localhost:3000>, with `/bg`, `/en`, `/ru` or `/fr`.
 
 ## Implemented scope
 
-20 pages in BG/RU/EN/FR (80 URLs), responsive Modern Editorial design in a warm palette, Light/Dark/System themes, genuine portraits and supplied logo/icons, SVG flags, menus, FAQ, SEO and cookie consent. Theme and language choices are remembered after preferences permission; the initial theme follows the system. Root and unprefixed addresses use the remembered language or BG through a private/no-store 307 with `Vary: Cookie`; explicitly localized URLs remain authoritative.
+21 pages × BG/RU/EN/FR — 84 URLs. Routes, SEO, Light/Dark/System themes, remembered preferences, SVG flags, contacts, local map and mailto composer remain in place. System is the initial mode; explicit choices are stored through the existing preferences mechanism after acknowledgement. Live Google services are not connected.
 
-The appointment action opens a modal composer: name, contact method, language, purpose and an optional short reason → reviewable template → copy/mailto/telephone. Email is optional: an empty value is omitted from the draft, and a nonempty value is validated. The visitor's email application determines the sender. Forms are not sent to the server; fields do not enter analytics, the website's HTTP URLs or persistent storage. Closing clears the dialog but does not remove external drafts or clipboard copies. Validation loads only upon interaction. The legacy disabled/mock API is retained separately for tests.
-
-The map's real streets and Dentiko address point load locally with OSM attribution. Google Maps opens only through a visitor action, using directions without a specified origin; the service uses location if available. Entrance and parking details have not been invented.
+- Left/right block entrances appear across templates: 560 ms and 56 px on desktop, 480 ms and 24 px on mobile, once when entering the viewport. Hero, portraits, primary logo and map remain static. Content is visible without JavaScript, reduced motion cancels effects, and keyboard access never waits for motion. A pointer-pressed block retains its position until the native click target is acquired.
+- FAQ smoothly opens and closes over 280 ms, including long translations and rapid repeated toggles. A closed answer immediately becomes inert/aria-hidden; its links leave the Tab order. Without JavaScript, answers remain available through the corrected noscript fallback.
+- Clicking the backdrop closes the modal; pressing inside or dragging from a field to the outside does not. The existing mechanism clears the draft, without inventing a delivery confirmation. Email remains optional.
+- All decorative smiles have been removed. The genuine Dentiko waiting-area photo is capped at 480×300 px. The children-page hero places text and image in two columns from 1000 px and stacks them below that width.
+- `/[locale]/about/qualifications` contains 10 sourced records, a genuine MU Varna 2022 dissertation abstract and links to primary sources. Biography and education are grouped under the desktop About menu and mobile navigation hierarchy. The compact introduction includes an education/research column. The NHIF answer is simplified and directs visitors to the doctor/reception for details.
 
 ## Checks
 
 | Check | Result |
 | --- | --- |
-| ESLint / typecheck / production build | Passed |
-| Unit + SEO | 79/79 |
-| Content | 80 pages, 0 errors; 36 medical translations await clinical review |
-| Main Playwright suite | 583 passed, 194 intentional skips, 0 failed/flaky; Chromium/Firefox/WebKit |
-| Consent / legacy API mock | 26/26, 0 failed/flaky |
-| Axe | 48 scans, 0 violations |
-| Screenshot evidence | 80 desktop/mobile/light/dark template captures plus additional previews |
-| Dependencies | 0 known vulnerabilities in the saved audit |
+| ESLint / TypeScript / production build | Passed |
+| Unit + SEO | 93/93 |
+| Content | 84 pages, 0 errors; 36 clinical translations await review |
+| Chromium / Firefox / WebKit | 691 unique scenarios verified, 194 intentional visual skips, 0 unresolved failures |
+| Consent / legacy API mock | Final 26/26, including cookies, theme memory and private-dialog isolation |
+| Axe | 48 final local scans + 8 public scans of the new page; 0 violations |
+| Desktop header | 4 languages × 1361/1440/1600 px: name on one line, 50 px CTA, no overflow; additional EN/FR element-boundary checks through 1920 px |
+| Sites adapter | 11/11; 84 HTML and 420 RSC/segment responses match byte-for-byte by SHA |
 
-Checks covered all 80 SSR URLs/metadata, 404s/redirects, 39 remembered-language scenarios, themes, keyboard/focus/errors, optional email, safe draft templates, map/icons, and the absence of Google requests or form-data leaks. Widths: 320/375/390/768/1024/1440 px. The 194 skips are repeated visual matrices run only in Chromium. Functionality is checked in all three engines. Reflow at 200% was checked through an equivalent CSS viewport; a complete spoken NVDA/VoiceOver assessment is not claimed.
+691 is the number of unique verified scenarios, not a claim of one uninterrupted passing run. The full run produced 682 passes / 9 assertions incompatible with the new UI: 44 px floating-point rounding, contrast during an entrance effect and a selector for CSS-clipped inert FAQ links. After correcting the harness, 27 targeted reruns produced 26 passes / 1 stalled wait for native `finished`; all 6 composer axe checks then passed with a bounded wait for the final visual state. No scenario was weakened by bypassing a real action or forcibly completing an animation. The history and exact case-key reconciliation are retained in JSON.
+
+Browser checks cover 320/375/390/768/1024/1440 px, every locale, light/dark palettes, System, keyboard operation, reduced motion before and during an effect, JavaScript off, real pointerdown/up events, and the absence of Google/PII requests. Chromium's layout-shift observer measured 0 at 390/1440; the lack of support for this observer in Firefox/WebKit is recorded separately. Field performance, FPS and a formal spoken NVDA/VoiceOver assessment are not claimed.
 
 ## Lighthouse
 
-Median of three runs per page, mobile 390×844, DPR1, standard simulated mobile throttling. These measurements describe the local production build, not visitor field data.
+Three identically configured mobile runs per page, 390×844, DPR1, standard simulated mobile throttling. Measurements describe the functional build before the final cosmetic header adjustment.
 
-| Page | Performance | Accessibility | Best Practices | Preview SEO | Lab LCP | CLS |
+| Page | Performance before → after | Accessibility | Best Practices | Preview SEO | Lab LCP | CLS |
 | --- | --- | --- | --- | --- | --- | --- |
-| home | 89 | 100 | 100 | 69 | 3.68 s | 0 |
-| service | 100 | 100 | 100 | 69 | 1.21 s | 0 |
-| contact | 100 | 100 | 100 | 69 | 1.06 s | 0 |
+| home | 89 → 88 | 100 | 100 | 69 | 3.83 s | 0 |
+| service | 100 → 100 | 100 | 100 | 69 | 1.36 s | 0 |
+| contact | 100 → 100 | 100 | 100 | 69 | 1.36 s | 0 |
 
-Home is one point below the Performance ≥90 target. The portrait has eager/high priority, with an optimized mobile image of approximately 7 KB and no layout shift. The image-LCP simulation includes early framework JavaScript dependencies. Approximately 63 KB of compressed validation code was removed from the initial load. A single intermediate score of 97 does not replace the final median of 89. This is a measured limitation, not a claim of passing field Core Web Vitals.
+Home remains below the Performance ≥90 target; no speed improvement is claimed. Previous lab LCP was 3.68 s. SEO 69 is expected because of intentional noindex: the only failed weighted audit is `is-crawlable`. Indexing was not enabled to improve the score. Complete results and the previous baseline are retained.
 
-SEO 69 is expected because of intentional noindex: the only failed weighted SEO audit is `is-crawlable`. Indexing was not enabled to improve the score. Canonical URLs, metadata, JSON-LD, preview sitemap/robots and separate synthetic indexable/hreflang clusters are covered by SEO tests.
+## Publication
 
-## Preview publication
+Following the user's latest explicit request, the existing public preview was updated: <https://dr-nikolay-stanev-preview.emilevi4.chatgpt.site/en>. Native Sites deployment **succeeded**, version **3**, with the public audience preserved. The domain and live Google services were unchanged.
 
-<https://dr-nikolay-stanev-preview.emilevi4.chatgpt.site/en> is a public client-review link without a custom domain and with noindex. Native Sites deployment succeeded, and public access was confirmed. Browser checks on the public URL covered home, opening the modal, and choosing English followed by a return from the root to `/en`.
+- Sites source: `f2be6847f003b28498cede268e7d98d766de5e27`.
+- Dedicated Next build: `Y18II4WeD9p555U3fnQgp`, with the correct `SITE_URL`.
+- Version: `appgprj_6af6368ee0b081918a319e24b2fd0999~appgver_c027ffb9eccc81919722e58af38217ce`.
+- Deployment: `appgdep_6af6520cc1ac8191a50a497ed7ca340e`.
 
-Sites serves a separate Worker snapshot of all 80 pages from dedicated Next.js build `RHyiBXx1NWiVHOemDp97q` with the correct `SITE_URL`. The original Next.js project is preserved. HTML/RSC bytes pass through unchanged; the framed Flight fix is covered by a regression test. Eight Worker unit tests and validation of all pages/assets passed. There is no live Google SDK, enquiry delivery or durable consent journal.
+The Worker includes all 84 pages and 56 image variants, with 10,325,459 raw bytes / 8,301,447 gzip bytes. Reversible Z85 encoding keeps the bundle within the limit without changing quality or removing assets. HTML/RSC is not edited through string replacement; framed Flight retains its original bytes. The internal animation-plan draft is not published. Public verification of version 2 confirmed images, source links, FAQ, modal, remembered EN, the absence of React/runtime errors, and the absence of Google/personal-data requests. Final version 3 passed all 12 header states, About → qualifications navigation, the 480×300 children-page hero check and native backdrop/focus checks, with no React/runtime errors. The smallest measured gap between the name and navigation was 18.45 px. Public screenshot evidence was captured after fonts and images loaded.
 
-## Confirmations required before an official launch
+## Remaining materials and approvals
 
-Legal operator/privacy contact/domain/processing rules; publication rights for photos and logo; medical and human language review; current use of the email from the 2023 clinical list; working hours/visit arrangements and course/children's-event details. Full list: [content-gaps.md](./content-gaps.md). These details have not been invented or incorrectly marked approved.
+Diploma and course-certificate scans were not found in the checked sources; none have been invented. 2022 refers to the dissertation abstract/doctoral procedure, not an asserted diploma issue date. Profile-supported degree and training claims are distinguished from a formal clinical specialist qualification.
 
-Machine-readable results: [browser](./qa/composer-map-summary.json), [mock](./qa/consent-form-summary.json), [Lighthouse](./qa/lighthouse/summary.json), [audit](./qa/dependency-audit.json). Animation plan: [animation-spec.md](./animation-spec.md); proposed decorative animations are not described as already implemented.
+The original approvals remain necessary for an official launch: legal operator/privacy contact, photo/document rights, medical and human language review, current use of the candidate email address, working hours and course/children's-event details. Full list: [content-gaps.md](./content-gaps.md).
+
+Reports: [main](./qa/motion-main-summary.json), [mock](./qa/motion-mock-summary.json), [public](./qa/motion-public-summary.json), [motion](./qa/motion-summary.json), [Lighthouse](./qa/lighthouse/summary.json). Implemented motion contract: [animation-spec.md](./animation-spec.md).
