@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "date": "2026-11-12",
+  "timezone": "Europe/Sofia",
+  "baseUrl": "http://localhost:3001",
+  "buildMode": "production",
+  "buildId": "LMUvnn9AZAHNmYGIrW_LQ",
+  "engines": [
+    "Chromium",
+    "Firefox",
+    "WebKit"
+  ],
+  "counts": {
+    "passed": 430,
+    "skipped": 194,
+    "failed": 0,
+    "flaky": 0,
+    "total": 624
+  },
+  "durationSeconds": 88.3,
+  "coverage": {
+    "localizedContentUrls": 80,
+    "localeMetadataChecksAcrossEngines": 240,
+    "screenshots": 80,
+    "axeScans": 30,
+    "widths": [
+      320,
+      375,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "zoomEquivalentCssViewport": [
+      720,
+      500
+    ]
+  },
+  "verified": [
+    "Final user-supplied logo in header/footer; all screenshot cases regenerated after logo build.",
+    "All 80 content URLs return200 with server content, correct locale, unique metadata, canonical, preview noindex/nofollow and valid JSON-LD.",
+    "Unsupportedlocale and unknownservices/courses returnrealHTTP404 with localized server-rendered content and unchanged requested address.",
+    "Single 308 normalization of root/unprefixed/trailing-slash URLs.",
+    "Language equivalence, desktop services menu, mobile menu Escape/focus return, FAQ keyboard/multiple answers, skip link and address copy.",
+    "No Google or externalfont requests, no optional storage before consent; disabled form shows contacts.",
+    "Light/dark/system UI and 30 axe scans acrossthreeengines; no overflow in responsive matrix."
+  ],
+  "resolvedBaselineIssues": [
+    {
+      "id": "firefox-csp-zod-probe",
+      "fix": "Zod client validation configured jitless; no production unsafe-eval permission added.",
+      "verified": true
+    },
+    {
+      "id": "webkit-keyboard-links",
+      "fix": "Native macOS Safari Option+Tab used for links when full keyboard access is off.",
+      "verified": true
+    }
+  ],
+  "artifacts": {
+    "screenshotDirectory": "docs/qa/screenshots",
+    "contactSheets": [
+      "docs/qa/contact-sheet-mobile-en-fr.png"
+    ],
+    "viewportPreviews": [
+      "docs/qa/preview-desktop.png"
+    ],
+    "menuPreviews": [
+      "docs/qa/preview-theme-menu.png"
+    ]
+  },
+  "limitations": [
+    "194 skips intentionally restrict duplicate screenshot and extended viewport captures to Chromium; all functional route/accessibility scenarios run in all three engines.",
+    "200 percent zoom is represented by the equivalent CSS viewport rather than a native browser-chrome zoom command.",
+    "Clipboard readback is native in Chromium; browser-specific clipboard shims are used in Firefox/WebKit.",
+    "No NVDA/VoiceOver manual audit or field Core Web Vitals are implied.",
+    "Mock consent/forms and Lighthouse are separate reports."
+  ],
+  "postOgPaletteCheck": {
+    "passed": 3,
+    "failed": 0,
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ],
+    "description": "All four 1200x630 PNG previews rechecked per engine after OG-only palette update; browser UI and previous 430 passing cases unchanged."
+  },
+  "countsDescribe": "Historical430-case baseline and intervening checks are retained for chronology. Latest full583-case main run on bmTdnSJXW3BLTSQ-iRCB0 includes remembered language; see composer-map-summary.json.rememberedLanguageFullMain.",
+  "currentFollowup": {
+    "report": "docs/qa/post-flags-summary.json",
+    "buildId": "lICdGyjan-F7L6O9XPkuS",
+    "passed": 160,
+    "failed": 0,
+    "description": "Changed UI and theme consent behaviour verified on the latest build; baseline counts are retained as history."
+  },
+  "latestVerification": {
+    "report": "docs/qa/composer-map-summary.json",
+    "section": "rememberedLanguageFullMain",
+    "fullMainPassed": 583,
+    "fullMainSkipped": 194,
+    "failed": 0,
+    "flaky": 0,
+    "axeScans": 48,
+    "currentVerifiedBuildId": "bmTdnSJXW3BLTSQ-iRCB0",
+    "scope": "All main browser features through remembered site language, optional email and lazy validation."
+  }
+}

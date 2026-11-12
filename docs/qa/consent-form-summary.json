@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "date": "2026-11-13",
+  "profile": "isolated production mock; no real Google SDK or email provider",
+  "baseURL": "http://127.0.0.1:3002",
+  "buildId": "smx1ydx5J15-ryHNrwKS9",
+  "engine": "Chromium",
+  "counts": {
+    "passed": 26,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "durationSeconds": 39.4,
+  "verified": [
+    "Necessary-only rejection and preferences-only theme storage.",
+    "System default and saved theme, consent withdrawal/revision/expiry and fail-closed journal/storage handling.",
+    "One safe CTA before a private appointment modal; no analytics events or form submission while editing; valid gate resumes without duplicate page view.",
+    "Four legacy mock-form localizations, selected-contact validation/normalization, purpose whitelist, duplicate prevention and safe 400/422/429/503/network failure states.",
+    "No Google requests, real delivery or personal-data storage."
+  ],
+  "harnessNotes": [
+    "Separate output directories prevent artifact cleanup collisions.",
+    "CMP mount/closing callbacks and focus restoration are awaited; initial-focus checks do not apply to logging-error recovery."
+  ]
+}

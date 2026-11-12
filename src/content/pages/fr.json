@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "home",
+    "locale": "fr",
+    "path": "",
+    "status": "review",
+    "title": "Dr Nikolay Stanev — Dentiste à Varna",
+    "description": "Soins dentaires pour adultes et enfants chez Dentiko à Varna. Rendez-vous en bulgare, russe, anglais et français. Services et coordonnées.",
+    "h1": "Dr Nikolay Stanev — dentiste à Varna",
+    "eyebrow": "Médecine dentaire · Varna",
+    "intro": "Soins dentaires pour adultes et enfants chez Dentiko à Varna. Rendez-vous en bulgare, russe, anglais et français.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Rencontrez le médecin",
+        "body": [
+          "Le Dr Stanev est diplômé en médecine dentaire de l'Université de médecine de Sofia en 2012. Son doctorat de recherche porte sur l'influence des parents sur la santé bucco-dentaire des enfants."
+        ]
+      },
+      {
+        "title": "Un point de départ clair",
+        "body": [
+          "Découvrez les services ou organisez une consultation pour discuter de votre question. Le choix du traitement fait suite à une évaluation individuelle et non à une sélection effectuée sur un site Internet."
+        ]
+      },
+      {
+        "title": "Votre première visite",
+        "body": [
+          "Appelez, convenez d'une heure et discutez des détails pratiques avant de venir chez Dentiko. Il n’y a pas de confirmation automatique de rendez-vous ni de calendrier des créneaux disponibles ici."
+        ]
+      },
+      {
+        "title": "Pour les parents et collègues",
+        "body": [
+          "La section enfants répond aux questions des parents. La section éducation propose un parcours distinct pour les professionnels dentaires intéressés par une formation."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Où le Dr Stanev voit-il ses patients ?",
+        "answer": "À Dentiko dans le quartier Troshevo de Varna : 2 rue Han Kubrat. La page de contact contient l'adresse et un lien d'itinéraire externe.",
+        "linkId": "contact"
+      },
+      {
+        "question": "Quelles langues puis-je utiliser ?",
+        "answer": "Vous pouvez contacter le médecin en bulgare, russe, anglais ou français. Mentionnez votre langue préférée lors de l’organisation de la visite.",
+        "linkId": "first-visit"
+      },
+      {
+        "question": "Comment puis-je prendre rendez-vous ?",
+        "answer": "Appelez directement le médecin au +359 898 580 098. Vous pouvez également contacter l'accueil Dentiko. L'heure doit être convenue personnellement.",
+        "linkId": "appointment"
+      },
+      {
+        "question": "Le médecin voit-il des enfants ?",
+        "answer": "Les soins dentaires pour enfants font partie des domaines de service convenus. Veuillez demander au médecin quel format convient à votre enfant avant la visite.",
+        "linkId": "children"
+      },
+      {
+        "question": "Le docteur travaille-t-il avec la caisse bulgare НЗОК ?",
+        "answer": "La biographie publiée indique que le Dr Stanev travaille avec la Caisse nationale bulgare d'assurance maladie (НЗОК). Demandez quelles dispositions s'appliquent à votre situation ; le site Web ne promet pas une couverture de tous les services.",
+        "linkId": "first-visit"
+      }
+    ],
+    "relatedIds": [
+      "about",
+      "services",
+      "children",
+      "first-visit",
+      "contact"
+    ]
+  },
+  {
+    "id": "about",
+    "locale": "fr",
+    "path": "/about",
+    "status": "review",
+    "title": "Dentiste. Chercheur. Formateur. | Dr Nikolay Stanev",
+    "description": "Éducation, recherche et formation continue du Dr Nikolay Stanev, dentiste chez Dentiko à Varna. Découvrez son parcours et ses langues.",
+    "h1": "Dentiste. Chercheur. Formateur.",
+    "eyebrow": "À propos du Dr Stanev",
+    "intro": "Rencontrez le Dr Nikolay Stanev : dentiste chez Dentiko à Varna, diplômé de l'université de médecine de Sofia et chercheur en santé bucco-dentaire des enfants.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Commencez par vos questions",
+        "body": [
+          "Une première conversation est l'occasion d'expliquer pourquoi vous contactez le médecin et ce que vous devez clarifier. Dites-lui votre langue préférée et renseignez-vous sur les modalités pratiques de votre visite."
+        ]
+      },
+      {
+        "title": "2012 · Médecine dentaire",
+        "body": [
+          "Le Dr Stanev est diplômé de l'Université de médecine de Sofia en 2012 en médecine dentaire. C’est le point de départ confirmé de la chronologie professionnelle."
+        ]
+      },
+      {
+        "title": "Doctorat de recherche",
+        "body": [
+          "Ses recherches portent sur l’influence des parents sur la santé bucco-dentaire des enfants. L’année d’obtention du diplôme de recherche est en attente de confirmation. Le doctorat de recherche n'est pas présenté ici comme une qualification de spécialiste clinique distincte."
+        ],
+        "placeholderKeys": [
+          "PHD_YEAR",
+          "SPECIALIST_STATUS"
+        ]
+      },
+      {
+        "title": "Formation continue",
+        "body": [
+          "Les biographies publiées répertorient les formations sur les sujets suivants. La participation à un cours n'ajoute pas automatiquement un service ou un titre de spécialiste formel."
+        ],
+        "items": [
+          "Masterclass de chirurgie micro-endodontique avec le Dr Arnaldo Castellucci",
+          "Masterclass d'endodontie avec le Dr Mirena Doychinova",
+          "Gnathologie et planification de cas complexes avec le Dr Budovsky",
+          "Cours de médecine dentaire pédiatrique",
+          "Anesthésie et gestion de la douleur en médecine dentaire",
+          "Hypnose et hypnothérapie",
+          "Entretien motivationnel"
+        ]
+      },
+      {
+        "title": "Organisations professionnelles",
+        "body": [
+          "La biographie publiée mentionne une adhésion au Български зъболекарски съюз и Национално сдружение на докторите по детска дентална медицина. Ce sont les noms officiels d’origine des organisations ; aucune adhésion équivalente à des organisations étrangères n’est sous-entendue."
+        ]
+      },
+      {
+        "title": "1er février 2025 · Un événement pédagogique historique",
+        "body": [
+          "Une annonce publiée par l'Académie Apriori mentionne la participation conjointe du Dr Stanev à une masterclass de Varna sur la restauration directe et indirecte des dents d'enfants gravement endommagées. Cet événement passé est distinct du cours de retrait d'instrument décrit sur ce site."
+        ]
+      },
+      {
+        "title": "Quatre langues, un seul interlocuteur",
+        "body": [
+          "Les rendez-vous peuvent être discutés en bulgare, russe, anglais et français. Appelez le médecin pour convenir d'une heure ; les heures de travail publiées attendent la confirmation du propriétaire."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "education",
+      "first-visit",
+      "contact"
+    ]
+  },
+  {
+    "id": "services",
+    "locale": "fr",
+    "path": "/services",
+    "status": "review",
+    "title": "Trouvez un point de départ pour vos soins dentaires | Dr Nikolay Stanev",
+    "description": "Consultation, traitement des caries dentaires, dentisterie au microscope, soins canalaires, anesthésie locale, prosthodontie et dentisterie pour enfants à Varna.",
+    "h1": "Trouvez un point de départ pour vos soins dentaires",
+    "eyebrow": "Services pour adultes et enfants",
+    "intro": "Sept domaines de soins, avec une explication distincte pour chacune. Si vous n’êtes pas sûr de ce qui est pertinent, commencez par une consultation.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Vous n'avez pas besoin de choisir un traitement à l'avance",
+        "body": [
+          "Un nom de service vous aide à trouver des informations, mais il ne s'agit pas d'un diagnostic. Lors d'une consultation, vous pouvez discuter de votre question et demander quelles prochaines étapes pourraient être appropriées."
+        ]
+      },
+      {
+        "title": "Différentes directions, soins connectés",
+        "body": [
+          "Le traitement canalaire et le travail au microscope sont expliqués séparément : l'un est une direction de traitement, l'autre décrit l'utilisation du grossissement. La garde d’enfants a sa propre page pour les parents."
+        ]
+      },
+      {
+        "title": "Dispositions pratiques",
+        "body": [
+          "Le Dr Stanev voit des patients à Dentiko, Varna. L'heure du rendez-vous est convenue par téléphone. Le bulgare, le russe, l'anglais et le français sont disponibles pour la communication."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "consultation",
+      "caries-treatment",
+      "microscope-dentistry",
+      "endodontics",
+      "computer-controlled-anesthesia",
+      "prosthodontics",
+      "children"
+    ]
+  },
+  {
+    "id": "consultation",
+    "locale": "fr",
+    "path": "/services/consultation",
+    "status": "review",
+    "title": "Une consultation : comprendre votre prochaine étape | Dr Nikolay Stanev",
+    "description": "Organisez une consultation dentaire avec le Dr Nikolay Stanev à Varna. Discutez de vos questions, des dispositions pratiques et des prochaines étapes possibles.",
+    "h1": "Une consultation : comprendre votre prochaine étape",
+    "eyebrow": "Consultation dentaire",
+    "intro": "Une consultation pour discuter de vos préoccupations dentaires, poser des questions et comprendre ce qui pourrait nécessiter une évaluation plus approfondie. Vous n'avez pas besoin d'arriver avec un soin sélectionné.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Quand une consultation est un point de départ utile",
+        "body": [
+          "Vous voudrez peut-être discuter d'un changement que vous avez remarqué, d'une recommandation antérieure ou d'une incertitude concernant vos soins dentaires. Expliquez votre question au médecin plutôt que d'essayer de sélectionner une procédure dans la liste de services."
+        ]
+      },
+      {
+        "title": "De quoi discuter",
+        "body": [
+          "Demander ce qui a été établi, ce qui reste incertain et quelles options peuvent être envisagées. Les prochaines étapes proposées dépendent de l’évaluation individuelle ; le site Internet ne peut pas les déterminer à l’avance."
+        ]
+      },
+      {
+        "title": "Organisation du rendez-vous",
+        "body": [
+          "Appelez pour convenir d'une heure et de votre langue préférée. Si vous avez des besoins pratiques ou des questions sur les documents existants, posez-les lors de l'organisation de la visite. La durée du rendez-vous et les exigences de préparation n’ont pas encore été approuvées pour publication."
+        ],
+        "placeholderKeys": [
+          "FIRST_VISIT_REQUIREMENTS",
+          "APPOINTMENT_DURATION"
+        ]
+      },
+      {
+        "title": "D'une conversation à un plan",
+        "body": [
+          "Une consultation ne vous engage pas dans une procédure sélectionnée en ligne. Discutez de l’approche proposée avec le médecin, y compris de toute évaluation complémentaire qu’il juge pertinente."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ai-je besoin de savoir de quel service j'ai besoin ?",
+        "answer": "Non. Une consultation est un point de contact approprié lorsque vous souhaitez discuter d'un problème sans choisir de traitement à l'avance.",
+        "linkId": "services"
+      },
+      {
+        "question": "La durée est-elle fixe ?",
+        "answer": "Aucune durée fixe n'est publiée. Veuillez le demander lors de la prise de rendez-vous.",
+        "linkId": "appointment"
+      },
+      {
+        "question": "Que dois-je apporter ?",
+        "answer": "Demandez au médecin ou à la réception quels documents ou autres matériels sont pertinents pour votre visite. Ce site Web ne prescrit pas de liste de préparation universelle.",
+        "linkId": "first-visit"
+      }
+    ],
+    "relatedIds": [
+      "first-visit",
+      "caries-treatment",
+      "contact"
+    ]
+  },
+  {
+    "id": "caries-treatment",
+    "locale": "fr",
+    "path": "/services/caries-treatment",
+    "status": "review",
+    "title": "Traitement des caries dentaires, considéré individuellement | Dr Nikolay Stanev",
+    "description": "Informations sur le traitement de la carie dentaire avec le Dr Nikolay Stanev chez Dentiko, Varna. Bilan individuel, choix de restauration et questions pratiques.",
+    "h1": "Traitement des caries dentaires, considéré individuellement",
+    "eyebrow": "Traitement des caries",
+    "intro": "Ce service concerne l'évaluation et le traitement de la carie dentaire. L’approche et la restauration appropriées sont discutées après que le médecin a évalué la dent.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Ce que couvre ce soin",
+        "body": [
+          "Le traitement des caries concerne les dommages liés à la carie dentaire. Un souci concernant une dent ou un constat antérieur peut être discuté lors d’une consultation. Une description de page ne peut pas établir l’étendue d’un problème."
+        ]
+      },
+      {
+        "title": "Le choix se fait après évaluation",
+        "body": [
+          "L'approche dépend de la dent individuelle et des résultats cliniques. Le site Web ne prescrit pas un matériau unique de restauration et ne promet pas d’être complété en une seule visite."
+        ]
+      },
+      {
+        "title": "Questions à poser lors de votre visite",
+        "body": [
+          "Demandez quelles options sont envisagées, quel est l'objectif de la restauration proposée et comment tout suivi sera organisé. Si l’anesthésie est évoquée, demandez comment le choix sera fait."
+        ]
+      },
+      {
+        "title": "Services connectés, mais distincts",
+        "body": [
+          "Le traitement de la carie dentaire et le traitement canalaire sont des domaines de soins différentes. Le médecin explique si une autre évaluation ou une autre orientation thérapeutique est pertinente ; le site Web ne déduit pas cela des symptômes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le même matériau est-il utilisé pour chaque dent ?",
+        "answer": "Aucun matériau précis n’est promis sur ce site Web. Le médecin discute du choix en fonction de la dent évaluée."
+      },
+      {
+        "question": "Une seule visite suffira-t-elle ?",
+        "answer": "Le nombre de visites est convenu après évaluation. Cela ne peut être garanti à partir d’une description de service.",
+        "linkId": "first-visit"
+      },
+      {
+        "question": "Puis-je choisir l’anesthésie locale à l’avance ?",
+        "answer": "Vous pouvez poser des questions sur l'anesthésie lorsque vous parlez au médecin. Son utilisation et sa méthode relèvent de décisions cliniques prises lors de la visite individuelle.",
+        "linkId": "computer-controlled-anesthesia"
+      }
+    ],
+    "relatedIds": [
+      "consultation",
+      "computer-controlled-anesthesia",
+      "endodontics"
+    ]
+  },
+  {
+    "id": "microscope-dentistry",
+    "locale": "fr",
+    "path": "/services/microscope-dentistry",
+    "status": "review",
+    "title": "Une vue plus rapprochée : travailler au microscope | Dr Nikolay Stanev",
+    "description": "Comprenez le rôle de l'agrandissement dans les soins dentaires avec le Dr Nikolay Stanev à Varna et en quoi il diffère du traitement canalaire.",
+    "h1": "Une vue plus rapprochée : travailler au microscope",
+    "eyebrow": "Grossissement en soins dentaires",
+    "intro": "Un microscope dentaire permet un grossissement pendant le travail clinique. Cette page explique le rôle de cette technologie, séparément de la raison du traitement.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Un outil dans une approche thérapeutique",
+        "body": [
+          "Le travail sous grossissement permet de visualiser la zone de travail. Cela ne remplace pas l’évaluation ni ne détermine le traitement dont une personne a besoin."
+        ]
+      },
+      {
+        "title": "Quand discuter de son utilisation",
+        "body": [
+          "Demandez au médecin si l'utilisation d'un microscope est pertinente pour la procédure proposée. Ce domaine de soins fait partie de la liste de services convenue ; le modèle, les spécifications et les applications exactes attendent confirmation."
+        ],
+        "placeholderKeys": [
+          "EQUIPMENT_DETAILS"
+        ]
+      },
+      {
+        "title": "Microscope dentisterie et endodontie",
+        "body": [
+          "L'endodontie concerne le traitement canalaire. Un microscope peut être évoqué dans ce contexte, mais le traitement et la technologie ne sont pas le même sujet. La page sur le canal radiculaire explique ce service séparément."
+        ]
+      },
+      {
+        "title": "Ce que cette page ne promet pas",
+        "body": [
+          "Le grossissement seul ne constitue pas une garantie de résultat. Demandez quel serait son rôle dans votre plan individuel, plutôt que de supposer qu'une technologie nommée détermine le résultat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "La dentisterie au microscope est-elle un autre nom pour le traitement canalaire ?",
+        "answer": "Non. Le premier décrit l'utilisation du grossissement ; l'autre est une direction de traitement. Ils ont des pages séparées pour expliquer cette distinction.",
+        "linkId": "endodontics"
+      },
+      {
+        "question": "Quel microscope est utilisé ?",
+        "answer": "Les détails de l'équipement sont en attente de confirmation. Aucune marque ou spécification technique n’est publiée ici."
+      },
+      {
+        "question": "Un microscope garantit-il le succès ?",
+        "answer": "Aucun résultat garanti n’est indiqué. Le médecin discute du rôle et des limites d'une approche après évaluation individuelle.",
+        "linkId": "consultation"
+      }
+    ],
+    "relatedIds": [
+      "endodontics",
+      "consultation",
+      "education"
+    ]
+  },
+  {
+    "id": "endodontics",
+    "locale": "fr",
+    "path": "/services/endodontics",
+    "status": "review",
+    "title": "Traitement canalaire : comprendre l'endodontie | Dr Nikolay Stanev",
+    "description": "Traitement canalaire et endodontie chez Dentiko, Varna : en quoi consiste le service, les questions à poser et comment un plan individuel est discuté.",
+    "h1": "Traitement canalaire : comprendre l’endodontie",
+    "eyebrow": "Endodontie",
+    "intro": "L'endodontie est le domaine concerné par le traitement du système canalaire de la dent. La nécessité d'un traitement et l'approche à adopter sont déterminées par une évaluation individuelle.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "La direction du traitement",
+        "body": [
+          "Le mot « endodontie » désigne les soins impliquant l'intérieur d'une dent et ses canaux radiculaires. Une consultation permet de se demander ce qui a été trouvé et pourquoi cette orientation est envisagée."
+        ]
+      },
+      {
+        "title": "Discussion d'un plan",
+        "body": [
+          "Le médecin explique les prochaines étapes proposées en relation avec la dent évaluée. Le nombre de visites, le choix de la méthode et le déroulement attendu ne sont pas fixés par ce site."
+        ]
+      },
+      {
+        "title": "Le rôle du grossissement",
+        "body": [
+          "L'utilisation d'un microscope est expliquée sur une page séparée. C'est une technologie qui peut faire partie d'une approche proposée ; cela ne remplace pas l’évaluation du traitement."
+        ]
+      },
+      {
+        "title": "Questions avant de continuer",
+        "body": [
+          "Renseignez-vous sur le but du traitement proposé, les alternatives envisagées et comment la restauration ou le suivi ultérieur serait discuté. Aucun résultat ni la préservation d’une dent n’est garanti en ligne."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "L'endodontie signifie-t-elle un traitement canalaire ?",
+        "answer": "Le traitement canalaire est la description orientée vers le patient utilisée ici pour cette orientation de service."
+      },
+      {
+        "question": "De combien de rendez-vous ai-je besoin ?",
+        "answer": "Cela dépend du plan individuel et doit être discuté avec le médecin. Aucun nombre fixe de visites n’est indiqué.",
+        "linkId": "appointment"
+      },
+      {
+        "question": "Est-ce la même page que le service microscope ?",
+        "answer": "Non. Cette page concerne le sens du traitement ; la page microscope concerne le grossissement.",
+        "linkId": "microscope-dentistry"
+      },
+      {
+        "question": "Le cours de retrait des instruments est-il destiné aux patients ?",
+        "answer": "Non. Le cours est destiné aux professionnels dentaires. Cela ne remplace pas une consultation avec un patient.",
+        "linkId": "education"
+      }
+    ],
+    "relatedIds": [
+      "microscope-dentistry",
+      "prosthodontics",
+      "consultation"
+    ]
+  },
+  {
+    "id": "computer-controlled-anesthesia",
+    "locale": "fr",
+    "path": "/services/computer-controlled-anesthesia",
+    "status": "review",
+    "title": "Anesthésie locale assistée par ordinateur | Dr Nikolay Stanev",
+    "description": "Anesthésie locale contrôlée par ordinateur avec le Dr Nikolay Stanev à Varna. Comprenez la distinction avec la sédation et discutez de l’approche individuelle.",
+    "h1": "Anesthésie locale assistée par ordinateur",
+    "eyebrow": "Anesthésie en soins dentaires",
+    "intro": "Ce service concerne une approche contrôlée par ordinateur de l'administration d'une anesthésie locale. Elle se distingue de la sédation et de l’anesthésie générale.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Signification du nom",
+        "body": [
+          "L'anesthésie locale contrôlée par ordinateur décrit une approche pour administrer une anesthésie locale. Cela ne signifie pas qu’une personne dort et ce n’est pas un autre nom pour l’anesthésie générale."
+        ]
+      },
+      {
+        "title": "Une discussion individuelle",
+        "body": [
+          "Informez le médecin que vous souhaitez discuter de l'anesthésie. Le choix de la méthode dépend de la procédure et de l'évaluation individuelle. Aucune promesse universelle d’un traitement sans douleur n’est faite."
+        ]
+      },
+      {
+        "title": "Informations sur l'équipement",
+        "body": [
+          "La domaine de soins convenue est incluse dans le catalogue. L'appareil spécifique, ses spécifications et les détails de son utilisation doivent être confirmés avant publication."
+        ],
+        "placeholderKeys": [
+          "EQUIPMENT_DETAILS"
+        ]
+      },
+      {
+        "title": "Avant la visite",
+        "body": [
+          "Posez vos questions pratiques directement au médecin. Vous pouvez indiquer brièvement le motif du contact, sans ajouter de documents médicaux ni d’historique de santé détaillé. Le site n’envoie pas le message automatiquement."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "S'agit-il d'une anesthésie générale ?",
+        "answer": "Non. Cette page concerne l'anesthésie locale, et non la sédation ou l'anesthésie générale."
+      },
+      {
+        "question": "La même méthode peut-elle être utilisée pour tout le monde ?",
+        "answer": "Le médecin détermine l'approche adaptée à la situation individuelle. Le site Web ne prend pas cette décision.",
+        "linkId": "consultation"
+      },
+      {
+        "question": "Le traitement est-il garanti totalement indolore ?",
+        "answer": "Aucune garantie universelle sans douleur n'est donnée. Discutez de vos questions et préoccupations avec le médecin avant le traitement."
+      }
+    ],
+    "relatedIds": [
+      "consultation",
+      "caries-treatment",
+      "children"
+    ]
+  },
+  {
+    "id": "prosthodontics",
+    "locale": "fr",
+    "path": "/services/prosthodontics",
+    "status": "review",
+    "title": "Couronnes, bridges et prothèses | Dr Nikolay Stanev",
+    "description": "Couronnes, ponts et prothèses dentaires avec le Dr Nikolay Stanev chez Dentiko, Varna. Une introduction à la prosthodontie et des questions pour une consultation individuelle.",
+    "h1": "Couronnes, bridges et prothèses",
+    "eyebrow": "Restauration et prosthodontie",
+    "intro": "La prosthodontie concerne la restauration des dents et le remplacement des dents manquantes par des constructions prothétiques. Les options sont examinées par rapport à une évaluation individuelle.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Couronnes",
+        "body": [
+          "Une couronne est un type de restauration abordé dans cette domaine de soins. La question de savoir si elle est appropriée et quelle construction est envisagée relève de l’évaluation du médecin et non d’une sélection en ligne."
+        ]
+      },
+      {
+        "title": "Bridges",
+        "body": [
+          "Un bridge est une forme différente de construction prothétique. Son adéquation doit être discutée dans le contexte des dents environnantes et du plan proposé."
+        ]
+      },
+      {
+        "title": "Prothèses dentaires",
+        "body": [
+          "Le catalogue comprend également des prothèses dentaires. Les types, matériaux et indications spécifiques confirmés n'ont pas encore été approuvés pour publication. Renseignez-vous sur les options pertinentes à votre situation."
+        ],
+        "placeholderKeys": [
+          "EQUIPMENT_DETAILS"
+        ]
+      },
+      {
+        "title": "Planification et questions pratiques",
+        "body": [
+          "Demandez comment la construction proposée s'inscrit dans le plan plus large, quelles étapes peuvent être impliquées et comment le suivi est organisé. Le site Web ne prescrit pas de matériau ni ne promet d’horaire fixe."
+        ]
+      },
+      {
+        "title": "Un domaine distinct de l’orthodontie",
+        "body": [
+          "La restauration et le remplacement des dents sont ici au centre de l'attention. Le traitement orthodontique ne fait pas partie de la liste de prestations convenue et n'est pas ajouté par traduction ou analogie."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dois-je choisir moi-même entre une couronne et un bridge ?",
+        "answer": "Vous pouvez vous renseigner sur les possibilités, mais la construction proposée fait suite à une évaluation individuelle.",
+        "linkId": "consultation"
+      },
+      {
+        "question": "Certains matériaux sont-ils garantis ?",
+        "answer": "Aucune gamme de matériaux n'a été approuvée pour la publication. Veuillez discuter des options disponibles avec le médecin."
+      },
+      {
+        "question": "La prosthodontie est-elle la même chose que l’orthodontie ?",
+        "answer": "Non. Cette page concerne la restauration et le remplacement des dents. L’orthodontie n’est pas répertoriée comme service ici."
+      },
+      {
+        "question": "Combien de temps durera le traitement ?",
+        "answer": "Le nombre et le calendrier des rendez-vous dépendent du plan convenu. Aucune durée fixe n'est indiquée.",
+        "linkId": "appointment"
+      }
+    ],
+    "relatedIds": [
+      "consultation",
+      "endodontics",
+      "first-visit"
+    ]
+  },
+  {
+    "id": "children",
+    "locale": "fr",
+    "path": "/children",
+    "status": "review",
+    "title": "Les soins dentaires incluent les questions des parents | Dr Nikolay Stanev",
+    "description": "Soins dentaires pour enfants avec le Dr Nikolay Stanev à Varna. Informations pour les parents sur la première rencontre, les questions pratiques et l'éducation à l'hygiène bucco-dentaire.",
+    "h1": "Les soins dentaires incluent les questions des parents",
+    "eyebrow": "Pour les enfants et les parents",
+    "intro": "Un lieu dédié pour comprendre les soins dentaires des enfants, discuter de la première visite et s'interroger sur le rôle du parent lors de la rencontre.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Médecin, enfant et parent",
+        "body": [
+          "Les recherches du Dr Stanev portent sur l’influence des parents sur la santé bucco-dentaire des enfants. Cette page offre aux parents un chemin séparé vers des informations pratiques et des contacts, sans promettre un format unique pour chaque enfant."
+        ]
+      },
+      {
+        "title": "Avant un premier rendez-vous",
+        "body": [
+          "Appelez pour savoir comment organiser la première rencontre. Mentionnez la langue que vous préférez et discutez de questions pratiques. La tranche d'âge acceptée et le format de visite restent à confirmer."
+        ],
+        "placeholderKeys": [
+          "CHILD_AGE_RANGE",
+          "CHILD_VISIT_FORMAT"
+        ]
+      },
+      {
+        "title": "Parler de l'approche",
+        "body": [
+          "Si vous avez des questions sur la réaction de votre enfant à une visite, posez-les directement au médecin. Le site ne promet pas une absence d’anxiété, une politique particulière de présence parentale ou un traitement sans anesthésie."
+        ]
+      },
+      {
+        "title": "Soins et explications",
+        "body": [
+          "La consultation, le traitement des caries dentaires et la discussion sur l'anesthésie locale ont leurs propres pages d'informations. L'approche appropriée pour un enfant est déterminée individuellement."
+        ]
+      },
+      {
+        "title": "Éducation à l'hygiène bucco-dentaire",
+        "body": [
+          "Un programme distinct concerne l’éducation et la motivation en matière d’hygiène bucco-dentaire des enfants. Renseignez-vous sur son format ; aucune date, taille de groupe ou calendrier d'événement n'est publié avant confirmation."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quels âges d’enfants le docteur reçoit-il ?",
+        "answer": "Veuillez vous renseigner avant d'organiser la visite. Une tranche d’âge confirmée n’a pas encore été publiée."
+      },
+      {
+        "question": "Un parent peut-il rester pour chaque partie de la visite ?",
+        "answer": "Le format doit être discuté avec le médecin. Aucune politique universelle n’est indiquée sur ce site Web."
+      },
+      {
+        "question": "Puis-je poser des questions sur une réunion d'hygiène bucco-dentaire ?",
+        "answer": "Oui. Contactez le médecin en tant qu'adulte et renseignez-vous sur le format du programme et les modalités actuelles.",
+        "linkId": "oral-hygiene"
+      },
+      {
+        "question": "Dois-je envoyer les documents médicaux de mon enfant via le formulaire ?",
+        "answer": "Non. Vous pouvez préparer un message avec les coordonnées d’un adulte et un bref motif pratique. N’ajoutez pas de données identifiant un enfant, d’historique médical ni de documents. Le téléversement de fichiers n’est pas proposé.",
+        "linkId": "appointment"
+      }
+    ],
+    "relatedIds": [
+      "first-visit",
+      "oral-hygiene",
+      "caries-treatment",
+      "computer-controlled-anesthesia"
+    ]
+  },
+  {
+    "id": "oral-hygiene",
+    "locale": "fr",
+    "path": "/children/oral-hygiene",
+    "status": "draft",
+    "title": "Apprendre ensemble l'hygiène bucco-dentaire | Dr Nikolay Stanev",
+    "description": "Interrogez le Dr Nikolay Stanev sur l’éducation et la motivation en matière d’hygiène bucco-dentaire des enfants. Le format du programme et les détails de l'événement sont confirmés directement.",
+    "h1": "Apprendre ensemble l’hygiène bucco-dentaire",
+    "eyebrow": "Éducation à l’hygiène bucco-dentaire des enfants",
+    "intro": "L’éducation et la motivation en matière d’hygiène bucco-dentaire des enfants sont une orientation du programme. Cette page explique comment poser des questions sur une réunion ; il ne s'agit pas d'une annonce d'un événement programmé.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Le but du programme",
+        "body": [
+          "Ce programme porte sur l’apprentissage et la motivation en matière d’hygiène bucco-dentaire des enfants. Le contenu pédagogique exact et la manière dont il est présenté doivent être convenus avant l'annonce d'un événement."
+        ]
+      },
+      {
+        "title": "À qui s'adresse la réunion",
+        "body": [
+          "Les âges, la taille du groupe et le rôle des parents sont en attente de confirmation. Le programme n’est pas présenté comme étant adapté à tous les âges ni comme un substitut aux soins dentaires individuels."
+        ],
+        "placeholderKeys": [
+          "CHILD_EVENT_DETAILS"
+        ]
+      },
+      {
+        "title": "Renseignez-vous sur le format",
+        "body": [
+          "Un adulte peut contacter le médecin pour connaître les dates, la durée, le lieu, la langue et la participation. Aucune date à venir ou lieu fixe n'est impliqué par cette page."
+        ]
+      },
+      {
+        "title": "Photographies et documents antérieurs",
+        "body": [
+          "Une galerie d'événements ne sera ajoutée que lorsqu'il existera des documents authentiques avec des droits confirmés et un consentement séparé pour la publication d'images d'enfants. Aucun nom d’enfant ni reportage photo inventé n’est publié."
+        ],
+        "placeholderKeys": [
+          "CHILD_EVENT_PHOTOS"
+        ]
+      },
+      {
+        "title": "Faire une demande organisationnelle",
+        "body": [
+          "Utilisez uniquement les coordonnées de l’adulte. N’incluez pas le nom, la date de naissance, le diagnostic ou les documents médicaux d’un enfant dans la demande."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Y a-t-il une prochaine date confirmée ?",
+        "answer": "Aucune date confirmée n'est actuellement publiée. Renseignez-vous auprès du médecin sur les dispositions actuelles.",
+        "linkId": "appointment"
+      },
+      {
+        "question": "Où se déroule le programme ?",
+        "answer": "Le lieu et le format doivent être confirmés. L'adresse de la clinique n'est pas automatiquement le lieu d'un événement."
+      },
+      {
+        "question": "Puis-je demander au nom d'un groupe ?",
+        "answer": "Vous pouvez demander au médecin quelle est la possibilité et le format. Aucune taille de groupe ni acceptation n’est promise."
+      }
+    ],
+    "relatedIds": [
+      "children",
+      "first-visit",
+      "contact"
+    ]
+  },
+  {
+    "id": "first-visit",
+    "locale": "fr",
+    "path": "/first-visit",
+    "status": "review",
+    "title": "Votre première visite, avec les détails pratiques clairs | Dr Nikolay Stanev",
+    "description": "Planifiez votre première visite chez le Dr Nikolay Stanev à Dentiko, Varna : modalités de rendez-vous, langues, adresse et questions sur le NHIF.",
+    "h1": "Votre première visite, avec les détails pratiques clairs",
+    "eyebrow": "Avant de venir chez Dentiko",
+    "intro": "Fixez un rendez-vous, choisissez une langue et clarifiez des questions pratiques avant de vous rendre à la clinique. Le rendez-vous est confirmé par contact direct.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "1 · Contactez-nous",
+        "body": [
+          "Appelez directement le Dr Stanev ou contactez l’accueil de Dentiko. Dites que vous souhaitez organiser une visite. Le site Web n'affiche pas les créneaux disponibles et ne réserve pas automatiquement de rendez-vous."
+        ]
+      },
+      {
+        "title": "2 · Convenez des détails pratiques",
+        "body": [
+          "Les rendez-vous peuvent être discutés en bulgare, russe, anglais et français. Renseignez-vous sur l'heure, les documents pertinents et les besoins pratiques. Les exigences de préparation et la durée du rendez-vous sont en attente de confirmation."
+        ],
+        "placeholderKeys": [
+          "FIRST_VISIT_REQUIREMENTS",
+          "APPOINTMENT_DURATION"
+        ]
+      },
+      {
+        "title": "3 · Trouver la clinique",
+        "body": [
+          "Dentiko se trouve au 2, rue Han Kubrat, Troshevo, Varna, Bulgarie. La page de contact propose une carte servie par ce site et un bouton d’itinéraire externe. Choisissez le point de départ dans votre application de cartes ; le site ne demande pas votre position. L’entrée, l’étage, le stationnement et l’accessibilité restent à confirmer."
+        ],
+        "placeholderKeys": [
+          "ENTRANCE_ACCESS",
+          "PARKING"
+        ]
+      },
+      {
+        "title": "4 · Discutez de votre question",
+        "body": [
+          "Lors du rendez-vous, expliquez ce que vous aimeriez clarifier et posez des questions sur les prochaines étapes proposées. Un test, un traitement ou un nombre de visites particulier n’est pas prescrit à l’avance par ce site Internet."
+        ]
+      },
+      {
+        "title": "Si vous envisagez d'utiliser le NHIF",
+        "body": [
+          "La biographie publiée indique que le Dr Stanev travaille avec la Caisse nationale bulgare d'assurance maladie (НЗОК). Renseignez-vous sur les documents et les modalités de couverture qui s'appliquent à votre visite. La couverture de tous les services n'est pas promise."
+        ],
+        "placeholderKeys": [
+          "NHIF_SCOPE"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Puis-je choisir la langue de la conversation ?",
+        "answer": "Oui. Mentionnez le bulgare, le russe, l'anglais ou le français lorsque vous organisez la visite."
+      },
+      {
+        "question": "Quels documents sont obligatoires ?",
+        "answer": "Aucune liste universelle n'a été approuvée pour ce site Web. Veuillez vous adresser au médecin ou à la réception à l'avance."
+      },
+      {
+        "question": "Le stationnement ou l'accès sans marches sont-ils garantis ?",
+        "answer": "Ces détails sont en attente de vérification. Demandez avant de voyager s’ils affectent votre visite.",
+        "linkId": "contact"
+      }
+    ],
+    "relatedIds": [
+      "appointment",
+      "contact",
+      "children",
+      "faq"
+    ]
+  },
+  {
+    "id": "education",
+    "locale": "fr",
+    "path": "/education",
+    "status": "review",
+    "title": "Des connaissances partagées entre confrères | Dr Nikolay Stanev",
+    "description": "Formation pour les professionnels dentaires avec le Dr Nikolay Stanev : informations sur le cours de retrait d'instruments, formation pédagogique et événement historique distinct.",
+    "h1": "Des connaissances partagées entre confrères",
+    "eyebrow": "Pour les professionnels dentaires",
+    "intro": "Un parcours distinct pour les collègues intéressés par une formation, axé sur le retrait des instruments fracturés des canaux radiculaires au microscope.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Le cours de retrait des instruments",
+        "body": [
+          "Le sujet proposé est le retrait d'instruments fracturés des canaux radiculaires au microscope. Les dates actuelles, le format et le programme détaillé doivent être confirmés avec le médecin ; ce n'est pas une boutique de cours en ligne."
+        ]
+      },
+      {
+        "title": "À propos de l'enseignant",
+        "body": [
+          "Le Dr Stanev est diplômé en médecine dentaire de l'Université de médecine de Sofia en 2012 et possède un doctorat de recherche sur l'influence parentale sur la santé bucco-dentaire des enfants. Sa formation continue publiée comprend des masterclasses en endodontie."
+        ]
+      },
+      {
+        "title": "1er février 2025 · Une masterclass historique distincte",
+        "body": [
+          "Une annonce publique de l'Académie Apriori mentionne une participation conjointe à « Директно и индиректно възстановяване на силно разрушени детски зъби » à Varna. Cet événement passé concerne la restauration des dents des enfants ; son programme et sa date ne sont pas réutilisés comme détails du cours de retrait des instruments."
+        ]
+      },
+      {
+        "title": "Renseignez-vous sur le format d'enseignement",
+        "body": [
+          "Le programme, les conditions d'entrée et l'approche de la formation proposée sont en attente d'approbation. Contactez le médecin pour toute question d'organisation. Aucun certificat, point d'accréditation ou exercices sur des patients n'est promis."
+        ],
+        "placeholderKeys": [
+          "COURSE_PROGRAM",
+          "COURSE_FORMAT"
+        ]
+      },
+      {
+        "title": "Matériel de formation",
+        "body": [
+          "Une galerie peut être ajoutée une fois que de véritables photographies pédagogiques et les autorisations de publication ont été fournies. Aucun récit mis en scène d'un cours passé n'est présenté."
+        ],
+        "placeholderKeys": [
+          "EDUCATION_PHOTOS"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "La masterclass annoncée pour 2025 est-elle un cours de retrait d'instruments ?",
+        "answer": "Non. Il s’agit d’un événement historique différent et est identifié séparément."
+      },
+      {
+        "question": "Puis-je acheter ou réserver une place de cours ici ?",
+        "answer": "Non. Contacter le médecin pour clarifier les modalités de formation actuelles. Le site ne propose aucun paiement ni réservation confirmée de place de cours.",
+        "linkId": "broken-instrument-removal"
+      }
+    ],
+    "relatedIds": [
+      "broken-instrument-removal",
+      "about",
+      "contact"
+    ]
+  },
+  {
+    "id": "broken-instrument-removal",
+    "locale": "fr",
+    "path": "/education/broken-instrument-removal",
+    "status": "draft",
+    "title": "Retrait d’instruments fracturés dans les canaux radiculaires sous microscope | Dr Nikolay Stanev",
+    "description": "Renseignez-vous sur la formation professionnelle sur le retrait des instruments canalaires séparés au microscope avec le Dr Nikolay Stanev. Dates et programme à confirmer.",
+    "h1": "Retrait d’instruments fracturés dans les canaux radiculaires sous microscope",
+    "eyebrow": "Cours pour les professionnels dentaires",
+    "intro": "Un sujet de formation professionnelle pour les collègues dentaires. Veuillez demander au médecin les dates actuelles, le format, les prérequis et le programme approuvé.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Le sujet et le public",
+        "body": [
+          "Le titre du cours concerne le retrait d'instruments fracturés des canaux radiculaires au microscope. Il s'adresse aux professionnels dentaires et ne se présente pas comme un conseil aux patients ou un guide d'auto-traitement."
+        ]
+      },
+      {
+        "title": "À propos du Dr Stanev",
+        "body": [
+          "Le parcours publié du Dr Stanev comprend la médecine dentaire à l'Université de médecine de Sofia, un doctorat de recherche et une formation continue en endodontie. Un titre formel de spécialiste ne se déduit pas de la participation à une masterclass."
+        ]
+      },
+      {
+        "title": "Objectifs et programme",
+        "body": [
+          "Les objectifs d'apprentissage, la séquence des sujets et la composante pratique doivent être approuvés avant publication. Aucun curriculum procédural n'est inventé à partir du titre du cours."
+        ],
+        "placeholderKeys": [
+          "COURSE_PROGRAM"
+        ]
+      },
+      {
+        "title": "Format et modalités pratiques",
+        "body": [
+          "Le format, la durée, la langue, le lieu et la prochaine date sont en attente de confirmation. L’adresse de la clinique du médecin ne devient pas automatiquement le lieu du cours."
+        ],
+        "placeholderKeys": [
+          "COURSE_FORMAT",
+          "COURSE_DURATION",
+          "COURSE_LANGUAGE",
+          "COURSE_LOCATION",
+          "COURSE_NEXT_DATE"
+        ]
+      },
+      {
+        "title": "Avant de poser des questions sur la participation",
+        "body": [
+          "Les conditions d'entrée et toutes les informations du certificat doivent être confirmées. Aucun crédit d'accréditation, nombre fixe de places, certificat ou pratique sur patients n'est promis."
+        ],
+        "placeholderKeys": [
+          "COURSE_PREREQUISITES",
+          "COURSE_CERTIFICATE_INFO"
+        ]
+      },
+      {
+        "title": "Demander les informations actuelles",
+        "body": [
+          "Appelez le médecin ou préparez une demande au sujet de la formation. Vérifiez le brouillon, copiez-le ou ouvrez-le dans votre messagerie et envoyez-le vous-même. Cela ne confirme pas une inscription à la formation."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand aura lieu le prochain cours ?",
+        "answer": "Aucune prochaine date confirmée n'est publiée. Veuillez demander au médecin des informations actuelles."
+      },
+      {
+        "question": "Qu'est-ce qui est inclus dans le programme ?",
+        "answer": "Le programme détaillé et les objectifs sont en attente d'approbation. Contactez le médecin avant de faire des projets."
+      },
+      {
+        "question": "Un certificat sera-t-il délivré ?",
+        "answer": "Les informations sur le certificat et l'accréditation n'ont pas été confirmées. Aucun droit de ce type n’est promis."
+      },
+      {
+        "question": "Existe-t-il une pratique sur les patients ?",
+        "answer": "Aucune exercices sur des patients n'est promise. Le format et les prérequis doivent être confirmés directement."
+      }
+    ],
+    "relatedIds": [
+      "education",
+      "about",
+      "contact"
+    ]
+  },
+  {
+    "id": "faq",
+    "locale": "fr",
+    "path": "/faq",
+    "status": "review",
+    "title": "Des réponses claires avant votre visite | Dr Nikolay Stanev",
+    "description": "Réponses sur les rendez-vous du Dr Nikolay Stanev chez Dentiko, Varna : langues, enfants, première visite, modalités de la NHIF et formation professionnelle.",
+    "h1": "Des réponses claires avant votre visite",
+    "eyebrow": "Questions et réponses",
+    "intro": "Des réponses pratiques sur les rendez-vous, les langues, les visites d’enfants, la NHIF et la formation professionnelle. Les questions sur un diagnostic individuel appartiennent à une consultation.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Rendez-vous et contact",
+        "body": [
+          "Utilisez le numéro direct du médecin ou l’accueil Dentiko pour convenir d’une heure. Les demandes et clics sur les boutons du site ne constituent pas un rendez-vous confirmé."
+        ]
+      },
+      {
+        "title": "Une question sur une dent ou un diagnostic ?",
+        "body": [
+          "Le site présente les domaines de soins, mais ne peut pas évaluer une personne. Vous pouvez indiquer brièvement le motif du contact ; discutez des détails médicaux directement avec le médecin. N’ajoutez pas de documents médicaux ni d’historique de santé détaillé."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Où le Dr Stanev voit-il ses patients ?",
+        "answer": "À Dentiko dans le quartier Troshevo de Varna : 2 rue Han Kubrat. La page de contact contient l'adresse et un lien d'itinéraire externe.",
+        "linkId": "contact"
+      },
+      {
+        "question": "Quelles langues puis-je utiliser ?",
+        "answer": "Vous pouvez contacter le médecin en bulgare, russe, anglais ou français. Mentionnez votre langue préférée lors de l’organisation de la visite.",
+        "linkId": "first-visit"
+      },
+      {
+        "question": "Comment puis-je prendre rendez-vous ?",
+        "answer": "Appelez directement le médecin au +359 898 580 098. Vous pouvez également contacter l'accueil Dentiko. L'heure doit être convenue personnellement.",
+        "linkId": "appointment"
+      },
+      {
+        "question": "Le médecin voit-il des enfants ?",
+        "answer": "Les soins dentaires pour enfants font partie des domaines de service convenus. Veuillez demander au médecin quel format convient à votre enfant avant la visite.",
+        "linkId": "children"
+      },
+      {
+        "question": "Le docteur travaille-t-il avec la caisse bulgare НЗОК ?",
+        "answer": "La biographie publiée indique que le Dr Stanev travaille avec la Caisse nationale bulgare d'assurance maladie (НЗОК). Demandez quelles dispositions s'appliquent à votre situation ; le site Web ne promet pas une couverture de tous les services.",
+        "linkId": "first-visit"
+      },
+      {
+        "question": "Que dois-je préparer pour une première visite ?",
+        "answer": "Demandez quels documents ou préparations sont pertinents lors de la prise de rendez-vous. Le site n'invente pas de liste obligatoire.",
+        "linkId": "first-visit"
+      },
+      {
+        "question": "Quels âges des enfants sont acceptés ?",
+        "answer": "Aucune tranche d’âge confirmée n’a encore été publiée. Renseignez-vous auprès du médecin sur la visite de votre enfant.",
+        "linkId": "children"
+      },
+      {
+        "question": "Comment puis-je poser des questions sur une réunion d'hygiène bucco-dentaire ?",
+        "answer": "Un adulte peut interroger le médecin sur le format actuel, l'audience et les modalités. Il n’y a pas de calendrier d’événements inventé.",
+        "linkId": "oral-hygiene"
+      },
+      {
+        "question": "Comment un collègue peut-il en savoir plus sur le cours ?",
+        "answer": "Ouvrez la page du cours et contactez le médecin pour connaître les dates actuelles, le programme et les prérequis.",
+        "linkId": "broken-instrument-removal"
+      },
+      {
+        "question": "Puis-je préparer un message sur le site ?",
+        "answer": "Oui. Remplissez le formulaire et vérifiez le modèle de message. Vous pouvez le copier, ouvrir un brouillon d’e-mail ou appeler. Le site n’envoie rien automatiquement et ne confirme pas de rendez-vous.",
+        "linkId": "appointment"
+      }
+    ],
+    "relatedIds": [
+      "first-visit",
+      "children",
+      "appointment",
+      "education"
+    ]
+  },
+  {
+    "id": "contact",
+    "locale": "fr",
+    "path": "/contact",
+    "status": "review",
+    "title": "Prenons le temps d’un échange | Dr Nikolay Stanev",
+    "description": "Contactez le Dr Nikolay Stanev chez Dentiko à Varna. Téléphone direct, deux numéros de réception clairement identifiés, adresse de la clinique et lien d'itinéraire externe.",
+    "h1": "Prenons le temps d’un échange",
+    "eyebrow": "Contactez le Dr Stanev",
+    "intro": "Appelez directement le médecin pour organiser une visite à Dentiko, Varna. Les numéros de réception et l'adresse de la clinique sont indiqués séparément.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Téléphone direct médecin",
+        "body": [
+          "+359 898 580 098 est le téléphone direct publié pour le Dr Nikolay Stanev. Le site Web ne propose pas de promesse de disponibilité 24 heures sur 24 ou en cas d'urgence."
+        ]
+      },
+      {
+        "title": "Réception Dentiko",
+        "body": [
+          "Les deux numéros d'accueil sont le +359 52 70 30 90 et le +359 52 50 43 67. Ce sont des contacts d'accueil de la clinique et non des numéros personnels alternatifs pour le médecin."
+        ]
+      },
+      {
+        "title": "L'adresse de la clinique",
+        "body": [
+          "2, rue Han Kubrat, quartier Troshevo, Varna, Bulgarie. La carte est servie par ce site sans widget tiers. Le bouton d’itinéraire ouvre le trajet depuis votre position actuelle dans votre application de cartes."
+        ]
+      },
+      {
+        "title": "Modalités de rendez-vous",
+        "body": [
+          "Sur rendez-vous. Veuillez confirmer l'heure par téléphone. Les heures d'ouverture des médecins et des cliniques publiées sont stockées séparément pour examen par le propriétaire et ne sont pas présentées comme disponibilité confirmée."
+        ]
+      },
+      {
+        "title": "Avant de voyager",
+        "body": [
+          "Renseignez-vous sur les modalités d'entrée, d'étage, de stationnement et d'accès si celles-ci affectent votre visite. Ces détails n'ont pas encore été vérifiés."
+        ],
+        "placeholderKeys": [
+          "ENTRANCE_ACCESS",
+          "PARKING"
+        ]
+      },
+      {
+        "title": "Autres canaux de contact",
+        "body": [
+          "nikolay_stanev@abv.bg figure à côté du nom complet du médecin dans le programme clinique de prévention de 2023. Le brouillon utilise cette adresse publiée, dont l’utilisation actuelle pour les rendez-vous reste à confirmer. Les messageries et profils sociaux personnels n’ont pas été vérifiés."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "appointment",
+      "first-visit",
+      "faq"
+    ]
+  },
+  {
+    "id": "appointment",
+    "locale": "fr",
+    "path": "/appointment",
+    "status": "review",
+    "title": "Convenons d'un moment pour nous rencontrer | Dr Nikolay Stanev",
+    "description": "Préparez une demande au Dr Nikolay Stanev : indiquez vos coordonnées, vérifiez le modèle de message, puis ouvrez-le dans votre messagerie ou appelez.",
+    "h1": "Convenons d'un moment pour nous rencontrer",
+    "eyebrow": "Rendez-vous et demandes de renseignements",
+    "intro": "Indiquez votre nom et choisissez comment vous souhaitez être contacté. L’e-mail est facultatif : votre messagerie indique l’expéditeur lorsque vous envoyez le message préparé. L’heure du rendez-vous se convient séparément.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Appeler le médecin",
+        "body": [
+          "La voie de contact fiable à ce stade est le téléphone publié par le médecin : +359 898 580 098. Convenez personnellement de l'heure et des détails pratiques."
+        ]
+      },
+      {
+        "title": "ou contacter la réception",
+        "body": [
+          "L'accueil Dentiko est disponible au +359 52 70 30 90 et +359 52 50 43 67. Dites que vous souhaitez organiser une visite avec le Dr Stanev."
+        ]
+      },
+      {
+        "title": "Un bref motif de contact",
+        "body": [
+          "Votre nom, langue préférée, type de demande et les coordonnées fournies servent à préparer le message. Vous pouvez laisser l’e-mail vide ; si vous préférez un appel, indiquez un numéro valide. Vous pouvez ajouter un bref motif. N’incluez pas de documents médicaux, de données identifiant un enfant ni d’historique médical détaillé."
+        ]
+      },
+      {
+        "title": "Vérifiez, puis envoyez",
+        "body": [
+          "Le site prépare un modèle sur votre appareil. Vous pouvez le vérifier, le copier ou ouvrir un brouillon d’e-mail ; aucun envoi n’est automatique. Fermer la fenêtre de dialogue efface les champs. Si aucune messagerie n’est configurée, copiez le texte ou appelez."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une heure est-elle réservée lorsque je clique sur le bouton de rendez-vous ?",
+        "answer": "Non. Une heure est convenue séparément avec le médecin ou la réception."
+      },
+      {
+        "question": "Puis-je inclure un diagnostic ou télécharger une radiographie ?",
+        "answer": "Vous pouvez indiquer brièvement le motif de la visite. N’ajoutez pas de diagnostic, d’historique médical détaillé, de données identifiant un enfant ni de documents médicaux. Le téléversement de fichiers n’est pas disponible."
+      },
+      {
+        "question": "L'acceptation des analyses affecte-t-elle un rendez-vous ?",
+        "answer": "Non. Les choix de cookies facultatifs ne limitent pas l'accès aux coordonnées ou la possibilité d'appeler.",
+        "linkId": "cookies"
+      }
+    ],
+    "relatedIds": [
+      "contact",
+      "first-visit",
+      "privacy"
+    ]
+  },
+  {
+    "id": "privacy",
+    "locale": "fr",
+    "path": "/privacy",
+    "status": "draft",
+    "title": "Confidentialité et données personnelles | Dr Nikolay Stanev",
+    "description": "Projet de politique de confidentialité pour le site Web local du Dr Nikolay Stanev : demandes organisationnelles, consentement, préférences, analyses inactives et droits des personnes concernées.",
+    "h1": "Confidentialité et données personnelles",
+    "eyebrow": "Projet de politique · Version 1.0",
+    "intro": "Cet aperçu explique les flux de données implémentés. L'exploitant du site Web, le contact en matière de confidentialité et les conditions du traitement réel futur doivent encore être confirmés.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Qui est responsable",
+        "body": [
+          "L'exploitant du site Web et le responsable du traitement attendent confirmation. L’identité juridique, l’adresse et le contact de confidentialité approuvé de l’opérateur doivent être complétés avant le lancement public ou l’envoi réel d’une demande."
+        ],
+        "placeholderKeys": [
+          "LEGAL_ENTITY",
+          "LEGAL_ADDRESS",
+          "PRIVACY_CONTACT"
+        ]
+      },
+      {
+        "title": "Contacter par téléphone",
+        "body": [
+          "Cliquer sur un lien téléphonique ouvre la fonction d'appel de votre appareil. Le site Web ne reçoit pas la conversation et ne crée pas automatiquement de rendez-vous. Les modalités de traitement téléphonique doivent être décrites par l'opérateur avant publication."
+        ]
+      },
+      {
+        "title": "La préparation du message",
+        "body": [
+          "Le formulaire utilise le nom, les coordonnées choisies, la langue, le type de demande, le bref motif facultatif et la confirmation de lecture de la politique uniquement dans la mémoire de la page actuelle. Aucun de ces champs n’est transmis au serveur du site, aux outils d’analyse ou au stockage du navigateur. Fermer la fenêtre de dialogue efface ses champs.",
+          "Ouvrir un brouillon mailto transmet le modèle à votre messagerie, où vous vérifiez le destinataire et envoyez le message vous-même. La copie utilise le presse-papiers de l’appareil. Fermer la fenêtre de dialogue n’efface ni le texte copié ni un brouillon déjà créé dans une autre application. Tout e-mail envoyé est traité par votre fournisseur de messagerie et le destinataire.",
+          "Même un bref motif peut contenir des informations sensibles. N’ajoutez pas de diagnostic, d’historique médical détaillé, de données identifiant un enfant ni de documents médicaux. L’e-mail clinique publié nécessite encore une confirmation de son usage actuel pour les rendez-vous et n’est pas un contact approuvé pour la confidentialité."
+        ]
+      },
+      {
+        "title": "Finalités et bases juridiques",
+        "body": [
+          "Une future demande réelle serait utilisée pour répondre à une demande organisationnelle et organiser un contact. Le responsable du traitement doit approuver la base juridique applicable, les destinataires, le contrat de fournisseur, la procédure de conservation et de suppression avant d’activer l’envoi. La case à cocher de reconnaissance ne remplace pas cette évaluation. Le consentement à l'analyse est distinct de la base du traitement d'une demande."
+        ],
+        "placeholderKeys": [
+          "DATA_RETENTION_POLICY",
+          "INQUIRY_RECIPIENT",
+          "PROVIDER_CONFIG"
+        ]
+      },
+      {
+        "title": "Cookies et vos préférences",
+        "body": [
+          "Le cookie nécessaire stanev_consent conserve les catégories choisies, la version de la politique, l’heure et un identifiant aléatoire de consentement pendant au plus 180 jours. Sans choix enregistré valide, l’apparence suit le thème système de l’appareil. Une simple visite n’enregistre pas de préférence de thème. Avant la sélection, le menu explique que le choix Clair, Sombre ou Système sera mémorisé. Cette action autorise uniquement la catégorie Préférences, sans donner d’autorisation pour l’analyse. Après l’enregistrement de la décision et sa confirmation par le serveur, stanev_theme dans localStorage conserve le thème et expiresAt pendant au plus 180 jours. Le retrait de l’autorisation supprime cet enregistrement et rétablit le mode Système.",
+          "Avant le choix de la langue, le menu explique qu’elle sera mémorisée pendant au plus 180 jours. Ce choix autorise uniquement les préférences, sans donner d’autorisation pour l’analyse. Après confirmation de la décision de consentement, le cookie propriétaire stanev_locale contient uniquement bg, ru, en ou fr. La langue explicitement demandée dans l’URL reste prioritaire ; une adresse sans préfixe de langue utilise le choix enregistré valide, ou le bulgare à défaut. Une simple visite ne crée pas ce cookie. Le retrait, l’expiration ou l’invalidité de l’autorisation des préférences le supprime. Un changement de langue conserve le choix de thème existant."
+        ]
+      },
+      {
+        "title": "Analytics n'est pas connecté",
+        "body": [
+          "Le véritable Google Analytics est inactif dans cette version. Le mode désactivé n'a pas de catégorie d'analyse ni de bannière automatique. Le mode simulé exerce l'interface de consentement et les événements de test locaux sans contacter Google. Si GA4 est envisagé ultérieurement, son objectif serait de limiter les statistiques de visites et de boutons de contact sur une liste autorisée de pages générales, uniquement après un consentement séparé."
+        ]
+      },
+      {
+        "title": "Examen des besoins futurs en matière de traitement Google",
+        "body": [
+          "Avant toute activation réelle de GA4, l'opérateur doit approuver les conditions de traitement de Google, les destinataires, les éventuels transferts internationaux et les garanties applicables. Les identifiants en ligne ne sont pas décrits comme des données anonymes. Le consentement peut être retiré dans les paramètres des cookies ; le retrait arrête les événements futurs mais n’efface pas automatiquement les données précédemment envoyées. Aucun transfert actuel vers Google n'est revendiqué."
+        ],
+        "placeholderKeys": [
+          "GOOGLE_PROCESSING_AND_TRANSFER_REVIEW"
+        ]
+      },
+      {
+        "title": "Décisions de consentement et dossiers techniques",
+        "body": [
+          "POST /api/consent est une interface fictive à ce stade. Le contrat de décision minimum contient un identifiant de consentement aléatoire, l'heure du serveur, les versions de politique et d'interface, la langue, les catégories et une action. Il exclut les noms, les contacts, les données de formulaire, les URL complètes, l'adresse IP et l'agent utilisateur de l'enregistrement de l'application. Il n’existe pas de point de terminaison public de lecture des journaux. La durée de conservation réelle et le stockage fiable restent à approuver."
+        ],
+        "placeholderKeys": [
+          "CONSENT_LOG_RETENTION_DAYS"
+        ]
+      },
+      {
+        "title": "Vos droits et questions",
+        "body": [
+          "Selon la base juridique applicable, vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la portabilité de vos données, vous opposer au traitement et retirer votre consentement lorsqu’il est utilisé. Adressez votre demande au contact de confidentialité approuvé une fois fourni. Vous pouvez déposer une plainte auprès de la Комисия за защита на личните данни (КЗЛД), l’autorité bulgare de protection des données ; son site officiel est cpdp.bg. La politique finale doit expliquer le traitement de ces demandes."
+        ]
+      },
+      {
+        "title": "Hébergement et publication",
+        "body": [
+          "Aucun fournisseur d'hébergement n'a été sélectionné pour le déploiement. Les futurs journaux d’accès, le traitement de sécurité, les destinataires et la conservation nécessitent un examen distinct. Ce projet local n’est pas présenté comme une politique juridique finale approuvée."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "cookies",
+      "legal",
+      "appointment"
+    ]
+  },
+  {
+    "id": "cookies",
+    "locale": "fr",
+    "path": "/cookies",
+    "status": "draft",
+    "title": "Cookies et stockage local | Dr Nikolay Stanev",
+    "description": "Cookies, choix de consentement et stockage de thèmes sur le site Web du Dr Nikolay Stanev. Le vrai Google Analytics est inactif ; les préférences facultatives nécessitent une autorisation distincte.",
+    "h1": "Cookies et stockage local",
+    "eyebrow": "Projet de politique · Version 1.0",
+    "intro": "La décision de consentement est stockée séparément des préférences facultatives de thème et de langue. Google Analytics est inactif. Les réglages des cookies restent accessibles à tout moment.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Opérateur et contact",
+        "body": [
+          "L’identité juridique et le contact en matière de confidentialité de l’opérateur attendent une confirmation. Ce sont des champs bloquants pour toute future activation d’analyse réelle."
+        ],
+        "placeholderKeys": [
+          "LEGAL_ENTITY",
+          "PRIVACY_CONTACT"
+        ]
+      },
+      {
+        "title": "À quoi servent les cookies et localStorage",
+        "body": [
+          "Un cookie est une petite valeur stockée par le navigateur et envoyée à ce site lors de demandes correspondantes. localStorage conserve une valeur dans le navigateur pour ce site. Ce site Web utilise son propre cookie de consentement et, uniquement avec autorisation, des préférences de thème et de langue. Le registre en direct ci-dessous répertorie les technologies activées dans la configuration actuelle."
+        ]
+      },
+      {
+        "title": "Nécessaire · stanev_consent",
+        "body": [
+          "Ce cookie propriétaire réservé à l'hôte stocke l'ID de consentement aléatoire, les choix de catégorie, la révision de la politique et les dates de décision. Il est rédigé après refus ainsi qu'autorisation, pour une durée pouvant aller jusqu'à 180 jours, avec Path=/ et SameSite=Lax ; Secure est utilisé via HTTPS. La durée de vie de 180 jours est un choix de projet et non une règle juridique universelle."
+        ]
+      },
+      {
+        "title": "Préférences · stanev_theme",
+        "body": [
+          "Sans choix enregistré valide, le site suit le thème clair ou sombre du système de l’appareil. Avant de sélectionner Clair, Sombre ou Système, le menu explique que votre choix sera mémorisé. La sélection autorise la catégorie Préférences, sans bouton « Mémoriser » ni fenêtre supplémentaire. L’autorisation d’analyse reste indépendante et n’est pas donnée par un choix de thème. Après l’enregistrement de la décision et sa confirmation par le serveur, stanev_theme dans localStorage mémorise le mode avec expiresAt pendant au plus 180 jours. L’expiration est vérifiée par le code. Si l’autorisation ne peut pas être confirmée ou si le stockage échoue, le choix n’est pas conservé durablement. Le retrait de l’autorisation des préférences supprime l’enregistrement et rétablit le mode Système."
+        ]
+      },
+      {
+        "title": "Préférences · stanev_locale",
+        "body": [
+          "Les commandes de langue expliquent avant la sélection que le choix sera mémorisé. Choisir une langue autorise la catégorie Préférences ; l’autorisation d’analyse reste distincte. Après confirmation de cette autorisation uniquement, le cookie stanev_locale, limité à l’hôte actuel, conserve bg, ru, en ou fr pendant au plus 180 jours, avec Path=/, SameSite=Lax et Secure en HTTPS. Il permet d’ouvrir une adresse sans préfixe de langue dans la langue enregistrée. Une langue explicitement demandée dans l’URL reste prioritaire. Une simple visite ne crée pas ce cookie et un changement de langue ne réinitialise pas le thème enregistré. Le retrait, l’expiration ou l’invalidité de l’autorisation supprime le cookie ; si la mémorisation échoue, l’URL de langue fonctionne toujours sans préférence persistante."
+        ]
+      },
+      {
+        "title": "Analytics · inactif dans cette version",
+        "body": [
+          "Google Analytics n’est pas connecté. Le mode désactivé masque la catégorie d’analyse et n’affiche pas de bannière automatique. Le mode simulé teste le choix distinct de l’analyse sans contacter Google ni créer de véritables cookies GA. Aucun pixel publicitaire, widget cartographique tiers chargé automatiquement ou requête de police externe n’est utilisé. La carte de la clinique est servie localement ; l’application d’itinéraire externe s’ouvre uniquement à votre demande."
+        ]
+      },
+      {
+        "title": "Future GA4 nécessite une décision distincte",
+        "body": [
+          "S'il est approuvé et activé ultérieurement, GA4 utilisera les cookies propriétaires _ga et _ga_<container-id> pour la distinction visiteur/session, avec Google comme destinataire. La durée de vie maximale prévue des cookies est de 180 jours sans renouvellement automatique. Il s'agit d'une description de la configuration future proposée, et non d'une affirmation selon laquelle ces cookies sont actifs maintenant."
+        ]
+      },
+      {
+        "title": "Modifier, refuser ou retirer",
+        "body": [
+          "Ouvrez les « Paramètres des cookies » dans le pied de page pour consulter, refuser ou retirer les catégories facultatives. Vous pouvez aussi autoriser la mémorisation d’une préférence en choisissant un thème ou une langue après l’explication de la commande correspondante. Le stockage nécessaire de la décision est distinct des catégories indépendantes Préférences et Analyse. Une simple visite, le défilement, la fermeture d’une fenêtre ou le silence ne donnent pas d’autorisation. Le refus n’empêche pas de lire le site, d’appeler ou d’organiser une visite."
+        ]
+      },
+      {
+        "title": "Validité et rétractation",
+        "body": [
+          "Un enregistrement de consentement endommagé ou expiré, ou une révision importante de la politique, désactive les catégories facultatives. Le retrait de l'autorisation d'analyse ferme immédiatement l’envoi d’événements et supprime les cookies GA s'ils sont présents. Si un futur SDK était chargé, la page se rechargerait pour arrêter son exécution. Les données déjà envoyées ne seront pas automatiquement supprimées."
+        ]
+      },
+      {
+        "title": "Preuve de choix",
+        "body": [
+          "L’enregistrement des décisions fonctionne uniquement en mode démonstration. Un futur journal doit conserver les versions de la politique et de l’interface avec une décision pseudonyme minimale. Sa durée de conservation et son stockage doivent être approuvés avant toute analyse réelle. Une défaillance du stockage, du gestionnaire de consentement ou de l’enregistrement d’une nouvelle autorisation maintient l’analyse désactivée. Le retrait est appliqué immédiatement, même si le journal est indisponible."
+        ],
+        "placeholderKeys": [
+          "CONSENT_LOG_RETENTION_DAYS",
+          "GOOGLE_PROCESSING_AND_TRANSFER_REVIEW"
+        ]
+      },
+      {
+        "title": "Version de la politique",
+        "body": [
+          "version 1.0, 12 novembre 2026. Le texte final approuvé par l'opérateur doit correspondre à la configuration réellement activée avant publication."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "privacy",
+      "legal",
+      "contact"
+    ]
+  },
+  {
+    "id": "legal",
+    "locale": "fr",
+    "path": "/legal",
+    "status": "draft",
+    "title": "Opérateur du site Web et détails de la publication | Dr Nikolay Stanev",
+    "description": "Projet de détails sur l'opérateur du site Web du site personnel du Dr Nikolay Stanev. L’identité juridique, le contact en matière de confidentialité et les approbations de publication finale restent à confirmer.",
+    "h1": "Opérateur du site Web et détails de la publication",
+    "eyebrow": "Projet d'informations juridiques",
+    "intro": "Ceci est le projet de site Web personnel du Dr Nikolay Stanev. L'identité juridique de l'exploitant du site Internet est en attente de confirmation et n'est pas déduite du nom de la clinique.",
+    "updatedAt": "2026-11-12",
+    "medicalReviewStatus": "not-required",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sections": [
+      {
+        "title": "Opérateur du site Web",
+        "body": [
+          "Le nom légal complet de l’opérateur, son identifiant d’enregistrement et son adresse enregistrée doivent être confirmés. Le nom professionnel du Dr Stanev et l’adresse du cabinet Dentiko ne remplacent pas ces mentions légales."
+        ],
+        "placeholderKeys": [
+          "LEGAL_ENTITY",
+          "LEGAL_ID",
+          "LEGAL_ADDRESS"
+        ]
+      },
+      {
+        "title": "Contact professionnel",
+        "body": [
+          "Le numéro de téléphone du docteur publié est le +359 898 580 098. Le Dr Stanev voit des patients à Dentiko, 2 rue Han Kubrat, Troshevo, Varna, Bulgarie. Cela ne veut pas dire qu'il est propriétaire de la clinique."
+        ]
+      },
+      {
+        "title": "Contact de confidentialité",
+        "body": [
+          "Aucun contact approuvé pour les questions de protection des données n’a encore été fourni. L’e-mail clinique publié n’est pas présenté comme un contact approuvé pour la confidentialité."
+        ],
+        "placeholderKeys": [
+          "PRIVACY_CONTACT"
+        ]
+      },
+      {
+        "title": "Portée des informations",
+        "body": [
+          "Les pages présentent les domaines de soins convenues et les moyens pratiques de contacter le médecin. Ils ne fournissent pas de diagnostic individuel, de rendez-vous confirmé, de garantie de résultat du traitement ou de promesse de service d'urgence."
+        ]
+      },
+      {
+        "title": "Droits sur le contenu et l’image",
+        "body": [
+          "Le contenu médical et les quatre versions linguistiques nécessitent un examen humain et l'approbation du propriétaire. Les vraies photographies ne seront publiées qu’après que l’auteur, les droits d’utilisation et tout consentement requis soient documentés. Aucune image ou avis de patients tiers n’est fabriqué ou republié ici."
+        ],
+        "placeholderKeys": [
+          "CONTENT_APPROVAL",
+          "TRANSLATION_REVIEW",
+          "PHOTO_RIGHTS"
+        ]
+      },
+      {
+        "title": "Statut de développement local",
+        "body": [
+          "Le site Web est un aperçu local. Le déploiement, l'enregistrement de domaine, l'intégration de comptes Google et l'envoi de véritables demandes n'ont pas été effectués. La publication nécessite au préalable un contenu documenté et des vérifications juridiques."
+        ],
+        "placeholderKeys": [
+          "SITE_DOMAIN"
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedIds": [
+      "privacy",
+      "cookies",
+      "contact"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "date": "2026-11-12",
+  "timezone": "Europe/Sofia",
+  "fullMain": {
+    "buildId": "H-ugLoR5uZ_8WG6DX0vWf",
+    "passed": 487,
+    "skipped": 194,
+    "failed": 0,
+    "flaky": 0,
+    "durationSeconds": 122.8,
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ]
+  },
+  "finalFocused": {
+    "buildId": "EfUeGlrBAtTn1SYH6sGYp",
+    "passed": 57,
+    "skipped": 0,
+    "failed": 0,
+    "flaky": 0,
+    "durationSeconds": 40.1,
+    "groups": {
+      "composer": 33,
+      "localMapAndFavicons": 15,
+      "composerAccessibility": 6,
+      "ordinaryComposerAndDisabledApi": 3
+    },
+    "modalAxeScans": 12,
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ]
+  },
+  "scope": "All records are build-specific history. The complete current main run is rememberedLanguageFullMain on bmTdnSJXW3BLTSQ-iRCB0:583 passed,194 intentional visual duplicates skipped,0 failures/flaky. Earlier full/focused/optimized records are retained chronologically.",
+  "verified": [
+    "Ordinary appointment buttons open the localized modal; direct and new-tab URLs remain available.",
+    "The composer validates Unicode contacts and an optional brief reason locally, renders an editable escaped draft, and creates an encoded user-reviewed mailto link without sending it. No real mailto/tel/directions navigation was performed.",
+    "Email is explicitly optional in every locale: a blank selected email can prepare a draft without an Email line; a malformed nonempty email is rejected. The schema loads only during Prepare, and the draft remains unsent.",
+    "Clipboard behavior is tested with synthetic values/stubs; closing the modal clears its state and returns focus.",
+    "Focus containment, field validation order, keyboard navigation, centered responsive dialogs, and no-JS fallback work across all three engines. The no-JS test allows native method=dialog rejection but verifies no GET/POST and no URL change.",
+    "The standalone technical mock profile retains the previous demonstration form; ordinary UI does not call the inquiry API. Legacy disabled API still returns503.",
+    "Local OSM-derived SVG maps have localized accessible descriptions and visible attribution. No third-party HTTP request or site geolocation call occurs; external directions have destination and no origin.",
+    "PNG icon64×64, Apple icon180×180 and actualICO resources return200 and are linked by the page.",
+    "The clinical2023 email is shown only as a needs-confirmation candidate with recipient caution. No privacy-contact or public-approval status was invented.",
+    "Every supported language is remembered only after the explained choice and acknowledged preferences permission. Root and other unprefixed addresses use private no-store307 responses with Vary:Cookie. Explicit locale URLs remain authoritative; existing themes survive language changes. Mobile/footer, invalid or unconsented cookies, withdrawal and failed acknowledgement are covered in all3engines."
+  ],
+  "resolvedIssues": [
+    {
+      "finding": "Unchecked privacy literal aborted contact refinement and prevented focusing an earlier invalid contact.",
+      "fix": "Continuable boolean/refine checks; validation regressions and browser checks pass."
+    },
+    {
+      "finding": "Native dialog Tab cycling could temporarily reach browser chrome; stricter deterministic in-dialog cycling was requested.",
+      "fix": "Explicit Tab and Shift+Tab cycling through visible enabled controls, preserving browser modifier shortcuts."
+    },
+    {
+      "finding": "Playwright text selection skips noscript content; Firefox rejects synthetic method=dialog submission outside a dialog.",
+      "fix": "Always-SSR fallback, disabled pre-hydration fields, and a harness that observes no HTTP/URL change while permitting native rejection."
+    }
+  ],
+  "artifacts": {
+    "fullPageScreenshots": "docs/qa/screenshots",
+    "homeDesktop": "docs/qa/preview-desktop.png",
+    "composerDesktop": "docs/qa/preview-composer-desktop.png",
+    "contactDesktop": "docs/qa/preview-contact-desktop.png"
+  },
+  "limitations": [
+    "194 main-suite skips intentionally avoid duplicate visual captures in Firefox/WebKit; functional scenarios run in all engines.",
+    "Counts describe executed cases on the stated builds; three ordinary-mode checks are repeated in the focused suite and must not be counted as unique extra coverage.",
+    "Mock consent/legacy forms and Lighthouse are separate reports.",
+    "No actual external message delivery, manual VoiceOver/NVDA audit or field Core Web Vitals are implied.",
+    "All80 full-page template screenshots and the language-menu proof were refreshed on bmTdnSJXW3BLTSQ-iRCB0. The standalone optional-email/contact/map viewport proofs are from their prior matching implementations; no visible contents of those proof states changed."
+  ],
+  "optimizedFullMain": {
+    "buildId": "fsRGmngSkRzB1k0yV1KP_",
+    "passed": 544,
+    "skipped": 194,
+    "failed": 0,
+    "flaky": 0,
+    "durationSeconds": 256.6,
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ],
+    "groups": {
+      "appointment-composer.spec.ts": {
+        "expected": 36
+      },
+      "composer-accessibility.spec.ts": {
+        "expected": 6
+      },
+      "flags.spec.ts": {
+        "expected": 57
+      },
+      "map-favicon.spec.ts": {
+        "expected": 15
+      },
+      "site.spec.ts": {
+        "expected": 333
+      },
+      "visual.spec.ts": {
+        "expected": 97,
+        "skipped": 194
+      }
+    },
+    "axeScans": 48,
+    "axeViolations": 0,
+    "fullPageScreenshots": 80,
+    "scope": "Full suite after lazy validation and optional-email changes. This run predates the subsequently requested remembered-language feature."
+  },
+  "latestScreenshotBuildId": "bmTdnSJXW3BLTSQ-iRCB0",
+  "proofCapture": {
+    "buildId": "fsRGmngSkRzB1k0yV1KP_",
+    "files": [
+      "docs/qa/preview-composer-desktop.png"
+    ],
+    "viewports": [
+      "1440x1000",
+      "390x844"
+    ],
+    "state": "Email contact method selected, empty optional email, hint visible; no POST and no real external handoff. Browsers closed afterward.",
+    "visuallyInspected": true
+  },
+  "rememberedLanguageFullMain": {
+    "buildId": "bmTdnSJXW3BLTSQ-iRCB0",
+    "passed": 583,
+    "skipped": 194,
+    "failed": 0,
+    "flaky": 0,
+    "durationSeconds": 165.4,
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ],
+    "groups": {
+      "appointment-composer.spec.ts": {
+        "expected": 36
+      },
+      "composer-accessibility.spec.ts": {
+        "expected": 6
+      },
+      "flags.spec.ts": {
+        "expected": 57
+      },
+      "language-persistence.spec.ts": {
+        "expected": 39
+      },
+      "map-favicon.spec.ts": {
+        "expected": 15
+      },
+      "site.spec.ts": {
+        "expected": 333
+      },
+      "visual.spec.ts": {
+        "expected": 97,
+        "skipped": 194
+      }
+    },
+    "axeScans": 48,
+    "axeViolations": 0,
+    "fullPageScreenshots": 80,
+    "scope": "Complete main browser suite after remembered-language, policy-copy and redirect changes; includes the prior optional-email and lazy-validation behavior."
+  },
+  "latestVerificationDate": "2026-11-13",
+  "languageProof": {
+    "buildId": "bmTdnSJXW3BLTSQ-iRCB0",
+    "viewport": "1440x1000",
+    "state": "Informed language-menu notice and4local SVG flags; merely opening the menu wrote0cookies.",
+    "visuallyInspected": true,
+    "browsersClosed": true
+  },
+  "harnessCorrection": {
+    "issue": "The new test assumed an absolute Location header; Next production legitimately returns relative redirects.",
+    "resolution": "Resolve Location against response.url() in the harness. The interrupted exploratory run was discarded; the full corrected run passed without any application change."
+  }
+}

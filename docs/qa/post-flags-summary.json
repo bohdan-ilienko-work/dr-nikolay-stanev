@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "date": "2026-11-12",
+  "buildId": "lICdGyjan-F7L6O9XPkuS",
+  "scope": "Targeted verification after SVG language flags and informed automatic theme preference permission were added. This supplements the earlier full browser baseline.",
+  "counts": {
+    "passed": 160,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0
+  },
+  "coreAndFlagCases": {
+    "passed": 63,
+    "durationSeconds": 56.9,
+    "engines": [
+      "Chromium",
+      "Firefox",
+      "WebKit"
+    ]
+  },
+  "visualAndReflowCases": {
+    "passed": 97,
+    "durationSeconds": 29.5,
+    "engine": "Chromium",
+    "fullPageScreenshots": 80
+  },
+  "coverage": [
+    "All four current-language flags and all four native labels use inline SVG, not emoji.",
+    "Desktop, mobile and footer language links preserve the equivalent page and native labels have translate=no.",
+    "Mobile language menus operate at 320 and 390px; Escape restores focus.",
+    "Header controls meet the 44px project target and have no horizontal overflow at 320,375,390,768,1024,1440px in all four languages and three engines.",
+    "Axe checks pass with language menus open in light and dark themes in all three engines.",
+    "Fresh System mode follows OS changes without creating a consent cookie or localStorage.",
+    "Explicit theme selection displays the informed storage notice first, grants only preferences after journal acknowledgement, and saves a theme with a maximum 180-day TTL.",
+    "Selecting System while it is already the default still saves that deliberate choice.",
+    "Light, Dark and System choices persist across navigation/reload; analytics is not enabled by a preferences-only choice and no Google requests occur.",
+    "All 80 full-page screenshots, three contact sheets and viewport proof images were refreshed against this build."
+  ],
+  "artifacts": {
+    "screenshots": "docs/qa/screenshots",
+    "desktopPreview": "docs/qa/preview-desktop.png",
+    "themeMenuPreview": "docs/qa/preview-theme-menu.png"
+  },
+  "limitations": [
+    "The earlier 430-case passing full baseline is historical; this report records the changed behaviour on the current build.",
+    "Manual NVDA/VoiceOver and native browser-chrome zoom are not implied.",
+    "Mock analytics/forms and Lighthouse are reported separately."
+  ],
+  "additionalThemeMenuAxe": {
+    "engine": "Chromium",
+    "violations": 0,
+    "scope": "Open informed theme-choice menu, light theme, production build."
+  }
+}

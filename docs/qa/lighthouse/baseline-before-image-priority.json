@@ -1,0 +1,166 @@
+{
+  "configuration": {
+    "baseURL": "http://localhost:3001",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1
+    },
+    "throttling": "Lighthouse simulated mobile default",
+    "runsPerPage": 3,
+    "previewNoindexExpected": true
+  },
+  "pages": [
+    {
+      "name": "home",
+      "route": "/en",
+      "runs": [
+        {
+          "scores": {
+            "performance": 87,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 4002.9744750000004,
+          "cls": 0,
+          "tbt": 63
+        },
+        {
+          "scores": {
+            "performance": 88,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 3846.8286750000007,
+          "cls": 0,
+          "tbt": 31.5
+        },
+        {
+          "scores": {
+            "performance": 88,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 3923.845149999999,
+          "cls": 0,
+          "tbt": 29.5
+        }
+      ],
+      "median": {
+        "scores": {
+          "performance": 88,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcp": 3923.845149999999,
+        "cls": 0,
+        "tbt": 31.5
+      }
+    },
+    {
+      "name": "service",
+      "route": "/en/services/endodontics",
+      "runs": [
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1209.0518,
+          "cls": 0,
+          "tbt": 63
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1207.4251,
+          "cls": 0,
+          "tbt": 57
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1209.2147,
+          "cls": 0,
+          "tbt": 89
+        }
+      ],
+      "median": {
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcp": 1209.0518,
+        "cls": 0,
+        "tbt": 63
+      }
+    },
+    {
+      "name": "contact",
+      "route": "/en/contact",
+      "runs": [
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1059.9069,
+          "cls": 0,
+          "tbt": 24
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1061.8205,
+          "cls": 0,
+          "tbt": 26
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1064.3382,
+          "cls": 0,
+          "tbt": 32
+        }
+      ],
+      "median": {
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcp": 1061.8205,
+        "cls": 0,
+        "tbt": 26
+      }
+    }
+  ]
+}

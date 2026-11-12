@@ -1,0 +1,174 @@
+{
+  "configuration": {
+    "baseURL": "http://localhost:3001",
+    "formFactor": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1
+    },
+    "throttling": "Lighthouse simulated mobile default",
+    "runsPerPage": 3,
+    "previewNoindexExpected": true,
+    "buildId": "bmTdnSJXW3BLTSQ-iRCB0",
+    "date": "2026-11-13"
+  },
+  "pages": [
+    {
+      "name": "home",
+      "route": "/en",
+      "runs": [
+        {
+          "scores": {
+            "performance": 89,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 3682.9848,
+          "cls": 0,
+          "tbt": 39
+        },
+        {
+          "scores": {
+            "performance": 89,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 3684.3332,
+          "cls": 0,
+          "tbt": 44
+        },
+        {
+          "scores": {
+            "performance": 89,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 3682.2109,
+          "cls": 0,
+          "tbt": 26.5
+        }
+      ],
+      "median": {
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcp": 3682.9848,
+        "cls": 0,
+        "tbt": 39
+      }
+    },
+    {
+      "name": "service",
+      "route": "/en/services/endodontics",
+      "runs": [
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1208.5995,
+          "cls": 0,
+          "tbt": 46.99999999999977
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1218.3821,
+          "cls": 0,
+          "tbt": 84
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1206.513,
+          "cls": 0,
+          "tbt": 69
+        }
+      ],
+      "median": {
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcp": 1208.5995,
+        "cls": 0,
+        "tbt": 69
+      }
+    },
+    {
+      "name": "contact",
+      "route": "/en/contact",
+      "runs": [
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1065.9032,
+          "cls": 0,
+          "tbt": 24.5
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1059.1306,
+          "cls": 0,
+          "tbt": 26.5
+        },
+        {
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 69
+          },
+          "lcp": 1056.8762,
+          "cls": 0,
+          "tbt": 25.5
+        }
+      ],
+      "median": {
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 69
+        },
+        "lcp": 1059.1306,
+        "cls": 0,
+        "tbt": 25.5
+      }
+    }
+  ],
+  "notes": [
+    "SEO 69 is expected in preview: the only failed weighted SEO audit is is-crawlable because noindex is intentional. It was not removed for scoring.",
+    "The home median Performance 89 is below the specification’s orientation of 90. Its image is eager/high, locally optimized (~7 KB mobile); CLS is zero. Lighthouse image-LCP simulation also includes early framework script dependencies.",
+    "Zod/telephone validation was removed from initial navigation (~63 KB compressed) and loads on interaction. A single earlier preflight scored 97; final three-run medians supersede it.",
+    "Field LCP/INP/CLS at the 75th percentile cannot be claimed before real launch/traffic."
+  ]
+}

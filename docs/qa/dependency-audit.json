@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-12",
+  "manager": "pnpm 11.9.0",
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0
+    },
+    "dependencies": 89,
+    "devDependencies": 522,
+    "optionalDependencies": 172,
+    "totalDependencies": 672
+  }
+}

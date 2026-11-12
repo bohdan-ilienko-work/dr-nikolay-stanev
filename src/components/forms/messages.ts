@@ -1,0 +1,153 @@
+import type { InquiryLocale } from "@/lib/inquiries/schema";
+
+export const inquiryMessages = {
+  bg: {
+    title: "Заявка за обратна връзка",
+    mock: "Демонстрационен режим: данните не се изпращат.",
+    disabled: "За записване на час се свържете с доктора по телефона.",
+    intro:
+      "Посочете контакт за организационен разговор. Не въвеждайте медицинска информация. Заявката не потвърждава час.",
+    name: "Име",
+    method: "Предпочитан начин за връзка",
+    phone: "Телефон",
+    email: "Имейл",
+    language: "Език за общуване",
+    intent: "Цел на запитването",
+    patient: "Посещение при доктора",
+    course: "Обучение за стоматолози",
+    event: "Детско събитие по орална хигиена",
+    phoneHint: "Международен формат с код на държавата, например +359.",
+    privacy: "Запознах се с политиката за поверителност.",
+    privacyLink: "Прочетете политиката",
+    submit: "Проверка на демонстрационната заявка",
+    submitting: "Проверка…",
+    required: "Всички полета са задължителни.",
+    invalidName: "Въведете име от 1 до 100 знака.",
+    invalidPhone:
+      "Въведете валиден международен телефон с + и код на държавата.",
+    invalidEmail: "Въведете валиден имейл до 254 знака.",
+    invalidPrivacy: "Потвърдете, че сте се запознали с политиката.",
+    invalid: "Проверете това поле.",
+    validation: "Проверете отбелязаните полета.",
+    rateLimited:
+      "Твърде много опити. Изчакайте една минута или се обадете по телефона.",
+    deliveryError:
+      "Заявката не е изпратена. Свържете се с доктора по телефона.",
+    success:
+      "Демонстрационната проверка приключи. Нищо не е изпратено и няма запазен час. За записване се обадете на доктора.",
+    accepted: "Заявката е предадена. Часът ще бъде уговорен отделно.",
+    website: "Оставете това поле празно",
+  },
+  ru: {
+    title: "Запрос обратной связи",
+    mock: "Демонстрационный режим: данные не отправляются.",
+    disabled: "Для записи свяжитесь с доктором по телефону.",
+    intro:
+      "Укажите контакт для организационного разговора. Не вводите медицинские сведения. Запрос не подтверждает запись на приём.",
+    name: "Имя",
+    method: "Предпочтительный способ связи",
+    phone: "Телефон",
+    email: "Email",
+    language: "Язык общения",
+    intent: "Цель обращения",
+    patient: "Приём у доктора",
+    course: "Обучение стоматологов",
+    event: "Детское мероприятие по гигиене",
+    phoneHint: "Международный формат с кодом страны, например +359.",
+    privacy: "Я ознакомился с политикой конфиденциальности.",
+    privacyLink: "Прочитать политику",
+    submit: "Проверить демонстрационный запрос",
+    submitting: "Проверка…",
+    required: "Все поля обязательны.",
+    invalidName: "Введите имя длиной от 1 до 100 символов.",
+    invalidPhone:
+      "Введите действительный международный номер с + и кодом страны.",
+    invalidEmail: "Введите действительный email длиной до 254 символов.",
+    invalidPrivacy: "Подтвердите ознакомление с политикой.",
+    invalid: "Проверьте это поле.",
+    validation: "Проверьте отмеченные поля.",
+    rateLimited:
+      "Слишком много попыток. Подождите минуту или свяжитесь по телефону.",
+    deliveryError: "Запрос не отправлен. Свяжитесь с доктором по телефону.",
+    success:
+      "Демонстрационная проверка завершена. Ничего не отправлено, запись не создана. Для записи позвоните доктору.",
+    accepted: "Запрос передан. Время приёма будет согласовано отдельно.",
+    website: "Оставьте это поле пустым",
+  },
+  en: {
+    title: "Request a callback",
+    mock: "Demonstration mode: your details are not sent.",
+    disabled: "To arrange an appointment, please call the doctor.",
+    intro:
+      "Provide a contact for an organisational conversation. Do not enter medical information. A request does not confirm an appointment.",
+    name: "Name",
+    method: "Preferred contact method",
+    phone: "Telephone",
+    email: "Email",
+    language: "Language of communication",
+    intent: "Purpose of enquiry",
+    patient: "An appointment with the doctor",
+    course: "Training for dentists",
+    event: "An oral hygiene event for children",
+    phoneHint:
+      "Use international format with a country code, for example +359.",
+    privacy: "I have read the privacy policy.",
+    privacyLink: "Read the policy",
+    submit: "Check demonstration request",
+    submitting: "Checking…",
+    required: "All fields are required.",
+    invalidName: "Enter a name between 1 and 100 characters.",
+    invalidPhone:
+      "Enter a valid international telephone number with + and a country code.",
+    invalidEmail: "Enter a valid email address of up to 254 characters.",
+    invalidPrivacy: "Confirm that you have read the policy.",
+    invalid: "Please check this field.",
+    validation: "Please check the highlighted fields.",
+    rateLimited: "Too many attempts. Wait a minute or call the doctor.",
+    deliveryError: "Your request was not sent. Please call the doctor.",
+    success:
+      "The demonstration check is complete. Nothing was sent and no appointment was booked. Please call the doctor to arrange a visit.",
+    accepted:
+      "Your request has been passed on. The appointment time will be agreed separately.",
+    website: "Leave this field empty",
+  },
+  fr: {
+    title: "Demander à être recontacté",
+    mock: "Mode démonstration : vos coordonnées ne sont pas envoyées.",
+    disabled: "Pour prendre rendez-vous, veuillez téléphoner au docteur.",
+    intro:
+      "Indiquez un contact pour un échange pratique. Ne saisissez aucune information médicale. Une demande ne confirme pas un rendez-vous.",
+    name: "Nom",
+    method: "Moyen de contact souhaité",
+    phone: "Téléphone",
+    email: "E-mail",
+    language: "Langue de communication",
+    intent: "Objet de la demande",
+    patient: "Un rendez-vous avec le docteur",
+    course: "Formation pour les dentistes",
+    event: "Un atelier d’hygiène bucco-dentaire pour enfants",
+    phoneHint: "Format international avec indicatif du pays, par exemple +359.",
+    privacy: "J’ai lu la politique de confidentialité.",
+    privacyLink: "Lire la politique",
+    submit: "Vérifier la demande de démonstration",
+    submitting: "Vérification…",
+    required: "Tous les champs sont obligatoires.",
+    invalidName: "Saisissez un nom de 1 à 100 caractères.",
+    invalidPhone:
+      "Saisissez un numéro international valide avec + et l’indicatif du pays.",
+    invalidEmail:
+      "Saisissez une adresse e-mail valide de 254 caractères maximum.",
+    invalidPrivacy: "Confirmez avoir lu la politique.",
+    invalid: "Veuillez vérifier ce champ.",
+    validation: "Veuillez vérifier les champs indiqués.",
+    rateLimited:
+      "Trop de tentatives. Patientez une minute ou téléphonez au docteur.",
+    deliveryError:
+      "Votre demande n’a pas été envoyée. Veuillez téléphoner au docteur.",
+    success:
+      "La vérification de démonstration est terminée. Rien n’a été envoyé et aucun rendez-vous n’a été pris. Veuillez appeler le docteur pour convenir d’une visite.",
+    accepted:
+      "Votre demande a été transmise. L’heure du rendez-vous sera convenue séparément.",
+    website: "Laissez ce champ vide",
+  },
+} satisfies Record<InquiryLocale, Record<string, string>>;

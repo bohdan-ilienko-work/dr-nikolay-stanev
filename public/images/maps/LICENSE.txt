@@ -1,0 +1,20 @@
+Map data © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+
+The OpenStreetMap-derived geographical dataset in
+ dentiko-neighbourhood.geojson
+is made available under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The accompanying SVG map images are produced cartographic works rendered
+locally from that dataset. Retain visible OpenStreetMap attribution when
+using them. No raster tiles from tile.openstreetmap.org are included.
+
+Data source:
+https://api.openstreetmap.org/api/0.6/map?bbox=27.882,43.2175,27.891,43.2240
+Retrieved: 2026-11-12.
+
+The separate Dentiko address marker comes from the address map linked by
+https://dentiko.bg/%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%B8/
+and denotes the building/address point, not a surveyed entrance.
+See docs/map-implementation.md and map-provenance.json for its evidence.

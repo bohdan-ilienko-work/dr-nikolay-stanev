@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.next-*/
+.env*
+!.env.example
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.DS_Store
+docs/qa/screenshots/
+docs/qa/lighthouse/*report.html
+docs/qa/lighthouse/*report.json

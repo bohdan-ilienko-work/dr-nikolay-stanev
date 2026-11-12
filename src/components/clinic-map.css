@@ -1,0 +1,50 @@
+.clinic-map {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+.clinic-map-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1000 / 680;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #f6f3ed;
+}
+.clinic-map-frame picture,
+.clinic-map-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.clinic-map-frame img {
+  object-fit: cover;
+  filter: none;
+}
+.clinic-map-frame:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+.clinic-map-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 16px;
+  padding-top: 8px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.clinic-map-caption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 767px) {
+  .clinic-map-frame {
+    aspect-ratio: 610 / 530;
+  }
+}
